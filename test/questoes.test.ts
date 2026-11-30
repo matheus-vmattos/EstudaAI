@@ -38,6 +38,15 @@ describe('montarPrompt', () => {
     expect(montarPrompt(config, 'claude')).toContain('<entrega>')
     expect(montarPrompt(config, 'gpt')).not.toContain('<tarefa>')
   })
+  it('pede a revisão antes de entregar (resolver de novo, uma só certa, contas, enunciado completo)', () => {
+    for (const ia of ['claude', 'gpt'] as const) {
+      const p = montarPrompt(config, ia)
+      expect(p).toContain('Resolva a questão de novo')
+      expect(p).toContain('Exatamente UMA alternativa correta')
+      expect(p).toContain('nada de "figura abaixo"')
+    }
+    expect(montarPrompt(config, 'claude')).toContain('<verificacao>')
+  })
   it('pede C/E no certo ou errado', () => {
     expect(montarPrompt({ ...config, tipo: 'certoErrado' }, 'gpt')).toContain('"C": "Certo"')
   })

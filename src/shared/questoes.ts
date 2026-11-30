@@ -49,7 +49,7 @@ export function montarPrompt(
     `Formato: ${formato}.`,
     'Cada questão precisa de:',
     '- enunciado, alternativas e gabarito;',
-    '- resolucao: 1 a 2 frases dizendo por que o gabarito está certo; se a questão tiver cálculo, o passo a passo, uma etapa por linha (fórmula → valores no lugar das letras → resultado);',
+    '- resolucao: o raciocínio que leva ao gabarito, em 2 a 4 frases (a regra, o artigo ou a conta, e por que a letra certa é a certa); nunca só "a resposta é B". Se tiver cálculo, o passo a passo, uma etapa por linha (fórmula → valores no lugar das letras → resultado);',
     `- comentarios: para CADA ${multipla ? 'alternativa (A a E)' : 'opção (C e E)'}, 1 frase curta dizendo por que está certa ou errada;`,
     '- conceito: 2 a 3 frases explicando o conceito ou a regra que a questão cobra, para o estudante fixar;',
     '- topico: o subtema exato da questão, em poucas palavras (ex.: "Juros compostos"), sempre com o mesmo nome para o mesmo subtema;',
@@ -59,7 +59,9 @@ export function montarPrompt(
     'Fórmulas em LaTeX entre cifrões, ex.: $M = C(1+i)^n$ — no JSON, com a barra invertida dobrada (\\\\frac, \\\\cdot). Dinheiro como "R$ 1.000,00", com espaço depois do R$.',
     'Se a questão depender de dado que muda com o tempo (taxa Selic, inflação, normas recentes), use o mais recente que você conhece, diga no comentário o mês/ano de referência e nunca invente número.',
     'Varie os aspectos cobrados do tema e não repita questões.',
-    multipla ? 'Distribua o gabarito entre as letras, sem padrão previsível.' : ''
+    multipla
+      ? 'Distribua o gabarito entre as letras, sem padrão previsível; alternativas numéricas em ordem crescente.'
+      : ''
   ]
     .filter(Boolean)
     .join('\n')
@@ -94,6 +96,10 @@ ${adaptacao ? `\n<adaptacao>\n${adaptacao}\n</adaptacao>\n` : ''}
 ${json}
 </formato_do_arquivo>
 
+<verificacao>
+${VERIFICACAO}
+</verificacao>
+
 <entrega>
 ${ENTREGA}
 </entrega>`
@@ -105,8 +111,23 @@ ${pedido}${adaptacao ? `\n\n${adaptacao}` : ''}
 Formato do arquivo (JSON válido, sem comentários):
 ${json}
 
+${VERIFICACAO}
+
 ${ENTREGA}`
 }
+
+/** Antes de entregar, a IA confere o que fez: é aqui que se pegam gabarito
+ *  errado, duas alternativas certas, conta errada e enunciado que depende de
+ *  figura. Pede-se a verificação em silêncio, para o gabarito não aparecer na
+ *  conversa. */
+const VERIFICACAO = `Antes de entregar, revise CADA questão e conserte o que falhar (sem mostrar a revisão na conversa):
+1. Resolva a questão de novo, do zero, sem olhar o gabarito que você marcou. Deu outra letra? Corrija a questão.
+2. Exatamente UMA alternativa correta. Cada errada tem um erro que dá para apontar no comentário (pegadinha plausível, não absurda).
+3. Refaça cada conta (use execução de código se tiver); confira arredondamento e unidades.
+4. O enunciado se basta: todos os dados estão no texto, tabela escrita em linhas, nada de "figura abaixo" ou "gráfico a seguir"; o trecho que a pergunta manda observar está entre <u> e </u>.
+5. Lei e norma: só a redação vigente, com o nome do assunto ao lado do número. Se não tiver certeza da redação atual de um detalhe (prazo, valor, percentual), troque por outro detalhe de que tem certeza.
+6. Nível e estilo da banca pedida; nada fora do tema.
+7. Resolução e comentários explicam o porquê (a regra, o artigo ou a conta), não só repetem a letra.`
 
 /** O estudante vai resolver as questões depois: ver o gabarito na conversa
  *  estraga o estudo. Por isso o pedido é um arquivo para baixar; o bloco de
