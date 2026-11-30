@@ -3171,6 +3171,9 @@ dialog.colar-edital section {
 .enunciado p:last-child {
   margin: 0;
 }
+/* o grifo do caderno, no enunciado e nas alternativas */
+.prova u,
+.resp-questao u,
 .enunciado u {
   text-decoration-color: var(--ciano);
   text-decoration-thickness: 2px;
