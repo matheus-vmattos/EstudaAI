@@ -42,6 +42,19 @@ describe('leitura da questão', () => {
     expect(l.depois).toBe('As afirmativas são, respectivamente,')
   })
 
+  it('premissas com marcador (•) viram itens e o comando sai separado', () => {
+    const l = lerEnunciado(
+      '[Questão 44] Considere as afirmativas: • X ganhou a corrida. • Y chegou em 4º. • Quem largou em 2º chegou na mesma posição. É/são verdadeira(s):'
+    )
+    expect(l.antes).toBe('Considere as afirmativas:')
+    expect(l.itens.map((i) => i.texto)).toEqual([
+      'X ganhou a corrida.',
+      'Y chegou em 4º.',
+      'Quem largou em 2º chegou na mesma posição.'
+    ])
+    expect(l.depois).toBe('É/são verdadeira(s):')
+  })
+
   it('não inventa lista: um "I." solto não vira item', () => {
     const t = 'Pelo art. 5º, inciso I. da lei, o prazo é de 30 dias. Assinale a correta.'
     expect(lerEnunciado(t)).toEqual({

@@ -55,7 +55,7 @@ function separarItens(t: string): Pick<EnunciadoLido, 'antes' | 'itens' | 'depoi
     cortes.push({ marca: `${r}.`, ini, fim: de + m.index + m[0].length })
     de = de + m.index + m[0].length
   }
-  if (cortes.length < 2) return vf(t) ?? nada
+  if (cortes.length < 2) return vf(t) ?? marcadores(t) ?? nada
   return montar(t, cortes)
 }
 
@@ -65,6 +65,15 @@ function vf(t: string): Pick<EnunciadoLido, 'antes' | 'itens' | 'depois'> | null
   const re = /\(\s*\)\s*/g
   let m: RegExpExecArray | null
   while ((m = re.exec(t))) cortes.push({ marca: '( )', ini: m.index, fim: m.index + m[0].length })
+  return cortes.length < 2 ? null : montar(t, cortes)
+}
+
+// premissas com marcador: "Sabe-se que: • A … • B … É correto concluir que:"
+function marcadores(t: string): Pick<EnunciadoLido, 'antes' | 'itens' | 'depois'> | null {
+  const cortes: { marca: string; ini: number; fim: number }[] = []
+  const re = /•\s*/g
+  let m: RegExpExecArray | null
+  while ((m = re.exec(t))) cortes.push({ marca: '•', ini: m.index, fim: m.index + m[0].length })
   return cortes.length < 2 ? null : montar(t, cortes)
 }
 

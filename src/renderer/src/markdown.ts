@@ -47,9 +47,16 @@ export function renderizarMarkdown(md: string): string {
 
 /** Texto comum (enunciado, alternativa, resolução) com as fórmulas
  *  desenhadas; o resto sai como está, com as quebras de linha. */
+// <u>…</u> vira sublinhado: o grifo do caderno da prova (alternativa,
+// enunciado, comentário); o resto do HTML continua escapado
+const sublinhado = (html: string): string =>
+  html.replace(/&#60;u&#62;([^]*?)&#60;\/u&#62;/g, '<u>$1</u>')
+
 export function textoComFormulas(texto: string): string {
   const html = separarFormulas(texto)
-    .map((p) => (typeof p === 'string' ? escapar(p).replace(/\n/g, '<br>') : desenhar(p)))
+    .map((p) =>
+      typeof p === 'string' ? sublinhado(escapar(p)).replace(/\n/g, '<br>') : desenhar(p)
+    )
     .join('')
   return DOMPurify.sanitize(html)
 }
@@ -64,8 +71,7 @@ export function textoDaQuestao(texto: string): string {
   const html = separarFormulas(texto)
     .map((p) =>
       typeof p === 'string'
-        ? escapar(p)
-            .replace(/&#60;u&#62;([^]*?)&#60;\/u&#62;/g, '<u>$1</u>')
+        ? sublinhado(escapar(p))
             .replace(COMANDO, '$1<strong class="comando">$2</strong>')
             .replace(/\n/g, '<br>')
         : desenhar(p)
