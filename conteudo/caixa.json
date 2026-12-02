@@ -579,6 +579,14 @@
       "descricao": "39 questões diretas, na ordem do edital: lógica (associação, sequências, orientação, negações, se… então, silogismo), números, MMC/MDC, frações, razão, regra de três simples e composta, porcentagem, estatística (média, mediana, moda, dispersão, gráficos) e contagem. Serve para ver o que você já sabe; os níveis médio e difícil vêm depois. Contas conferidas em Python.",
       "arquivo": "banestes-mrl-nivel1.json",
       "data": "2026-12-02"
+    },
+    {
+      "id": "banestes-mrl-nivel2-v1",
+      "tipo": "simulado",
+      "titulo": "Matemática e Raciocínio Lógico · nível 2 (médio): aplicação, com reforço nos seus erros",
+      "descricao": "42 questões de aplicação no edital inteiro, com reforço no que você errou no nível 1: orientação espacial (direções, caminhos, relógio), se… então (equivalência, negação, valor lógico), regra de três composta, gráfico de setores, tabela e contagem com e sem ordem. Contas conferidas em Python.",
+      "arquivo": "banestes-mrl-nivel2.json",
+      "data": "2026-12-02"
     }
   ]
 }
