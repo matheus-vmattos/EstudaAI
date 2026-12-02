@@ -1,0 +1,908 @@
+{
+ "tema": "Matemática e Raciocínio Lógico · nível 1 (simples): cada item do edital",
+ "banca": "FCC",
+ "materia": "Matemática e Raciocínio Lógico",
+ "questoes": [
+  {
+   "enunciado": "Ana, Beto e Caio trabalham em uma agência; cada um tem um cargo diferente: caixa, gerente ou analista. Sabe-se que Ana não é gerente e que Beto é analista. Então, é correto concluir que",
+   "resolucao": "Beto = analista. Sobram caixa e gerente para Ana e Caio; Ana não é gerente → Ana = caixa → Caio = gerente.",
+   "topico": "Associação lógica",
+   "conceito": "Associação lógica: monte uma tabela pessoa × característica, marque o que é dado, elimine o impossível e preencha o que sobrar.",
+   "alternativas": {
+    "A": "Ana é gerente.",
+    "B": "Caio é gerente.",
+    "C": "Beto é caixa.",
+    "D": "Ana é analista.",
+    "E": "Caio é caixa."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "O enunciado diz que Ana NÃO é gerente.",
+    "B": "Certa: Beto é analista; Ana não é gerente, então Ana é caixa e sobra gerente para Caio.",
+    "C": "O enunciado diz que Beto é analista.",
+    "D": "Analista é o Beto; cada um tem cargo diferente.",
+    "E": "Se Caio fosse caixa, Ana seria gerente, o que é proibido."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Na sequência 2, 5, 10, 17, 26, …, o próximo termo é",
+   "resolucao": "As diferenças são 3, 5, 7, 9 (ímpares seguidos); a próxima é 11 → 26 + 11 = 37.",
+   "topico": "Sequências",
+   "conceito": "Sequência: olhe a diferença entre termos seguidos (ou a razão). Se a diferença muda, veja se ELA forma um padrão.",
+   "alternativas": {
+    "A": "34.",
+    "B": "35.",
+    "C": "36.",
+    "D": "37.",
+    "E": "38."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Somou 8.",
+    "B": "Somou 9 de novo: as diferenças crescem (3, 5, 7, 9, 11).",
+    "C": "Não sai do padrão: a próxima diferença é 11.",
+    "D": "Certa: As diferenças são 3, 5, 7, 9 (ímpares seguidos); a próxima é 11 → 26 + 11 = 37.",
+    "E": "Somou 12: a próxima diferença é 11."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Considere a sequência de letras A, C, F, J, … (alfabeto de 26 letras). A próxima letra é",
+   "resolucao": "A→C (+2), C→F (+3), F→J (+4), então J→O (+5).",
+   "topico": "Sequências",
+   "conceito": "Em sequência de letras, troque cada letra pela posição no alfabeto e procure o padrão nos números.",
+   "alternativas": {
+    "A": "O.",
+    "B": "P.",
+    "C": "L.",
+    "D": "M.",
+    "E": "N."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: os saltos são +2, +3, +4; o próximo é +5: J → O.",
+    "B": "Saltou 6.",
+    "C": "Saltou 2.",
+    "D": "Repetiu o salto de +3.",
+    "E": "Saltou só 4 (J → N); o salto cresce: agora é 5."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Se hoje é quarta-feira, daqui a 45 dias será",
+   "resolucao": "45 ÷ 7 = 6 semanas e resto 3. Semanas inteiras voltam ao mesmo dia; quarta + 3 dias = sábado.",
+   "topico": "Orientação temporal",
+   "conceito": "Dias da semana repetem a cada 7: só importa o RESTO da divisão por 7.",
+   "alternativas": {
+    "A": "domingo.",
+    "B": "quarta-feira.",
+    "C": "sábado.",
+    "D": "sexta-feira.",
+    "E": "quinta-feira."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Contou 4 dias de sobra; são 3.",
+    "B": "Só seria quarta se 45 fosse múltiplo de 7.",
+    "C": "Certa: 45 = 6 semanas + 3 dias; quarta + 3 = sábado.",
+    "D": "Contou 2 dias de sobra; 45 − 42 = 3.",
+    "E": "Contou 1 dia de sobra; são 3."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma pessoa está de frente para o norte. Ela gira 90° para a direita e, em seguida, 180°. Agora ela está de frente para o",
+   "resolucao": "Norte, girando 90° à direita, vira leste; 180° depois, o lado oposto do leste: oeste.",
+   "topico": "Orientação espacial",
+   "conceito": "Bússola no sentido horário: norte → leste → sul → oeste. 90° = um passo; 180° = o oposto.",
+   "alternativas": {
+    "A": "nordeste.",
+    "B": "oeste.",
+    "C": "leste.",
+    "D": "norte.",
+    "E": "sul."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Giros de 90° e 180° não param em direção intermediária.",
+    "B": "Certa: norte → (90° à direita) leste → (180°) oeste.",
+    "C": "Parou depois do primeiro giro; faltou o de 180°.",
+    "D": "Os giros somam 270°, não 360°.",
+    "E": "Fez só o giro de 180° a partir do norte."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "No grupo 2, 3, 5, 9, 11, o número que NÃO pertence ao mesmo conceito dos demais é",
+   "resolucao": "2, 3, 5 e 11 só se dividem por 1 e por eles mesmos (primos); 9 é divisível por 3 (9 = 3 × 3).",
+   "topico": "Formação de conceitos",
+   "conceito": "Discriminação de elementos: ache a regra que vale para quase todos; o diferente é o que a quebra.",
+   "alternativas": {
+    "A": "2.",
+    "B": "3.",
+    "C": "5.",
+    "D": "9.",
+    "E": "11."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "2 é primo (o único primo par).",
+    "B": "3 é primo.",
+    "C": "5 é primo.",
+    "D": "Certa: 2, 3, 5 e 11 só se dividem por 1 e por eles mesmos (primos); 9 é divisível por 3 (9 = 3 × 3).",
+    "E": "11 é primo."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A negação de \"Todo bancário é organizado\" é",
+   "resolucao": "Negação de \"todo A é B\": \"algum A não é B\".",
+   "topico": "Negação de \"todo\"",
+   "conceito": "\"Todo\" nega com \"algum… não\"; \"algum\" nega com \"nenhum\".",
+   "alternativas": {
+    "A": "Nenhum bancário é organizado.",
+    "B": "Todo organizado é bancário.",
+    "C": "Algum bancário não é organizado.",
+    "D": "Algum bancário é organizado.",
+    "E": "Todo bancário é desorganizado."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "É o contrário extremo, não a negação: exige que TODOS não sejam.",
+    "B": "É a recíproca, outra frase.",
+    "C": "Certa: basta UM que não seja para \"todo\" ser falso.",
+    "D": "Isso pode ser verdade junto com a frase original.",
+    "E": "Também exige demais; a negação só precisa de um."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A negação de \"Chove e faz frio\" é",
+   "resolucao": "De Morgan: ~(p ∧ q) ≡ ~p ∨ ~q. \"Chove e faz frio\" é falsa quando pelo menos uma parte falha: \"não chove OU não faz frio\".",
+   "topico": "Negação de \"e\" (De Morgan)",
+   "conceito": "Negar \"e\" → \"ou\" com as duas partes negadas. Negar \"ou\" → \"e\" com as duas partes negadas.",
+   "alternativas": {
+    "A": "Não chove ou não faz frio.",
+    "B": "Não chove e não faz frio.",
+    "C": "Chove ou faz frio.",
+    "D": "Se não chove, então faz frio.",
+    "E": "Não chove e faz frio."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: nega as duas partes e troca \"e\" por \"ou\".",
+    "B": "Manteve o \"e\": esse é o erro mais cobrado.",
+    "C": "Não negou as partes.",
+    "D": "Equivale a \"chove ou faz frio\", que não é a negação.",
+    "E": "Negou só uma parte e manteve o \"e\"."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma frase equivalente a \"Se estudo, então passo\" é",
+   "resolucao": "p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q. Recíproca (q → p) e inversa (~p → ~q) não são equivalentes.",
+   "topico": "Equivalência do \"se… então\"",
+   "conceito": "Contrapositiva: inverte a ordem E nega as duas. Só mudar a ordem (recíproca) ou só negar (inversa) não vale.",
+   "alternativas": {
+    "A": "Se não estudo, então não passo.",
+    "B": "Estudo e não passo.",
+    "C": "Se passo, então estudo.",
+    "D": "Estudo e passo.",
+    "E": "Se não passo, então não estudo."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "É a inversa (contrária): NÃO é equivalente.",
+    "B": "É a NEGAÇÃO da frase, não um equivalente.",
+    "C": "É a recíproca: NÃO é equivalente.",
+    "D": "Afirma as duas coisas; a condicional não afirma nenhuma.",
+    "E": "Certa: é a contrapositiva (troca de lugar e nega as duas)."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A negação de \"Se chove, então levo guarda-chuva\" é",
+   "resolucao": "~(p → q) ≡ p ∧ ~q: \"mantém a primeira, E, nega a segunda\".",
+   "topico": "Negação do \"se… então\"",
+   "conceito": "Negar \"se p, então q\": \"p e não q\". Não sobra \"se… então\" na negação.",
+   "alternativas": {
+    "A": "Chove e não levo guarda-chuva.",
+    "B": "Se chove, então não levo guarda-chuva.",
+    "C": "Não chove e levo guarda-chuva.",
+    "D": "Se não chove, então não levo guarda-chuva.",
+    "E": "Não chove ou levo guarda-chuva."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: a condicional só é falsa quando a 1ª parte acontece e a 2ª não.",
+    "B": "Negação de condicional não é outra condicional.",
+    "C": "Nesse caso a condicional é VERDADEIRA.",
+    "D": "É a inversa, não a negação.",
+    "E": "Isso é EQUIVALENTE à frase, não a negação."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Considere as premissas: \"Todo gerente é bancário\" e \"Todo bancário é concursado\". Conclui-se corretamente que",
+   "resolucao": "Diagrama: o círculo \"gerente\" está dentro de \"bancário\", que está dentro de \"concursado\"; logo gerente está dentro de concursado.",
+   "topico": "Argumento válido (silogismo)",
+   "conceito": "Silogismo com \"todo\": desenhe círculos um dentro do outro. A conclusão vale do menor para o maior, nunca ao contrário.",
+   "alternativas": {
+    "A": "todo bancário é gerente.",
+    "B": "nenhum gerente é concursado.",
+    "C": "todo concursado é gerente.",
+    "D": "todo gerente é concursado.",
+    "E": "algum concursado não é bancário."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Inverteu a 1ª premissa.",
+    "B": "Contradiz as premissas.",
+    "C": "Inverteu: há concursados que não são gerentes.",
+    "D": "Certa: gerentes estão dentro de bancários, que estão dentro de concursados.",
+    "E": "As premissas não dizem nada sobre isso."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "O valor da expressão 2 + 3 × 4 − 6 ÷ 2 é",
+   "resolucao": "× e ÷ primeiro: 3 × 4 = 12 e 6 ÷ 2 = 3; depois 2 + 12 − 3 = 11.",
+   "topico": "Expressões numéricas",
+   "conceito": "Ordem: parênteses → potências → × e ÷ (da esquerda para a direita) → + e −.",
+   "alternativas": {
+    "A": "7.",
+    "B": "8.",
+    "C": "11.",
+    "D": "14.",
+    "E": "17."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Fez da esquerda para a direita, sem prioridade: ((2 + 3) × 4 − 6) ÷ 2.",
+    "B": "Esqueceu de dividir o 6 por 2: 2 + 12 − 6.",
+    "C": "Certa: × e ÷ primeiro: 3 × 4 = 12 e 6 ÷ 2 = 3; depois 2 + 12 − 3 = 11.",
+    "D": "Não sai da ordem das operações.",
+    "E": "Fez (2 + 3) × 4 − 3: somou antes de multiplicar."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "O valor de (−2)³ + 2² é",
+   "resolucao": "(−2)³ = (−2)(−2)(−2) = −8; 2² = 4; −8 + 4 = −4.",
+   "topico": "Potenciação",
+   "conceito": "Base negativa: expoente par dá positivo, ímpar dá negativo. Atenção: −2² = −4, mas (−2)² = 4.",
+   "alternativas": {
+    "A": "-12.",
+    "B": "-4.",
+    "C": "-2.",
+    "D": "4.",
+    "E": "12."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Calculou (−2)³ como −8 e 2² como −4.",
+    "B": "Certa: (−2)³ = (−2)(−2)(−2) = −8; 2² = 4; −8 + 4 = −4.",
+    "C": "Não sai da regra.",
+    "D": "Trocou o sinal do resultado: −8 + 4 = −4.",
+    "E": "Fez (−2)³ = +8: base negativa com expoente ímpar dá negativo."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Em uma cidade, a temperatura mínima foi −3 °C e a máxima, 5 °C. A variação entre a mínima e a máxima foi de",
+   "resolucao": "Variação = máxima − mínima = 5 − (−3) = 5 + 3 = 8 °C.",
+   "topico": "Números inteiros",
+   "conceito": "Subtrair um negativo é somar: a − (−b) = a + b.",
+   "alternativas": {
+    "A": "-8 °C.",
+    "B": "2 °C.",
+    "C": "3 °C.",
+    "D": "5 °C.",
+    "E": "8 °C."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Variação de subida é positiva.",
+    "B": "Fez 5 − 3: esqueceu que −3 está abaixo de zero.",
+    "C": "É só a mínima, sem sinal.",
+    "D": "É só a máxima.",
+    "E": "Certa: Variação = máxima − mínima = 5 − (−3) = 5 + 3 = 8 °C."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A quantidade de divisores naturais de 12 é",
+   "resolucao": "Divisores de 12: 1, 2, 3, 4, 6, 12 → 6. (Pela fatoração: 12 = 2²·3 → (2+1)(1+1) = 6.)",
+   "topico": "Múltiplos e divisores",
+   "conceito": "Nº de divisores: fatore, some 1 a cada expoente e multiplique.",
+   "alternativas": {
+    "A": "2.",
+    "B": "4.",
+    "C": "5.",
+    "D": "6.",
+    "E": "12."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Contou só os divisores primos (2 e 3).",
+    "B": "Esqueceu o 1 e o 12, que também dividem 12.",
+    "C": "Esqueceu um deles: 1, 2, 3, 4, 6, 12.",
+    "D": "Certa: Divisores de 12: 1, 2, 3, 4, 6, 12 → 6. (Pela fatoração: 12 = 2²·3 → (2+1)(1+1) = 6.)",
+    "E": "Contou até 12."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Dois ônibus saem juntos às 8h do mesmo ponto. Um sai a cada 12 minutos e o outro a cada 18 minutos. Eles voltarão a sair juntos depois de",
+   "resolucao": "Múltiplos de 12: 12, 24, 36…; de 18: 18, 36… → MMC = 36 minutos (8h36).",
+   "topico": "MMC",
+   "conceito": "\"Juntos de novo\", \"ao mesmo tempo\": MMC. \"Maior pedaço igual\", \"maior grupo\": MDC.",
+   "alternativas": {
+    "A": "6 minutos.",
+    "B": "30 minutos.",
+    "C": "36 minutos.",
+    "D": "54 minutos.",
+    "E": "216 minutos."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Esse é o MDC; \"voltar a se encontrar\" pede o MMC.",
+    "B": "Somou 12 + 18.",
+    "C": "Certa: Múltiplos de 12: 12, 24, 36…; de 18: 18, 36… → MMC = 36 minutos (8h36).",
+    "D": "É múltiplo de 18, mas não de 12.",
+    "E": "Multiplicou 12 × 18; o MMC é menor."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Duas fitas de 24 cm e 36 cm serão cortadas em pedaços iguais, do maior tamanho possível, sem sobra. Cada pedaço medirá",
+   "resolucao": "Divisores comuns de 24 e 36: 1, 2, 3, 4, 6, 12 → o maior é 12 cm.",
+   "topico": "MDC",
+   "conceito": "MDC = maior divisor comum: \"maior pedaço\", \"maior grupo\", sem sobra.",
+   "alternativas": {
+    "A": "6 cm.",
+    "B": "12 cm.",
+    "C": "18 cm.",
+    "D": "60 cm.",
+    "E": "72 cm."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "É divisor comum, mas não o MAIOR.",
+    "B": "Certa: Divisores comuns de 24 e 36: 1, 2, 3, 4, 6, 12 → o maior é 12 cm.",
+    "C": "Não divide 24.",
+    "D": "Somou as fitas.",
+    "E": "Esse é o MMC; pedaço maior que a fita não dá."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "O resultado de 1/2 + 1/3 é",
+   "resolucao": "Denominador comum 6: 1/2 = 3/6 e 1/3 = 2/6 → 3/6 + 2/6 = 5/6.",
+   "topico": "Frações",
+   "conceito": "Somar frações: iguale os denominadores (MMC) e some só os numeradores.",
+   "alternativas": {
+    "A": "1/6.",
+    "B": "1/5.",
+    "C": "2/5.",
+    "D": "2/3.",
+    "E": "5/6."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Multiplicou as frações.",
+    "B": "Não sai da conta.",
+    "C": "Somou numeradores e denominadores: não pode.",
+    "D": "Não sai da conta.",
+    "E": "Certa: Denominador comum 6: 1/2 = 3/6 e 1/3 = 2/6 → 3/6 + 2/6 = 5/6."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma agência tem 40 funcionários, dos quais 3/5 são mulheres. O número de mulheres é",
+   "resolucao": "3/5 de 40 = 40 ÷ 5 × 3 = 8 × 3 = 24.",
+   "topico": "Frações",
+   "conceito": "\"a/b de N\": divida N por b e multiplique por a.",
+   "alternativas": {
+    "A": "8.",
+    "B": "15.",
+    "C": "16.",
+    "D": "24.",
+    "E": "30."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Calculou só 1/5.",
+    "B": "Fez 3 × 5.",
+    "C": "Esses são os homens (2/5).",
+    "D": "Certa: 3/5 de 40 = 40 ÷ 5 × 3 = 8 × 3 = 24.",
+    "E": "Não sai da conta."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Em uma turma há 12 rapazes e 18 moças. A razão entre o número de rapazes e o total de alunos é",
+   "resolucao": "Total = 12 + 18 = 30; rapazes/total = 12/30 = 2/5.",
+   "topico": "Razão e proporção",
+   "conceito": "Razão \"a para b\" = a/b; leia com cuidado QUEM fica embaixo.",
+   "alternativas": {
+    "A": "2/5.",
+    "B": "1/2.",
+    "C": "3/5.",
+    "D": "2/3.",
+    "E": "3/2."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Total = 12 + 18 = 30; rapazes/total = 12/30 = 2/5.",
+    "B": "Não sai da conta.",
+    "C": "Essa é moças/total.",
+    "D": "Essa é rapazes/moças; a pergunta é rapazes/TOTAL.",
+    "E": "Essa é moças/rapazes."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "R$ 600,00 serão divididos entre duas pessoas em partes diretamente proporcionais a 1 e 2. A parte maior é",
+   "resolucao": "São 1 + 2 = 3 partes de 600 ÷ 3 = 200: menor 200, maior 2 × 200 = 400.",
+   "topico": "Divisão proporcional",
+   "conceito": "Divisão proporcional: some os pesos, divida o total pela soma e multiplique cada peso.",
+   "alternativas": {
+    "A": "R$ 200,00.",
+    "B": "R$ 300,00.",
+    "C": "R$ 400,00.",
+    "D": "R$ 450,00.",
+    "E": "R$ 500,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Essa é a parte menor.",
+    "B": "Dividiu ao meio.",
+    "C": "Certa: São 1 + 2 = 3 partes de 600 ÷ 3 = 200: menor 200, maior 2 × 200 = 400.",
+    "D": "Não sai da conta.",
+    "E": "Não sai da conta."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Se 3 kg de arroz custam R$ 12,00, então 5 kg custam",
+   "resolucao": "Direta: 12 ÷ 3 = R$ 4,00 o kg → 5 × 4 = R$ 20,00.",
+   "topico": "Regra de três simples (direta)",
+   "conceito": "Direta: as duas grandezas sobem juntas. Inversa: uma sobe e a outra desce.",
+   "alternativas": {
+    "A": "R$ 7,20.",
+    "B": "R$ 15,00.",
+    "C": "R$ 18,00.",
+    "D": "R$ 20,00.",
+    "E": "R$ 60,00."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Fez como inversa (3 × 12 ÷ 5): mais quilos, mais dinheiro.",
+    "B": "Somou 3.",
+    "C": "Não sai da conta.",
+    "D": "Certa: Direta: 12 ÷ 3 = R$ 4,00 o kg → 5 × 4 = R$ 20,00.",
+    "E": "Multiplicou 12 × 5."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Quatro pedreiros fazem um muro em 12 dias. Trabalhando no mesmo ritmo, 6 pedreiros fariam o mesmo muro em",
+   "resolucao": "Inversa (o muro é o mesmo): 4 × 12 = 48 dias-pedreiro → 48 ÷ 6 = 8 dias.",
+   "topico": "Regra de três simples (inversa)",
+   "conceito": "Mesmo trabalho → trabalhadores e tempo são inversos: o produto (trabalhadores × dias) fica fixo.",
+   "alternativas": {
+    "A": "6 dias.",
+    "B": "8 dias.",
+    "C": "10 dias.",
+    "D": "14 dias.",
+    "E": "18 dias."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Não sai da conta.",
+    "B": "Certa: Inversa (o muro é o mesmo): 4 × 12 = 48 dias-pedreiro → 48 ÷ 6 = 8 dias.",
+    "C": "Tirou 2 dias.",
+    "D": "Somou 2.",
+    "E": "Fez como direta (12 × 6 ÷ 4): mais pedreiros, MENOS dias."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Duas máquinas produzem 60 peças em 3 horas. Quatro máquinas iguais, em 6 horas, produzem",
+   "resolucao": "Peças × máquinas: direta (× 4/2). Peças × horas: direta (× 6/3). 60 × 2 × 2 = 240.",
+   "topico": "Regra de três composta",
+   "conceito": "Composta: compare a incógnita com CADA grandeza separadamente (direta ou inversa) e multiplique as razões.",
+   "alternativas": {
+    "A": "30.",
+    "B": "60.",
+    "C": "120.",
+    "D": "180.",
+    "E": "240."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Dividiu em vez de multiplicar.",
+    "B": "Não mudou nada.",
+    "C": "Considerou só o dobro de máquinas (ou só o dobro de horas).",
+    "D": "Não sai da conta.",
+    "E": "Certa: Peças × máquinas: direta (× 4/2). Peças × horas: direta (× 6/3). 60 × 2 × 2 = 240."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "15% de 80 é igual a",
+   "resolucao": "15% de 80 = 0,15 × 80 = 12 (10% = 8; 5% = 4; 8 + 4 = 12).",
+   "topico": "Porcentagem",
+   "conceito": "p% de N = p/100 × N. Atalho: 10% é dividir por 10.",
+   "alternativas": {
+    "A": "1,88.",
+    "B": "12.",
+    "C": "15.",
+    "D": "65.",
+    "E": "68."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Dividiu 15 por 8.",
+    "B": "Certa: 15% de 80 = 0,15 × 80 = 12 (10% = 8; 5% = 4; 8 + 4 = 12).",
+    "C": "Copiou a taxa.",
+    "D": "Fez 80 − 15.",
+    "E": "Esse é 80 menos 15%."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um produto de R$ 200,00 teve aumento de 10% e, depois, desconto de 10% sobre o novo preço. O preço final é",
+   "resolucao": "Fatores: 200 × 1,10 × 0,90 = 200 × 0,99 = R$ 198,00.",
+   "topico": "Acréscimos e descontos",
+   "conceito": "Variações sucessivas: multiplique os fatores (1 + taxa ou 1 − taxa); não some as taxas.",
+   "alternativas": {
+    "A": "R$ 180,00.",
+    "B": "R$ 196,00.",
+    "C": "R$ 198,00.",
+    "D": "R$ 200,00.",
+    "E": "R$ 220,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Aplicou só o desconto.",
+    "B": "Não sai da conta.",
+    "C": "Certa: Fatores: 200 × 1,10 × 0,90 = 200 × 0,99 = R$ 198,00.",
+    "D": "Achou que +10% e −10% se anulam: o desconto é sobre um valor maior.",
+    "E": "Aplicou só o aumento."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A média aritmética de 4, 6, 8 e 10 é",
+   "resolucao": "Soma = 28; 28 ÷ 4 = 7.",
+   "topico": "Média aritmética",
+   "conceito": "Média = soma dos valores ÷ quantidade de valores.",
+   "alternativas": {
+    "A": "6.",
+    "B": "7.",
+    "C": "8.",
+    "D": "9.",
+    "E": "28."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Não sai da conta.",
+    "B": "Certa: Soma = 28; 28 ÷ 4 = 7.",
+    "C": "Não sai da conta.",
+    "D": "Não sai da conta.",
+    "E": "Essa é a soma; falta dividir por 4."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um candidato tirou 6 na prova de peso 1 e 8 na prova de peso 3. A média ponderada é",
+   "resolucao": "(6 × 1 + 8 × 3) ÷ (1 + 3) = 30 ÷ 4 = 7,5.",
+   "topico": "Média ponderada",
+   "conceito": "Média ponderada = soma de (valor × peso) ÷ soma dos pesos.",
+   "alternativas": {
+    "A": "3,75.",
+    "B": "7.",
+    "C": "7,5.",
+    "D": "8.",
+    "E": "30."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Dividiu por 8 (soma das notas) em vez de 4 (soma dos pesos).",
+    "B": "Essa é a média simples; os pesos contam.",
+    "C": "Certa: (6 × 1 + 8 × 3) ÷ (1 + 3) = 30 ÷ 4 = 7,5.",
+    "D": "Ficou só com a nota de maior peso.",
+    "E": "Essa é a soma ponderada; falta dividir por 4."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A mediana do conjunto 3, 7, 1, 9, 5 é",
+   "resolucao": "Ordenando: 1, 3, 5, 7, 9 → o valor do meio é 5.",
+   "topico": "Mediana",
+   "conceito": "Mediana: ORDENE e pegue o do meio; com quantidade par, a média dos dois do meio.",
+   "alternativas": {
+    "A": "1.",
+    "B": "5.",
+    "C": "7.",
+    "D": "9.",
+    "E": "25."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Pegou o valor do meio SEM ordenar (3, 7, 1, 9, 5 → o 3º é 1).",
+    "B": "Certa: Ordenando: 1, 3, 5, 7, 9 → o valor do meio é 5.",
+    "C": "Não sai da regra: ordene e pegue o do meio.",
+    "D": "É o maior valor.",
+    "E": "Essa é a soma."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A moda do conjunto 2, 3, 3, 5, 3, 7 é",
+   "resolucao": "Frequências: 2 (1 vez), 3 (3 vezes), 5 (1), 7 (1) → moda = 3.",
+   "topico": "Moda",
+   "conceito": "Moda = valor que mais se repete; pode haver mais de uma ou nenhuma.",
+   "alternativas": {
+    "A": "2.",
+    "B": "3.",
+    "C": "3,83.",
+    "D": "4.",
+    "E": "7."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Aparece uma vez só.",
+    "B": "Certa: Frequências: 2 (1 vez), 3 (3 vezes), 5 (1), 7 (1) → moda = 3.",
+    "C": "Essa é a média (23 ÷ 6).",
+    "D": "Essa é a mediana (média de 3 e 5).",
+    "E": "É o maior valor."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A amplitude do conjunto 12, 5, 20, 8 é",
+   "resolucao": "Amplitude = maior − menor = 20 − 5 = 15.",
+   "topico": "Amplitude",
+   "conceito": "Amplitude: maior valor menos menor valor. É a medida de dispersão mais simples.",
+   "alternativas": {
+    "A": "7.",
+    "B": "8.",
+    "C": "12.",
+    "D": "15.",
+    "E": "20."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Fez 12 − 5.",
+    "B": "Fez 20 − 12: o menor valor é 5.",
+    "C": "Não sai da conta.",
+    "D": "Certa: Amplitude = maior − menor = 20 − 5 = 15.",
+    "E": "Esse é o maior valor."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "O desvio médio do conjunto 1, 3, 5, 7 é",
+   "resolucao": "Média = 4. Desvios em módulo: 3, 1, 1, 3 → soma 8 → 8 ÷ 4 = 2.",
+   "topico": "Desvio médio",
+   "conceito": "Desvio médio: média dos |valor − média|. Sem o módulo, a soma dá sempre zero.",
+   "alternativas": {
+    "A": "0.",
+    "B": "1.",
+    "C": "2.",
+    "D": "4.",
+    "E": "8."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Somou os desvios com sinal: eles sempre dão zero. Use o módulo.",
+    "B": "Não sai da conta.",
+    "C": "Certa: Média = 4. Desvios em módulo: 3, 1, 1, 3 → soma 8 → 8 ÷ 4 = 2.",
+    "D": "Essa é a média.",
+    "E": "Essa é a soma dos módulos; falta dividir por 4."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "No conjunto 2, 4, 4, 4, 5, 5, 7, 9 (população), a média é 5 e a variância é 4. O desvio padrão é",
+   "resolucao": "Desvio padrão = √variância = √4 = 2.",
+   "topico": "Variância e desvio padrão",
+   "conceito": "Variância = média dos quadrados dos desvios; desvio padrão = raiz da variância (mesma unidade dos dados).",
+   "alternativas": {
+    "A": "2.",
+    "B": "4.",
+    "C": "5.",
+    "D": "8.",
+    "E": "16."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Desvio padrão = √variância = √4 = 2.",
+    "B": "Essa é a variância; o desvio padrão é a raiz dela.",
+    "C": "Essa é a média.",
+    "D": "Não sai da conta.",
+    "E": "Elevou ao quadrado em vez de tirar a raiz."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Em um gráfico de setores, um item que representa 25% do total ocupa um ângulo central de",
+   "resolucao": "O círculo todo (100%) tem 360°; 25% de 360° = 90°.",
+   "topico": "Gráficos",
+   "conceito": "Gráfico de setores (pizza): ângulo = porcentagem × 360°.",
+   "alternativas": {
+    "A": "25°.",
+    "B": "45°.",
+    "C": "60°.",
+    "D": "90°.",
+    "E": "180°."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Copiou a porcentagem: o círculo tem 360°.",
+    "B": "Isso é 12,5%.",
+    "C": "Não sai da conta.",
+    "D": "Certa: O círculo todo (100%) tem 360°; 25% de 360° = 90°.",
+    "E": "Isso é 50%."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A tabela mostra os seguros vendidos por uma agência: janeiro, 120; fevereiro, 95; março, 140; abril, 110. É correto afirmar que",
+   "resolucao": "Some a coluna e compare: total 465; maior março (140); menor fevereiro (95); média 116,25.",
+   "topico": "Tabelas",
+   "conceito": "Leia tabela linha por linha; para \"média\", some e divida; para \"dobro\", multiplique antes de comparar.",
+   "alternativas": {
+    "A": "abril vendeu mais que janeiro.",
+    "B": "março vendeu o dobro de fevereiro.",
+    "C": "a média mensal foi superior a 120.",
+    "D": "fevereiro foi o mês de maior venda.",
+    "E": "o total vendido nos quatro meses foi 465."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "110 < 120.",
+    "B": "O dobro de 95 seria 190.",
+    "C": "465 ÷ 4 = 116,25.",
+    "D": "Fevereiro foi o de MENOR venda (95).",
+    "E": "Certa: 120 + 95 + 140 + 110 = 465."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma pessoa tem 3 camisas e 4 calças. O número de combinações diferentes de uma camisa e uma calça é",
+   "resolucao": "3 opções de camisa × 4 de calça = 12.",
+   "topico": "Princípio multiplicativo",
+   "conceito": "Princípio multiplicativo: etapas em sequência (isto E aquilo) → multiplique as opções.",
+   "alternativas": {
+    "A": "6.",
+    "B": "7.",
+    "C": "12.",
+    "D": "24.",
+    "E": "81."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Não sai da conta.",
+    "B": "Somou: escolher camisa E calça é multiplicar.",
+    "C": "Certa: 3 opções de camisa × 4 de calça = 12.",
+    "D": "Não sai da conta.",
+    "E": "Fez 3⁴."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma sorveteria tem 5 sabores de sorvete de massa e 3 sabores de picolé. Quem vai escolher um único sorvete (de massa ou picolé) tem quantas opções?",
+   "resolucao": "Ou um de massa (5) ou um picolé (3): 5 + 3 = 8.",
+   "topico": "Princípio aditivo",
+   "conceito": "Princípio aditivo: casos que se excluem (isto OU aquilo) → some.",
+   "alternativas": {
+    "A": "2.",
+    "B": "3.",
+    "C": "5.",
+    "D": "8.",
+    "E": "15."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Contou só os tipos.",
+    "B": "Só os picolés.",
+    "C": "Só os de massa.",
+    "D": "Certa: Ou um de massa (5) ou um picolé (3): 5 + 3 = 8.",
+    "E": "Multiplicou: escolher UM, de massa OU picolé, é somar."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "O número de anagramas da palavra AMOR (todas as letras diferentes) é",
+   "resolucao": "Permutação de 4 letras distintas: 4! = 4 × 3 × 2 × 1 = 24.",
+   "topico": "Permutação",
+   "conceito": "Permutação: ordenar TODOS os elementos; n elementos distintos → n!.",
+   "alternativas": {
+    "A": "4.",
+    "B": "6.",
+    "C": "12.",
+    "D": "16.",
+    "E": "24."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Contou só as letras.",
+    "B": "Fez 3!.",
+    "C": "Não sai da conta.",
+    "D": "Fez 4 × 4.",
+    "E": "Certa: Permutação de 4 letras distintas: 4! = 4 × 3 × 2 × 1 = 24."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "De um grupo de 5 funcionários, quantas comissões diferentes de 2 pessoas podem ser formadas?",
+   "resolucao": "Combinação (a ordem não importa): C(5,2) = (5 × 4) ÷ (2 × 1) = 10.",
+   "topico": "Combinação",
+   "conceito": "Ordem importa (cargos diferentes, senha) → arranjo/princípio multiplicativo. Não importa (comissão, grupo) → combinação.",
+   "alternativas": {
+    "A": "7.",
+    "B": "10.",
+    "C": "20.",
+    "D": "25.",
+    "E": "120."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Somou 5 + 2.",
+    "B": "Certa: Combinação (a ordem não importa): C(5,2) = (5 × 4) ÷ (2 × 1) = 10.",
+    "C": "Contou a ordem (5 × 4): em comissão, {Ana, Beto} = {Beto, Ana}.",
+    "D": "Fez 5 × 5.",
+    "E": "Fez 5!."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  }
+ ],
+ "fontes": [
+  "Edital Banestes 2026 (FCC), Anexo IV: conteúdo de Matemática/Raciocínio Lógico e Quantitativo, item por item",
+  "Contas conferidas em Python (fractions, math.lcm/gcd/comb/perm/factorial); lógica conferida por tabela-verdade (itertools)"
+ ]
+}

@@ -571,6 +571,14 @@
       "arquivo": "banestes-mf-anotacoes-2.json",
       "data": "2026-11-27",
       "versaoMinima": "0.1.19"
+    },
+    {
+      "id": "banestes-mrl-nivel1-v1",
+      "tipo": "simulado",
+      "titulo": "Matemática e Raciocínio Lógico · nível 1 (simples): cada item do edital",
+      "descricao": "39 questões diretas, na ordem do edital: lógica (associação, sequências, orientação, negações, se… então, silogismo), números, MMC/MDC, frações, razão, regra de três simples e composta, porcentagem, estatística (média, mediana, moda, dispersão, gráficos) e contagem. Serve para ver o que você já sabe; os níveis médio e difícil vêm depois. Contas conferidas em Python.",
+      "arquivo": "banestes-mrl-nivel1.json",
+      "data": "2026-12-02"
     }
   ]
 }
