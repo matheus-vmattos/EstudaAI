@@ -38,6 +38,35 @@ Dar ao usuário, no celular, uma experiência top tier que ele não encontra em 
 - Já existe conferência determinística em Python (contas, calendários, força bruta) — manter esse padrão ao gerar questões.
 - O repositório do app mobile é o `EstudaAIapp`, criado em 2026-12-03 e ainda só com esqueleto (`.gitignore` + `README.md`).
 
+## Áudio nas questões — a discutir
+
+**Status:** o Matheus pediu para registrar que o modelo de áudio para ouvir as questões ainda precisa ser discutido. Nada decidido ainda.
+
+Opções levantadas pela Muse em 2026-12-03:
+
+1. **TTS nativo do celular (recomendação inicial para o MVP)**
+   - Android TextToSpeech / iOS AVSpeechSynthesizer, voz em português já no aparelho.
+   - Grátis, offline, sem custo por uso e sem servidor. No React Native / Expo: `expo-speech`; no Flutter: `flutter_tts`.
+   - Voz mais robótica que as neurais da nuvem, mas suficiente para ler enunciado e alternativas.
+
+2. **Kokoro-82M no aparelho (segunda versão)**
+   - Modelo open-source, Apache 2.0, roda localmente no iOS/Android, fala português, sem custo de API e offline.
+   - Voz mais natural que o TTS nativo, mas dá mais trabalho para integrar.
+
+3. **Nuvem, com plano gratuito**
+   - Google Cloud TTS: 4M caracteres/mês grátis (Standard/WaveNet), 1M (Neural2/Chirp 3); precisa ativar faturamento.
+   - Amazon Polly: 5M caracteres Standard/mês, só nos primeiros 12 meses.
+   - ElevenLabs: só 10 mil caracteres grátis — insuficiente para questões.
+
+4. **Nuvem, pago (para referência)**
+   - Google Standard: US$ 4 por 1M de caracteres.
+   - OpenAI tts-1: US$ 15 por 1M de caracteres — e será desligado em 06/01/2027, não construir em cima dele.
+   - Estimativa: uma questão tem ~800 caracteres (enunciado + alternativas); um simulado de 70 questões tem ~56 mil caracteres. No Google Standard, ~US$ 0,22 por simulado — e só na primeira vez, se gerar o áudio uma vez e guardar o MP3 para todos ouvirem depois.
+
+**Ponto de atenção:** TTS tropeça em "art. 3º", "R$ 4.552,43" e fórmulas. Antes de ler, limpar o texto: expandir abreviações ("artigo terceiro"), valores por extenso quando fizer sentido, e ler as alternativas como "Alternativa A: ...", com pausa entre elas.
+
+**Decisão pendente:** qual modelo usar no MVP — nativo de graça ou nuvem pré-gerada — e se o áudio cobre só a questão ou também a resolução.
+
 ## Para depois do MVP — não fazer agora
 
 - Pipeline multi-modelo: um modelo barato gera a questão, outro corrige, outro aprimora.
