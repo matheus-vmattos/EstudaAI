@@ -1,3 +1,4 @@
+from caminhos import CONTEUDO
 import json
 
 def L(lugar, frente, verso):
@@ -41,13 +42,15 @@ c = [
     L(['Análise de investimentos', 'Payback'], 'Payback simples x descontado', 'Simples: tempo para os fluxos somados pagarem o investimento. Descontado: o mesmo, com os fluxos trazidos a valor presente — é sempre maior ou igual ao simples.'),
 ]
 pac = {'materia': 'Matemática Financeira', 'cartoes': c}
-with open('conteudo/matematica-financeira-cartoes-piloto.json', 'w') as f:
+with open(CONTEUDO + 'matematica-financeira-cartoes-piloto.json', 'w') as f:
     f.write(json.dumps(pac, ensure_ascii=False, indent=1) + '\n')
-cx = json.load(open('conteudo/caixa.json'))
-cx['itens'] += [
+cx = json.load(open(CONTEUDO + 'caixa.json'))
+novos = [
     {'id': 'matematica-financeira-estrutura-v1', 'tipo': 'estrutura', 'titulo': 'Mapa de Matemática Financeira', 'descricao': 'Juros, taxas, descontos, séries, amortização (SAC, Price, SAM) e análise de investimentos, pelo que os editais bancários cobram.', 'arquivo': 'matematica-financeira-estrutura.txt', 'data': '2026-11-16'},
     {'id': 'matematica-financeira-cartoes-v1', 'tipo': 'cartoes', 'titulo': 'Flashcards: fórmulas de Matemática Financeira', 'descricao': f'{len(c)} cartões: a fórmula montada no verso e quando usar. Entram no mapa de Matemática Financeira; o que já existir não duplica.', 'arquivo': 'matematica-financeira-cartoes-piloto.json', 'data': '2026-11-16'},
 ]
-with open('conteudo/caixa.json', 'w') as f:
-    f.write(json.dumps(cx, ensure_ascii=False, indent=2) + '\n')
+ids = {i['id'] for i in cx['itens']}
+cx['itens'] += [n for n in novos if n['id'] not in ids]  # rodar de novo não duplica
+with open(CONTEUDO + 'caixa.json', 'w') as f:
+    f.write(json.dumps(cx, ensure_ascii=False, indent=2))
 print(len(c))
