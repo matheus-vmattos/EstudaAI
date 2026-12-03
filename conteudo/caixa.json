@@ -587,6 +587,14 @@
       "descricao": "42 questões de aplicação no edital inteiro, com reforço no que você errou no nível 1: orientação espacial (direções, caminhos, relógio), se… então (equivalência, negação, valor lógico), regra de três composta, gráfico de setores, tabela e contagem com e sem ordem. Contas conferidas em Python.",
       "arquivo": "banestes-mrl-nivel2.json",
       "data": "2026-12-02"
+    },
+    {
+      "id": "banestes-macetes-logica-v1",
+      "tipo": "simulado",
+      "titulo": "Lógica: os 5 macetes (ciclos, pior caso, calendários, verdade/mentira, soma de termos)",
+      "descricao": "23 questões novas para fixar os macetes do vídeo do Wagner Aguiar: ciclos pelo resto da divisão, pior caso (mínimo para ter certeza), calendários, só um diz a verdade (ou só um mente) e soma de termos. Cada resolução mostra o passo do macete. Contas conferidas em Python.",
+      "arquivo": "banestes-macetes-logica.json",
+      "data": "2026-12-03"
     }
   ]
 }

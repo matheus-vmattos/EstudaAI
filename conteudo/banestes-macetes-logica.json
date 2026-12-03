@@ -1,0 +1,540 @@
+{
+ "tema": "Lógica: os 5 macetes (ciclos, pior caso, calendários, verdade/mentira, soma de termos)",
+ "banca": "FCC",
+ "materia": "Matemática e Raciocínio Lógico",
+ "questoes": [
+  {
+   "enunciado": "Uma faixa repete sem parar a palavra BANESTES: BANESTESBANESTESBANESTES… A 100ª letra da faixa é",
+   "resolucao": "Ciclo de 8 letras. 100 = 8 × 12 + 4 → resto 4 → 4ª letra: E.",
+   "topico": "Macete 1: ciclos (resto da divisão)",
+   "conceito": "Sequência que se repete (ciclo): ache o tamanho do ciclo, divida a posição pedida por ele e olhe o RESTO. Resto r = r-ésimo elemento; resto 0 = ÚLTIMO elemento do ciclo.",
+   "alternativas": {
+    "A": "S.",
+    "B": "E.",
+    "C": "B.",
+    "D": "T.",
+    "E": "N."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Pegou a última letra: isso seria resto 0.",
+    "B": "Certa: 100 ÷ 8 = 12, resto 4 → 4ª letra de BANESTES: B-A-N-E.",
+    "C": "Achou que 100 recomeça o ciclo; o resto é 4, não 1.",
+    "D": "Seria resto 7 (7ª letra).",
+    "E": "Contou só até a 3ª letra (resto 3)."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um painel acende lâmpadas sempre na ordem vermelha, amarela, verde, azul, vermelha, amarela… A 2.026ª lâmpada acesa é",
+   "resolucao": "2.026 = 4 × 506 + 2 → resto 2 → amarela.",
+   "topico": "Macete 1: ciclos (resto da divisão)",
+   "conceito": "Sequência que se repete (ciclo): ache o tamanho do ciclo, divida a posição pedida por ele e olhe o RESTO. Resto r = r-ésimo elemento; resto 0 = ÚLTIMO elemento do ciclo.",
+   "alternativas": {
+    "A": "verde.",
+    "B": "vermelha.",
+    "C": "amarela.",
+    "D": "não é possível saber.",
+    "E": "azul."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Seria resto 3.",
+    "B": "Seria resto 1.",
+    "C": "Certa: 2.026 ÷ 4 = 506, resto 2 → 2ª cor do ciclo.",
+    "D": "O ciclo é fixo: o resto da divisão decide.",
+    "E": "Seria resto 0 (última do ciclo)."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Na forma decimal, 1/7 = 0,142857142857… (o bloco 142857 se repete). O algarismo na 2.025ª casa depois da vírgula é",
+   "resolucao": "Bloco de 6 algarismos. 2.025 = 6 × 337 + 3 → resto 3 → 3º algarismo de 142857: 2.",
+   "topico": "Macete 1: ciclos (resto da divisão)",
+   "conceito": "Sequência que se repete (ciclo): ache o tamanho do ciclo, divida a posição pedida por ele e olhe o RESTO. Resto r = r-ésimo elemento; resto 0 = ÚLTIMO elemento do ciclo.",
+   "alternativas": {
+    "A": "2.",
+    "B": "4.",
+    "C": "5.",
+    "D": "7.",
+    "E": "8."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Bloco de 6 algarismos. 2.025 = 6 × 337 + 3 → resto 3 → 3º algarismo de 142857: 2.",
+    "B": "Seria resto 2.",
+    "C": "Seria resto 5.",
+    "D": "Pegou o último do bloco: seria resto 0.",
+    "E": "Seria resto 4."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "O algarismo das unidades de 7²⁰²⁶ é",
+   "resolucao": "Últimos algarismos das potências de 7: 7, 9, 3, 1, 7, 9… (ciclo de 4). 2.026 = 4 × 506 + 2 → resto 2 → 9.",
+   "topico": "Macete 1: ciclos (resto da divisão)",
+   "conceito": "Sequência que se repete (ciclo): ache o tamanho do ciclo, divida a posição pedida por ele e olhe o RESTO. Resto r = r-ésimo elemento; resto 0 = ÚLTIMO elemento do ciclo.",
+   "alternativas": {
+    "A": "1.",
+    "B": "2.",
+    "C": "3.",
+    "D": "7.",
+    "E": "9."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Seria resto 0 (7⁴, 7⁸…).",
+    "B": "Não aparece no ciclo 7, 9, 3, 1.",
+    "C": "Seria resto 3.",
+    "D": "Seria resto 1.",
+    "E": "Certa: Últimos algarismos das potências de 7: 7, 9, 3, 1, 7, 9… (ciclo de 4). 2.026 = 4 × 506 + 2 → resto 2 → 9."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Agora são 8h em um relógio de 24 horas. Daqui a 1.000 horas, o relógio marcará",
+   "resolucao": "Dias inteiros não mudam a hora. 1.000 = 24 × 41 + 16 → anda 16 horas: 8h + 16h = 24h = meia-noite.",
+   "topico": "Macete 1: ciclos (resto da divisão)",
+   "conceito": "Sequência que se repete (ciclo): ache o tamanho do ciclo, divida a posição pedida por ele e olhe o RESTO. Resto r = r-ésimo elemento; resto 0 = ÚLTIMO elemento do ciclo.",
+   "alternativas": {
+    "A": "12h.",
+    "B": "8h.",
+    "C": "20h.",
+    "D": "0h (meia-noite).",
+    "E": "16h."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Não sai da conta.",
+    "B": "Só seria 8h se 1.000 fosse múltiplo de 24.",
+    "C": "Somou 12 horas: o resto de 1.000 ÷ 24 é 16.",
+    "D": "Certa: 1.000 ÷ 24 = 41, resto 16; 8h + 16h = 24h = 0h.",
+    "E": "Esse é o resto; falta somar às 8h."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma caixa tem 5 canetas azuis, 7 pretas e 9 vermelhas. Sem olhar, o número mínimo de canetas a retirar para ter certeza de pegar 2 da mesma cor é",
+   "resolucao": "Pior caso: uma de cada cor (3 canetas, nenhuma repetida). A próxima repete com certeza: 3 + 1 = 4.",
+   "topico": "Macete 2: pior caso",
+   "conceito": "\"Mínimo para ter CERTEZA\": imagine o pior azar possível (tirar tudo o que não serve, ou o máximo sem completar o pedido) e some 1.",
+   "alternativas": {
+    "A": "2.",
+    "B": "3.",
+    "C": "4.",
+    "D": "8.",
+    "E": "10."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Duas canetas podem ser de cores diferentes.",
+    "B": "Pior caso: 3 canetas de 3 cores diferentes; ainda falta uma.",
+    "C": "Certa: Pior caso: uma de cada cor (3 canetas, nenhuma repetida). A próxima repete com certeza: 3 + 1 = 4.",
+    "D": "Somou 7 + 1: o pedido é qualquer cor repetida.",
+    "E": "Não sai da conta."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma caixa tem 5 canetas azuis, 7 pretas e 9 vermelhas. Sem olhar, o número mínimo de canetas a retirar para ter certeza de pegar 3 pretas é",
+   "resolucao": "Pior caso: todas as que NÃO são pretas (5 + 9 = 14) e depois 3 pretas: 14 + 3 = 17.",
+   "topico": "Macete 2: pior caso",
+   "conceito": "\"Mínimo para ter CERTEZA\": imagine o pior azar possível (tirar tudo o que não serve, ou o máximo sem completar o pedido) e some 1.",
+   "alternativas": {
+    "A": "3.",
+    "B": "8.",
+    "C": "10.",
+    "D": "17.",
+    "E": "21."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Três canetas podem nem ser pretas.",
+    "B": "Esqueceu as vermelhas no pior caso.",
+    "C": "Esqueceu as azuis no pior caso.",
+    "D": "Certa: Pior caso: todas as que NÃO são pretas (5 + 9 = 14) e depois 3 pretas: 14 + 3 = 17.",
+    "E": "Pegou todas as canetas: não precisa."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma caixa tem 5 canetas azuis, 7 pretas e 9 vermelhas. Sem olhar, o número mínimo de canetas a retirar para ter certeza de ter pelo menos uma de cada cor é",
+   "resolucao": "Pior caso: esgotar as duas cores mais numerosas (9 vermelhas + 7 pretas = 16) sem pegar azul. A próxima é azul: 16 + 1 = 17.",
+   "topico": "Macete 2: pior caso",
+   "conceito": "\"Mínimo para ter CERTEZA\": imagine o pior azar possível (tirar tudo o que não serve, ou o máximo sem completar o pedido) e some 1.",
+   "alternativas": {
+    "A": "3.",
+    "B": "10.",
+    "C": "13.",
+    "D": "16.",
+    "E": "17."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Três canetas podem ser todas da mesma cor.",
+    "B": "Não sai da conta: o pior caso esgota as duas cores com mais canetas.",
+    "C": "Usou 5 + 7 + 1: o pior caso esgota as duas cores com MAIS canetas.",
+    "D": "Esse é o pior caso sem o \"+1\".",
+    "E": "Certa: Pior caso: esgotar as duas cores mais numerosas (9 vermelhas + 7 pretas = 16) sem pegar azul. A próxima é azul: 16 + 1 = 17."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Quantas pessoas, no mínimo, precisam estar em uma sala para que se tenha certeza de que pelo menos duas fazem aniversário no mesmo mês?",
+   "resolucao": "Pior caso: 12 pessoas, cada uma num mês diferente. A 13ª repete um mês: 12 + 1 = 13.",
+   "topico": "Macete 2: pior caso",
+   "conceito": "\"Mínimo para ter CERTEZA\": imagine o pior azar possível (tirar tudo o que não serve, ou o máximo sem completar o pedido) e some 1.",
+   "alternativas": {
+    "A": "2.",
+    "B": "12.",
+    "C": "13.",
+    "D": "24.",
+    "E": "25."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Duas pessoas podem fazer aniversário em meses diferentes.",
+    "B": "Pior caso: 12 pessoas, uma em cada mês; falta mais uma.",
+    "C": "Certa: Pior caso: 12 pessoas, cada uma num mês diferente. A 13ª repete um mês: 12 + 1 = 13.",
+    "D": "Não sai da conta.",
+    "E": "Seria para 3 no mesmo mês (2 × 12 + 1)."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "De um baralho comum (4 naipes, 13 cartas cada), o número mínimo de cartas a retirar, sem olhar, para ter certeza de 3 cartas do mesmo naipe é",
+   "resolucao": "Pior caso: 2 cartas de cada um dos 4 naipes = 8 (nenhum com 3). A próxima completa 3 de algum: 8 + 1 = 9.",
+   "topico": "Macete 2: pior caso",
+   "conceito": "\"Mínimo para ter CERTEZA\": imagine o pior azar possível (tirar tudo o que não serve, ou o máximo sem completar o pedido) e some 1.",
+   "alternativas": {
+    "A": "3.",
+    "B": "5.",
+    "C": "8.",
+    "D": "9.",
+    "E": "12."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Três cartas podem ser de naipes diferentes.",
+    "B": "Não sai da conta.",
+    "C": "Pior caso: 2 de cada naipe = 8, ainda sem 3 iguais; falta mais uma.",
+    "D": "Certa: Pior caso: 2 cartas de cada um dos 4 naipes = 8 (nenhum com 3). A próxima completa 3 de algum: 8 + 1 = 9.",
+    "E": "Fez 3 × 4."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Em certo ano, o dia 1º de agosto caiu em uma segunda-feira. Nesse ano, o dia 7 de setembro caiu em uma",
+   "resolucao": "Agosto tem 31 dias: de 1º/8 a 1º/9 são 31; até 7/9, mais 6 → 37 dias. 37 ÷ 7 = 5, resto 2 → segunda + 2 = quarta.",
+   "topico": "Macete 3: calendários",
+   "conceito": "Dia da semana: conte os dias entre as datas e use só o resto da divisão por 7. Ano comum (365 = 52 semanas + 1) avança 1 dia da semana; bissexto (366) avança 2.",
+   "alternativas": {
+    "A": "quarta-feira.",
+    "B": "segunda-feira.",
+    "C": "terça-feira.",
+    "D": "quinta-feira.",
+    "E": "domingo."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: de 1º/8 a 7/9 são 37 dias; 37 = 5 semanas + 2 → segunda + 2.",
+    "B": "Só cairia no mesmo dia com múltiplo de 7.",
+    "C": "Contou agosto com 30 dias (sobra 1).",
+    "D": "Sobra 3: contou um dia a mais.",
+    "E": "Voltou em vez de avançar."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Se hoje é sábado, daqui a 100 dias será",
+   "resolucao": "100 ÷ 7 = 14, resto 2 → sábado + 2 dias = segunda-feira.",
+   "topico": "Macete 3: calendários",
+   "conceito": "Dia da semana: conte os dias entre as datas e use só o resto da divisão por 7. Ano comum (365 = 52 semanas + 1) avança 1 dia da semana; bissexto (366) avança 2.",
+   "alternativas": {
+    "A": "sábado.",
+    "B": "segunda-feira.",
+    "C": "quinta-feira.",
+    "D": "domingo.",
+    "E": "terça-feira."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Só seria sábado com múltiplo de 7.",
+    "B": "Certa: 100 = 14 semanas + 2 dias → sábado + 2.",
+    "C": "Voltou 2 dias em vez de avançar.",
+    "D": "Sobra 1: 7 × 14 = 98, então sobram 2.",
+    "E": "Sobra 3: contou um dia a mais."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um ano NÃO bissexto começou em uma quinta-feira. Então, o dia 1º de janeiro do ano seguinte caiu em uma",
+   "resolucao": "Ano comum = 52 semanas + 1 dia: 31/12 cai no mesmo dia de 1º/1 (quinta) e o ano seguinte começa na sexta.",
+   "topico": "Macete 3: calendários",
+   "conceito": "Dia da semana: conte os dias entre as datas e use só o resto da divisão por 7. Ano comum (365 = 52 semanas + 1) avança 1 dia da semana; bissexto (366) avança 2.",
+   "alternativas": {
+    "A": "sexta-feira.",
+    "B": "quarta-feira.",
+    "C": "domingo.",
+    "D": "sábado.",
+    "E": "quinta-feira."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: 365 = 52 semanas + 1 dia → o ano seguinte começa 1 dia depois.",
+    "B": "Voltou em vez de avançar.",
+    "C": "Avançou 3.",
+    "D": "Avançou 2: isso vale para ano bissexto.",
+    "E": "Esse é o dia 31 de dezembro, o último do ano."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um ano bissexto começou em uma terça-feira. Então, o ano seguinte começou em uma",
+   "resolucao": "Bissexto: 366 = 52 × 7 + 2 → o dia da semana avança 2: terça → quinta.",
+   "topico": "Macete 3: calendários",
+   "conceito": "Dia da semana: conte os dias entre as datas e use só o resto da divisão por 7. Ano comum (365 = 52 semanas + 1) avança 1 dia da semana; bissexto (366) avança 2.",
+   "alternativas": {
+    "A": "terça-feira.",
+    "B": "quinta-feira.",
+    "C": "segunda-feira.",
+    "D": "quarta-feira.",
+    "E": "sexta-feira."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Não avançou.",
+    "B": "Certa: 366 = 52 semanas + 2 dias → avança 2.",
+    "C": "Voltou em vez de avançar.",
+    "D": "Avançou 1: isso vale para ano comum.",
+    "E": "Avançou 3."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Em um mês de 31 dias, o dia 1º caiu em uma sexta-feira. O número de sábados desse mês é",
+   "resolucao": "31 = 4 semanas + 3 dias. Os 3 dias que \"sobram\" são os primeiros: sexta, sábado e domingo aparecem 5 vezes (sábados: 2, 9, 16, 23, 30).",
+   "topico": "Macete 3: calendários",
+   "conceito": "Dia da semana: conte os dias entre as datas e use só o resto da divisão por 7. Ano comum (365 = 52 semanas + 1) avança 1 dia da semana; bissexto (366) avança 2.",
+   "alternativas": {
+    "A": "3.",
+    "B": "4.",
+    "C": "5.",
+    "D": "6.",
+    "E": "7."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Não sai da conta.",
+    "B": "Um mês tem 4 semanas e 3 dias: os 3 dias extras (sexta, sábado, domingo) ganham uma 5ª vez.",
+    "C": "Certa: 31 = 4 semanas + 3 dias. Os 3 dias que \"sobram\" são os primeiros: sexta, sábado e domingo aparecem 5 vezes (sábados: 2, 9, 16, 23, 30).",
+    "D": "Não cabem 6 sábados em 31 dias.",
+    "E": "Não sai da conta."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um de quatro funcionários, e só um, apagou um arquivo. Ana disse: \"Foi o Beto.\" Beto disse: \"Foi o Davi.\" Caio disse: \"Não fui eu.\" Davi disse: \"Não fui eu.\" Se apenas um deles diz a verdade, quem apagou o arquivo foi",
+   "resolucao": "Teste cada um: Ana → Caio e Davi falam verdade (2). Beto → Ana, Caio, Davi (3). Caio → só Davi (1). Davi → Beto e Caio (2). Só \"Caio\" deixa uma verdade.",
+   "topico": "Macete 4: só um diz a verdade (ou só um mente)",
+   "conceito": "Só um fala a verdade (ou só um mente): procure duas falas que se contradizem — uma delas é a verdadeira (ou a falsa). Se não houver, teste cada suspeito e conte quantas falas ficam verdadeiras.",
+   "alternativas": {
+    "A": "Caio.",
+    "B": "não é possível saber.",
+    "C": "Davi.",
+    "D": "Beto.",
+    "E": "Ana."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: se foi Caio, só Davi diz a verdade (\"não fui eu\"); as outras três falas ficam falsas.",
+    "B": "Testando cada suspeito, só um caso deixa exatamente uma verdade.",
+    "C": "Se fosse Davi, Beto e Caio diriam a verdade (dois).",
+    "D": "Se fosse Beto, Ana, Caio e Davi diriam a verdade (três).",
+    "E": "Se fosse Ana, Caio e Davi diriam a verdade (dois)."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um, e só um, entre Lia, Rui, Sol e Teo quebrou a impressora. Lia: \"Foi o Rui.\" Rui: \"Não fui eu.\" Sol: \"Foi a Lia.\" Teo: \"Não fui eu.\" Se apenas um deles mente, quem quebrou a impressora foi",
+   "resolucao": "Macete: Lia (\"foi o Rui\") e Rui (\"não fui eu\") se contradizem; um dos dois é o único mentiroso. Então Sol e Teo falam a verdade: Sol diz \"foi a Lia\". Conferência: culpada Lia → só Lia mente.",
+   "topico": "Macete 4: só um diz a verdade (ou só um mente)",
+   "conceito": "Só um fala a verdade (ou só um mente): procure duas falas que se contradizem — uma delas é a verdadeira (ou a falsa). Se não houver, teste cada suspeito e conte quantas falas ficam verdadeiras.",
+   "alternativas": {
+    "A": "Rui.",
+    "B": "Lia.",
+    "C": "Sol.",
+    "D": "não é possível saber.",
+    "E": "Teo."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Se fosse Rui, mentiriam Rui e Sol (dois).",
+    "B": "Certa: Lia e Rui se contradizem, então o mentiroso é um deles; Sol e Teo dizem a verdade, e Sol aponta a Lia.",
+    "C": "Se fosse Sol, mentiriam Lia e Sol (dois).",
+    "D": "O par que se contradiz (Lia × Rui) resolve.",
+    "E": "Se fosse Teo, mentiriam Lia, Sol e Teo (três)."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Exatamente uma entre cinco pessoas fraudou um cadastro. Ouvidas, disseram: Rita — \"Foi o Sid.\" Sid — \"A Tânia não foi.\" Tânia — \"Foi o Ugo.\" Ugo — \"Eu não fui.\" Vera — \"Foi a Rita.\" Se apenas uma dessas pessoas diz a verdade, quem fraudou o cadastro foi",
+   "resolucao": "Sem par contraditório direto, teste cada pessoa e conte as verdades: Rita → 3; Sid → 3; Tânia → 1 (só Ugo); Ugo → 2; Vera → 2. Só \"Tânia\" deixa uma verdade.",
+   "topico": "Macete 4: só um diz a verdade (ou só um mente)",
+   "conceito": "Só um fala a verdade (ou só um mente): procure duas falas que se contradizem — uma delas é a verdadeira (ou a falsa). Se não houver, teste cada suspeito e conte quantas falas ficam verdadeiras.",
+   "alternativas": {
+    "A": "Rita.",
+    "B": "Sid.",
+    "C": "Ugo.",
+    "D": "Vera.",
+    "E": "Tânia."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Se fosse Rita, Sid, Ugo e Vera diriam a verdade (três).",
+    "B": "Se fosse Sid, Rita, Sid e Ugo diriam a verdade (três).",
+    "C": "Se fosse Ugo, Sid e Tânia diriam a verdade (duas).",
+    "D": "Se fosse Vera, Sid e Ugo diriam a verdade (duas).",
+    "E": "Certa: se foi Tânia, só Ugo (\"eu não fui\") diz a verdade."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Figuras são formadas por bolinhas em forma de triângulo: a 1ª tem 1 bolinha, a 2ª tem 3 (1 + 2), a 3ª tem 6 (1 + 2 + 3), e assim por diante. A 50ª figura tem",
+   "resolucao": "1 + 2 + … + 50 = 50 × 51 ÷ 2 = 1.275.",
+   "topico": "Macete 5: soma de termos",
+   "conceito": "Soma 1 + 2 + … + n = n(n + 1)/2. Soma dos n primeiros ímpares = n². Figura \"em triângulo\" com n na base tem n(n + 1)/2 bolinhas.",
+   "alternativas": {
+    "A": "50 bolinhas.",
+    "B": "100 bolinhas.",
+    "C": "1.275 bolinhas.",
+    "D": "2.500 bolinhas.",
+    "E": "2.550 bolinhas."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Contou só a base.",
+    "B": "Fez 2 × 50.",
+    "C": "Certa: 1 + 2 + … + 50 = 50 × 51 ÷ 2 = 1.275.",
+    "D": "Fez 50²: isso é a soma de ímpares.",
+    "E": "Esqueceu de dividir por 2."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "O valor de 1 + 2 + 3 + … + 200 é",
+   "resolucao": "200 × 201 ÷ 2 = 20.100 (o 1º + o último = 201, e há 100 pares assim).",
+   "topico": "Macete 5: soma de termos",
+   "conceito": "Soma 1 + 2 + … + n = n(n + 1)/2. Soma dos n primeiros ímpares = n². Figura \"em triângulo\" com n na base tem n(n + 1)/2 bolinhas.",
+   "alternativas": {
+    "A": "201.",
+    "B": "19.900.",
+    "C": "20.000.",
+    "D": "20.100.",
+    "E": "40.200."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Somou só o primeiro e o último.",
+    "B": "Fez 199 × 200 ÷ 2.",
+    "C": "Fez 200 × 200 ÷ 2.",
+    "D": "Certa: 200 × 201 ÷ 2 = 20.100 (o 1º + o último = 201, e há 100 pares assim).",
+    "E": "Esqueceu de dividir por 2."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Em uma reunião, cada pessoa cumprimentou todas as outras uma única vez, num total de 45 cumprimentos. O número de pessoas na reunião era",
+   "resolucao": "Com n pessoas: 1 + 2 + … + (n − 1) = n(n − 1)/2 = 45 → n(n − 1) = 90 → n = 10 (10 × 9 = 90).",
+   "topico": "Macete 5: soma de termos",
+   "conceito": "Soma 1 + 2 + … + n = n(n + 1)/2. Soma dos n primeiros ímpares = n². Figura \"em triângulo\" com n na base tem n(n + 1)/2 bolinhas.",
+   "alternativas": {
+    "A": "9 pessoas.",
+    "B": "10 pessoas.",
+    "C": "15 pessoas.",
+    "D": "45 pessoas.",
+    "E": "90 pessoas."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Usou n(n + 1)/2 = 45 (dá 9): com n pessoas, cada uma cumprimenta n − 1, então é n(n − 1)/2.",
+    "B": "Certa: Com n pessoas: 1 + 2 + … + (n − 1) = n(n − 1)/2 = 45 → n(n − 1) = 90 → n = 10 (10 × 9 = 90).",
+    "C": "Não sai da conta.",
+    "D": "Copiou o total.",
+    "E": "Dobrou o total."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A soma dos 30 primeiros números ímpares (1 + 3 + 5 + …) é",
+   "resolucao": "Soma dos n primeiros ímpares = n² → 30² = 900.",
+   "topico": "Macete 5: soma de termos",
+   "conceito": "Soma 1 + 2 + … + n = n(n + 1)/2. Soma dos n primeiros ímpares = n². Figura \"em triângulo\" com n na base tem n(n + 1)/2 bolinhas.",
+   "alternativas": {
+    "A": "59.",
+    "B": "465.",
+    "C": "870.",
+    "D": "900.",
+    "E": "930."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Esse é o 30º ímpar.",
+    "B": "Usou a soma de 1 a 30 (30 × 31 ÷ 2).",
+    "C": "Fez 29 × 30.",
+    "D": "Certa: Soma dos n primeiros ímpares = n² → 30² = 900.",
+    "E": "Fez 30 × 31."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Latas são empilhadas com 20 na fileira de baixo, 19 na de cima dela, 18 na seguinte, e assim até 1 lata no topo. O total de latas é",
+   "resolucao": "1 + 2 + … + 20 = 20 × 21 ÷ 2 = 210.",
+   "topico": "Macete 5: soma de termos",
+   "conceito": "Soma 1 + 2 + … + n = n(n + 1)/2. Soma dos n primeiros ímpares = n². Figura \"em triângulo\" com n na base tem n(n + 1)/2 bolinhas.",
+   "alternativas": {
+    "A": "190 latas.",
+    "B": "200 latas.",
+    "C": "210 latas.",
+    "D": "400 latas.",
+    "E": "420 latas."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Fez 19 × 20 ÷ 2.",
+    "B": "Fez 20 × 20 ÷ 2.",
+    "C": "Certa: 1 + 2 + … + 20 = 20 × 21 ÷ 2 = 210.",
+    "D": "Fez 20².",
+    "E": "Esqueceu de dividir por 2."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "aplicar regra"
+  }
+ ],
+ "fontes": [
+  "Macetes do vídeo \"Macetes de Lógica\" (Wagner Aguiar, YouTube), enviados pelo dono em 03/12; as questões são novas, não as do vídeo",
+  "Contas e restos conferidos em Python; calendários com datetime (2008, 2015, 2022); verdade/mentira por força bruta (só uma solução); pior caso pela contagem do pior azar"
+ ]
+}
