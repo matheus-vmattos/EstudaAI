@@ -396,7 +396,7 @@
   },
   {
    "enunciado": "Exatamente uma entre cinco pessoas fraudou um cadastro. Ouvidas, disseram: Rita — \"Foi o Sid.\" Sid — \"A Tânia não foi.\" Tânia — \"Foi o Ugo.\" Ugo — \"Eu não fui.\" Vera — \"Foi a Rita.\" Se apenas uma dessas pessoas diz a verdade, quem fraudou o cadastro foi",
-   "resolucao": "Sem par contraditório direto, teste cada pessoa e conte as verdades: Rita → 3; Sid → 3; Tânia → 1 (só Ugo); Ugo → 2; Vera → 2. Só \"Tânia\" deixa uma verdade.",
+   "resolucao": "Macete: Tânia (\"foi o Ugo\") e Ugo (\"eu não fui\") se contradizem; a única verdade é uma dessas duas. Então Sid mente: \"a Tânia não foi\" é falso, logo foi a Tânia. Conferência: culpada Tânia → só Ugo diz a verdade.",
    "topico": "Macete 4: só um diz a verdade (ou só um mente)",
    "conceito": "Só um fala a verdade (ou só um mente): procure duas falas que se contradizem — uma delas é a verdadeira (ou a falsa). Se não houver, teste cada suspeito e conte quantas falas ficam verdadeiras.",
    "alternativas": {
