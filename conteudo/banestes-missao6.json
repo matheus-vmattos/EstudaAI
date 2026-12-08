@@ -1,0 +1,82 @@
+{
+ "de": "2026-12-08",
+ "ate": "2026-12-14",
+ "frase": "Cinco regras curtas que somaram 18 erros nas suas provas reais e estão no edital: quatro nas matérias de peso 2 (Bancários e Matemática Financeira) e uma em Português, o desempate. Ordem de cada dia: ler a anotação, fazer os cartões, e só no fim o simulado.",
+ "tarefas": [
+  {
+   "id": "p1-notas-banc",
+   "tipo": "anotacoes",
+   "titulo": "Ler: mercado aberto, poupança e fintechs",
+   "detalhe": "Bancários (25% da nota) · a tabela compra/venda e a SCD × SEP",
+   "pontos": 40,
+   "item": "banestes-pacote1-bancarios-anotacoes-v1"
+  },
+  {
+   "id": "p1-notas-mf",
+   "tipo": "anotacoes",
+   "titulo": "Ler: comercial × racional e SAC",
+   "detalhe": "Matemática Financeira (peso 2) · roteiro de 3 passos",
+   "pontos": 40,
+   "item": "banestes-pacote1-mf-anotacoes-v1"
+  },
+  {
+   "id": "p1-notas-port",
+   "tipo": "anotacoes",
+   "titulo": "Ler: conectivos (o teste da troca)",
+   "detalhe": "Português é o 2º critério de desempate",
+   "pontos": 40,
+   "item": "banestes-pacote1-portugues-anotacoes-v1"
+  },
+  {
+   "id": "p1-cart-banc",
+   "tipo": "cartoes",
+   "titulo": "Cartões: mercado aberto, poupança e fintechs",
+   "detalhe": "7 cartões",
+   "pontos": 40,
+   "item": "banestes-pacote1-bancarios-cartoes-v1"
+  },
+  {
+   "id": "p1-cart-mf",
+   "tipo": "cartoes",
+   "titulo": "Cartões: descontos e SAC",
+   "detalhe": "6 cartões",
+   "pontos": 40,
+   "item": "banestes-pacote1-mf-cartoes-v1"
+  },
+  {
+   "id": "p1-cart-port",
+   "tipo": "cartoes",
+   "titulo": "Cartões: conectivos",
+   "detalhe": "6 cartões",
+   "pontos": 40,
+   "item": "banestes-pacote1-portugues-cartoes-v1"
+  },
+  {
+   "id": "p1-explicar-ma",
+   "tipo": "explicar",
+   "titulo": "Explique com suas palavras: compra e venda de títulos",
+   "detalhe": "Sem olhar a anotação",
+   "pontos": 40,
+   "topico": "Mercado aberto: como o BC leva a Selic à meta",
+   "pergunta": "Por que, quando o Banco Central COMPRA títulos públicos, a Selic do dia cai? E o que ele faz se a taxa estiver abaixo da meta?"
+  },
+  {
+   "id": "p1-explicar-desc",
+   "tipo": "explicar",
+   "titulo": "Explique com suas palavras: comercial × racional",
+   "detalhe": "Sem olhar a anotação",
+   "pontos": 40,
+   "topico": "Comercial × racional: o roteiro",
+   "pergunta": "Qual é a diferença entre o desconto comercial e o racional? Sobre qual valor a taxa incide em cada um, e qual deles dá o desconto maior?"
+  },
+  {
+   "id": "p1-simulado",
+   "tipo": "simulado",
+   "titulo": "Simulado: o pacote inteiro (16 questões)",
+   "detalhe": "Depois de ler e fazer os cartões · sem pressa: na prova você tem 3 min por questão",
+   "pontos": 120,
+   "item": "banestes-pacote1-simulado-v1",
+   "tema": "Pacote rápido: Copom, fintechs, conectivos, descontos e SAC"
+  }
+ ]
+}

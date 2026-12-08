@@ -1,0 +1,35 @@
+{
+ "materia": "Conhecimentos Bancários",
+ "notas": [
+  {
+   "lugar": [
+    "Mercado financeiro e de capitais",
+    "Política monetária e Copom",
+    "Mercado aberto: como o BC leva a Selic à meta"
+   ],
+   "texto": "## Mercado aberto: quem decide e quem executa\n\n**Duas etapas, dois atores (é a pegadinha nº 1):**\n1. O **Copom** (Presidente e Diretores do BC) **decide a META** da Selic.\n2. O **Banco Central**, pela mesa de operações do mercado aberto, **compra e vende títulos públicos federais todos os dias** para a Selic EFETIVA (a do dia) ficar **perto da meta**.\n\n**O que é a Selic efetiva:** a taxa média das operações compromissadas de **um dia útil** com títulos públicos federais (quem emite esses títulos é o **Tesouro Nacional**).\n\n### A gangorra: dinheiro sobrando, juro cai\n\nPense no juro como o **preço do dinheiro**. Muito dinheiro circulando entre os bancos → dinheiro \"barato\" → juro **cai**. Pouco dinheiro → dinheiro \"caro\" → juro **sobe**.\n\n| O BC... | O dinheiro (liquidez)... | A Selic do dia... |\n|---|---|---|\n| **COMPRA** títulos (paga os bancos) | **entra** na economia (expansão) | **cai** |\n| **VENDE** títulos (recebe dos bancos) | **sai** da economia (contração) | **sobe** |\n\n**Macete:** \"BC **C**ompra → **C**ai\". Quem vende título **recolhe** dinheiro.\n\n### Como responder em 3 passos\n1. A Selic do dia está **acima** ou **abaixo** da meta?\n2. Acima → precisa **baixar** → pôr dinheiro → **COMPRAR** títulos. Abaixo → precisa **subir** → tirar dinheiro → **VENDER** títulos.\n3. Confira o efeito: comprar = **expansão** da liquidez; vender = **contração**.\n\n**Exemplo (como na sua prova de 2018):** meta 6,75%, Selic do dia em 7% → está acima → o BC **compra** títulos até a taxa cair para a meta.\n\n> **PEGADINHA** \"Emitir títulos\" é coisa do **Tesouro**, não é como o BC segue a meta. \"Imprimir dinheiro\" e \"mudar o superávit\" não são operação de mercado aberto.\n\n> **PEGADINHA** O Copom define a meta da **Selic**; a meta de **inflação** é do **CMN**.\n\n> **PEGADINHA** \"Vendeu títulos → contração da moeda → Selic **diminui**\" está ERRADO: menos dinheiro, juro **sobe**."
+  },
+  {
+   "lugar": [
+    "Produtos e serviços bancários",
+    "Contas",
+    "Poupança: quanto rende (regra da lei)"
+   ],
+   "texto": "## Poupança: a regra de remuneração (Lei 8.177/1991, art. 12)\n\nA poupança rende **duas partes** somadas:\n1. **Remuneração básica:** a **TR** (a lei fala em \"TRD\").\n2. **Remuneração adicional**, que depende da **META da taxa Selic** definida pelo BC:\n\n| Meta da Selic (ao ano) | Adicional |\n|---|---|\n| **maior que 8,5%** | **0,5% ao mês** |\n| **8,5% ou menos** | **70% da meta da Selic**, mensalizada |\n\n- A meta que vale é a **vigente na data de início do período de rendimento** (o \"aniversário\").\n- **Exatamente 8,5%** já cai na regra dos 70% (a lei diz \"enquanto for **superior** a 8,5%\" para os 0,5%).\n\n**Outras regras do mesmo artigo:**\n- Rende sobre o **menor saldo** do período (§ 1º).\n- Pessoa física e entidade sem fins lucrativos: período **mensal**, crédito no aniversário; demais depositantes: **trimestral** (§§ 2º e 4º).\n- Conta aberta nos dias **29, 30 ou 31**: o aniversário passa a ser o **dia 1º** do mês seguinte (§ 3º).\n\n> **PEGADINHA** O parâmetro é a **META** da Selic. Não é a Selic **diária**, nem o **CDI**, nem a meta de **inflação** (você marcou \"rentabilidade das NTN-B\" em 2018: a resposta era a meta da Selic)."
+  },
+  {
+   "lugar": [
+    "Instituições financeiras e de pagamento",
+    "Tipos e funções",
+    "Fintechs de crédito: SCD × SEP"
+   ],
+   "texto": "## Fintechs de crédito: SCD × SEP (Resolução CMN 5.050/2022)\n\n**O que as duas têm em comum:** são **instituições financeiras**, constituídas como **sociedade anônima**, só funcionam com **autorização do Banco Central** e operam **exclusivamente por plataforma eletrônica** (site ou aplicativo).\n\n| | **SCD** (Sociedade de Crédito Direto) | **SEP** (Sociedade de Empréstimo entre Pessoas) |\n|---|---|---|\n| **Ideia** | empresta o **próprio** dinheiro | **aproxima** quem tem dinheiro de quem precisa |\n| **De onde vem o dinheiro** | **capital próprio** (e, desde 2024, repasses do **BNDES**) | dos **credores**: o dinheiro coletado deles vai para os devedores (art. 16) |\n| **Recursos próprios para emprestar** | sim, é o modelo | **vedado** (art. 22, I) |\n| **Captar do público** | **vedado**, exceto emitindo **ações** (art. 10, I) | só o que está **vinculado** à operação entre credor e devedor |\n| **Garantir o pagamento ao credor** | — | **vedado** coobrigar-se ou dar garantia (art. 22, III) |\n\n**Serviços que as duas podem prestar:** análise de crédito para terceiros, cobrança de crédito de terceiros, representação de seguros ligados às operações, emissão de moeda eletrônica e iniciação de pagamento. A SCD pode ainda emitir instrumento de pagamento **pós-pago**.\n\n**Limite da SEP (art. 24):** um mesmo credor não pode ter, com um mesmo devedor, na mesma SEP, mais de **R$ 15.000** em saldo devedor (não vale para investidor qualificado).\n\n**Macete:** SC**D** = **D**inheiro **D**ela. S**EP** = **E**ntre **P**essoas (ela só faz a ponte).\n\n> **PEGADINHA** \"Fintech de crédito não precisa de autorização do BC\": ERRADO, as duas precisam.\n\n> **PEGADINHA** Instituição de **pagamento** (IP) **não** concede empréstimo: isso é privativo de instituição financeira. Fintech de crédito (SCD/SEP) é instituição **financeira**."
+  }
+ ],
+ "fontes": [
+  "Banco Central do Brasil, páginas \"Taxa Selic\" e \"Copom\" (bcb.gov.br, lidas em 08/12/2026): o Copom define a meta; o BC compra e vende títulos públicos federais no mercado aberto para a Selic efetiva ficar na meta; a Selic é a taxa média das compromissadas de um dia com títulos públicos federais",
+  "Direção das operações (comprar títulos = mais dinheiro e Selic para baixo; vender = menos dinheiro e Selic para cima) conferida nos gabaritos oficiais da prova Banestes 2018 (FGV), questões 54 e 55",
+  "Lei 8.177/1991, art. 12, II, \"a\" e \"b\", e §§ 1º a 4º (redação da Lei 12.703/2012) — planalto.gov.br, lido em 08/12/2026",
+  "Resolução CMN 5.050/2022 (SCD e SEP), arts. 3º, 5º, 7º, 10, 11, 13, 15, 16, 22 e 24, com a redação da Resolução CMN 5.159/2024 — bcb.gov.br, texto vigente lido em 08/12/2026"
+ ]
+}

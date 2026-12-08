@@ -1,0 +1,56 @@
+{
+ "materia": "Português",
+ "cartoes": [
+  {
+   "lugar": [
+    "Sintaxe",
+    "Conectivos"
+   ],
+   "frente": "\"No entanto\" pode ser trocado por qual conectivo sem mudar a estrutura?",
+   "verso": "**Contudo** (ou mas, porém, todavia, entretanto): **oposição**. \"Embora\", \"ainda que\" e \"conquanto\" são de **concessão** e pedem subjuntivo."
+  },
+  {
+   "lugar": [
+    "Sintaxe",
+    "Conectivos"
+   ],
+   "frente": "\"Choveu, **por isso** as ruas alagaram.\" O que vem depois de \"por isso\" é causa ou consequência?",
+   "verso": "**Consequência** (as ruas alagaram). A causa é a chuva."
+  },
+  {
+   "lugar": [
+    "Sintaxe",
+    "Conectivos"
+   ],
+   "frente": "\"Ou melhor\", \"isto é\", \"ou seja\": que relação?",
+   "verso": "**Reformulação**: explicam ou precisam melhor o que foi dito antes."
+  },
+  {
+   "lugar": [
+    "Sintaxe",
+    "Conectivos"
+   ],
+   "frente": "\"Visto que\", \"porquanto\", \"já que\" × \"conquanto\": qual é de concessão?",
+   "verso": "**Conquanto** (= embora). Os outros três são de **causa**."
+  },
+  {
+   "lugar": [
+    "Sintaxe",
+    "Conectivos"
+   ],
+   "frente": "\"Pois\" antes do verbo × \"pois\" depois do verbo (entre vírgulas):",
+   "verso": "Antes do verbo: **explicativo** (= porque). Depois do verbo, entre vírgulas: **conclusivo** (= portanto)."
+  },
+  {
+   "lugar": [
+    "Sintaxe",
+    "Conectivos"
+   ],
+   "frente": "Embora + qual modo verbal?",
+   "verso": "**Subjuntivo**: \"Embora a taxa **fosse** alta…\" (\"embora a taxa **era**\" está errado)."
+  }
+ ],
+ "fontes": [
+  "Classificação tradicional das conjunções (coordenativas e subordinativas); os usos cobrados conferidos nos gabaritos oficiais das provas Banese 2012 (FCC) e Banestes 2018 e 2023 (FGV) que você fez"
+ ]
+}
