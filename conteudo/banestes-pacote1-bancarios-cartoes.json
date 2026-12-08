@@ -1,0 +1,67 @@
+{
+ "materia": "Conhecimentos Bancários",
+ "cartoes": [
+  {
+   "lugar": [
+    "Mercado financeiro e de capitais",
+    "Política monetária e Copom"
+   ],
+   "frente": "Quem define a META da Selic? E quem age para a Selic do dia ficar perto dela?",
+   "verso": "A **meta**: o **Copom**. A execução: o **Banco Central**, comprando e vendendo **títulos públicos federais** no mercado aberto, todos os dias."
+  },
+  {
+   "lugar": [
+    "Mercado financeiro e de capitais",
+    "Política monetária e Copom"
+   ],
+   "frente": "O BC **compra** títulos públicos no mercado aberto. O que acontece com o dinheiro e com a Selic do dia?",
+   "verso": "Entra dinheiro (**expansão** da liquidez) → a Selic **cai**. Macete: \"BC **C**ompra → **C**ai\"."
+  },
+  {
+   "lugar": [
+    "Mercado financeiro e de capitais",
+    "Política monetária e Copom"
+   ],
+   "frente": "O BC **vende** títulos públicos no mercado aberto. O que acontece?",
+   "verso": "Sai dinheiro (**contração** da liquidez) → a Selic **sobe**."
+  },
+  {
+   "lugar": [
+    "Mercado financeiro e de capitais",
+    "Política monetária e Copom"
+   ],
+   "frente": "A Selic do dia está ACIMA da meta. O que o BC faz?",
+   "verso": "**Compra** títulos: põe dinheiro no mercado até a taxa cair para a meta."
+  },
+  {
+   "lugar": [
+    "Produtos e serviços bancários",
+    "Contas"
+   ],
+   "frente": "Poupança: qual é o adicional quando a meta da Selic é MAIOR que 8,5% ao ano? E quando é 8,5% ou menos?",
+   "verso": "Maior que 8,5%: **0,5% ao mês**. Até 8,5%: **70% da meta da Selic**, mensalizada. Sempre **+ TR** (Lei 8.177, art. 12)."
+  },
+  {
+   "lugar": [
+    "Instituições financeiras e de pagamento",
+    "Tipos e funções"
+   ],
+   "frente": "SCD × SEP: qual empresta o próprio dinheiro?",
+   "verso": "A **SCD** (capital próprio). A **SEP** só faz a ponte entre credores e devedores e é **proibida** de emprestar recursos próprios."
+  },
+  {
+   "lugar": [
+    "Instituições financeiras e de pagamento",
+    "Tipos e funções"
+   ],
+   "frente": "A SCD pode captar recursos do público?",
+   "verso": "**Não**, exceto emitindo **ações** (Res. CMN 5.050, art. 10, I)."
+  }
+ ],
+ "fontes": [
+  "Banco Central do Brasil, páginas \"Taxa Selic\" e \"Copom\" (bcb.gov.br, lidas em 08/12/2026): o Copom define a meta; o BC compra e vende títulos públicos federais no mercado aberto para a Selic efetiva ficar na meta; a Selic é a taxa média das compromissadas de um dia com títulos públicos federais",
+  "Direção das operações (comprar títulos = mais dinheiro e Selic para baixo; vender = menos dinheiro e Selic para cima) conferida nos gabaritos oficiais da prova Banestes 2018 (FGV), questões 54 e 55",
+  "Lei 8.177/1991, art. 12, II, \"a\" e \"b\", e §§ 1º a 4º (redação da Lei 12.703/2012) — planalto.gov.br, lido em 08/12/2026",
+  "Resolução CMN 5.050/2022 (SCD e SEP), arts. 3º, 5º, 7º, 10, 11, 13, 15, 16, 22 e 24, com a redação da Resolução CMN 5.159/2024 — bcb.gov.br, texto vigente lido em 08/12/2026"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "materia": "Matemática Financeira",
+ "cartoes": [
+  {
+   "lugar": [
+    "Descontos",
+    "Comercial × racional: o roteiro"
+   ],
+   "frente": "Valor atual, valor líquido e valor descontado: são a mesma coisa?",
+   "verso": "**Sim**: é o que se recebe hoje (A). O **desconto** é outra coisa: D = N − A."
+  },
+  {
+   "lugar": [
+    "Descontos",
+    "Comercial × racional: o roteiro"
+   ],
+   "frente": "Desconto comercial (\"por fora\"): a taxa incide sobre qual valor?",
+   "verso": "Sobre o **nominal** (N). Simples: A = N · (1 − d·n). Composto: A = N · (1 − d)ⁿ."
+  },
+  {
+   "lugar": [
+    "Descontos",
+    "Comercial × racional: o roteiro"
+   ],
+   "frente": "Desconto racional (\"por dentro\"): como calcular?",
+   "verso": "É juro ao contrário. Simples: A = N ÷ (1 + i·n). Composto: A = N ÷ (1 + i)ⁿ."
+  },
+  {
+   "lugar": [
+    "Descontos",
+    "Comercial × racional: o roteiro"
+   ],
+   "frente": "Mesma taxa e prazo: qual desconto é maior, o comercial ou o racional?",
+   "verso": "O **comercial** (calcula sobre o nominal, que é o valor maior)."
+  },
+  {
+   "lugar": [
+    "Amortização",
+    "SAC"
+   ],
+   "frente": "SAC: como achar a prestação k?",
+   "verso": "Amortização = dívida ÷ n. Saldo ANTES de k = dívida − (k − 1) × amortização. Prestação = amortização + taxa × saldo antes."
+  },
+  {
+   "lugar": [
+    "Amortização",
+    "SAC"
+   ],
+   "frente": "SAC: a última prestação é…",
+   "verso": "Amortização + taxa × **uma** amortização (o saldo antes da última é uma amortização só)."
+  }
+ ],
+ "fontes": [
+  "Todas as contas conferidas em Python com frações exatas (fractions.Fraction)"
+ ]
+}

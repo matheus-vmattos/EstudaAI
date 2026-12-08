@@ -595,6 +595,74 @@
       "descricao": "23 questões novas para fixar os macetes do vídeo do Wagner Aguiar: ciclos pelo resto da divisão, pior caso (mínimo para ter certeza), calendários, só um diz a verdade (ou só um mente) e soma de termos. Cada resolução mostra o passo do macete. Contas conferidas em Python.",
       "arquivo": "banestes-macetes-logica.json",
       "data": "2026-12-03"
+    },
+    {
+      "id": "banestes-pacote1-bancarios-anotacoes-v1",
+      "tipo": "anotacoes",
+      "titulo": "Anotações: mercado aberto e Copom, regra da poupança, fintechs SCD × SEP",
+      "descricao": "Explicação passo a passo do que você errou nas provas reais: quem decide e quem executa a Selic, a gangorra compra/venda, a regra 0,5% × 70% e a diferença SCD × SEP.",
+      "arquivo": "banestes-pacote1-bancarios-anotacoes.json",
+      "data": "2026-12-08",
+      "versaoMinima": "0.1.19"
+    },
+    {
+      "id": "banestes-pacote1-portugues-anotacoes-v1",
+      "tipo": "anotacoes",
+      "titulo": "Anotações: conectivos (o teste da troca)",
+      "descricao": "Tabela de relações de sentido com o conectivo-modelo de cada uma e os 4 erros que você cometeu nas provas.",
+      "arquivo": "banestes-pacote1-portugues-anotacoes.json",
+      "data": "2026-12-08",
+      "versaoMinima": "0.1.19"
+    },
+    {
+      "id": "banestes-pacote1-mf-anotacoes-v1",
+      "tipo": "anotacoes",
+      "titulo": "Anotações: comercial × racional (roteiro) e SAC (qualquer prestação)",
+      "descricao": "Roteiro de 3 passos para descontos, o \"era comercial, e se fosse racional?\" e a prestação k do SAC, com as questões das suas provas refeitas.",
+      "arquivo": "banestes-pacote1-mf-anotacoes.json",
+      "data": "2026-12-08",
+      "versaoMinima": "0.1.19"
+    },
+    {
+      "id": "banestes-pacote1-bancarios-cartoes-v1",
+      "tipo": "cartoes",
+      "titulo": "Flashcards: mercado aberto, poupança e fintechs",
+      "descricao": "7 cartões. Entram no mapa do edital; o que já existir não duplica.",
+      "arquivo": "banestes-pacote1-bancarios-cartoes.json",
+      "data": "2026-12-08"
+    },
+    {
+      "id": "banestes-pacote1-portugues-cartoes-v1",
+      "tipo": "cartoes",
+      "titulo": "Flashcards: conectivos",
+      "descricao": "6 cartões. Entram no mapa do edital; o que já existir não duplica.",
+      "arquivo": "banestes-pacote1-portugues-cartoes.json",
+      "data": "2026-12-08"
+    },
+    {
+      "id": "banestes-pacote1-mf-cartoes-v1",
+      "tipo": "cartoes",
+      "titulo": "Flashcards: descontos e SAC",
+      "descricao": "6 cartões. Entram no mapa do edital; o que já existir não duplica.",
+      "arquivo": "banestes-pacote1-mf-cartoes.json",
+      "data": "2026-12-08"
+    },
+    {
+      "id": "banestes-pacote1-simulado-v1",
+      "tipo": "simulado",
+      "titulo": "Pacote rápido: Copom, fintechs, conectivos, descontos e SAC",
+      "descricao": "16 questões FCC misturadas, cada uma com a resolução passo a passo, o porquê de cada alternativa errada e a busca da vídeo-aula.",
+      "arquivo": "banestes-pacote1-simulado.json",
+      "data": "2026-12-08"
+    },
+    {
+      "id": "banestes-missao6-v1",
+      "tipo": "missao",
+      "titulo": "Missão: pacote rápido (08/12 a 14/12)",
+      "descricao": "Ler, fixar e testar as 5 regras que mais te derrubaram nas provas reais e que estão no edital.",
+      "arquivo": "banestes-missao6.json",
+      "data": "2026-12-08",
+      "versaoMinima": "0.1.27"
     }
   ]
 }

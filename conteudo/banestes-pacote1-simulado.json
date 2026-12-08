@@ -1,0 +1,454 @@
+{
+ "tema": "Pacote rápido: Copom, fintechs, conectivos, descontos e SAC",
+ "banca": "FCC",
+ "questoes": [
+  {
+   "enunciado": "Sobre a taxa Selic e a atuação do Banco Central do Brasil, é correto afirmar:",
+   "resolucao": "Separe quem DECIDE de quem EXECUTA: o Copom (Presidente e Diretores do BC) decide a meta da Selic; o Banco Central, no mercado aberto, executa todos os dias, comprando e vendendo títulos públicos federais (emitidos pelo Tesouro). A meta de inflação é do CMN.",
+   "topico": "Mercado aberto: como o BC leva a Selic à meta",
+   "conceito": "O Copom define a META da Selic; o BC compra e vende títulos públicos para a Selic do dia ficar nela. Comprar = entra dinheiro = Selic cai. Vender = sai dinheiro = Selic sobe.",
+   "materia": "Conhecimentos Bancários",
+   "videoaula": {
+    "busca": "operações de mercado aberto compra e venda de títulos Selic Copom concurso bancário",
+    "canais": []
+   },
+   "alternativas": {
+    "A": "O Copom define a meta para a taxa Selic, e o Banco Central atua diariamente, comprando e vendendo títulos públicos federais, para que a taxa efetiva fique próxima dessa meta.",
+    "B": "O Conselho Monetário Nacional define a meta para a taxa Selic, e o Copom executa as operações de mercado aberto.",
+    "C": "A mesa de operações do mercado aberto define a meta para a taxa Selic, e o Copom zela para que a taxa diária fique próxima dela.",
+    "D": "A taxa Selic é a taxa média dos Certificados de Depósito Bancário (CDB) emitidos pelos bancos comerciais.",
+    "E": "O Copom define a meta para a inflação, e o Tesouro Nacional compra e vende títulos para manter a taxa Selic próxima dela."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: divisão de papéis descrita pelo próprio BC (bcb.gov.br, página do Copom).",
+    "B": "Inverteu: a meta da Selic é do Copom; o CMN fixa a meta de inflação.",
+    "C": "Inverteu os papéis: o Copom decide a meta; a mesa do BC executa.",
+    "D": "A Selic é a taxa média das compromissadas de um dia com títulos públicos federais, não dos CDBs.",
+    "E": "A meta de inflação é do CMN, e quem opera para a Selic é o Banco Central."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um título de R$ 6.600,00 foi resgatado 4 meses antes do vencimento, com desconto racional simples à taxa de 2,5% ao mês. O valor do desconto foi",
+   "resolucao": "Racional = juro ao contrário: A = 6.600 ÷ (1 + 0,025 × 4) = 6.600 ÷ 1,1 = 6.000. Desconto = N − A = 6.600 − 6.000 = R$ 600,00. (O comercial daria R$ 660: é sempre maior.)",
+   "topico": "Comercial × racional: o roteiro",
+   "conceito": "Comercial (por fora): taxa sobre o NOMINAL. Racional (por dentro): juro ao contrário, taxa sobre o ATUAL. Valor atual = líquido = descontado = o que se recebe; desconto = nominal − atual.",
+   "materia": "Matemática Financeira",
+   "videoaula": {
+    "busca": "desconto comercial e racional simples e composto concurso",
+    "canais": []
+   },
+   "alternativas": {
+    "A": "R$ 165,00.",
+    "B": "R$ 600,00.",
+    "C": "R$ 660,00.",
+    "D": "R$ 5.940,00.",
+    "E": "R$ 6.000,00."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Fez o desconto comercial de um mês só.",
+    "B": "Certa: Racional = juro ao contrário: A = 6.600 ÷ (1 + 0,025 × 4) = 6.600 ÷ 1,1 = 6.000. Desconto = N − A = 6.600 − 6.000 = R$ 600,00. (O comercial daria R$ 660: é sempre maior.)",
+    "C": "Esse é o desconto COMERCIAL simples (sobre o nominal).",
+    "D": "Esse é o valor atual pelo comercial, não o desconto.",
+    "E": "Esse é o valor atual (R$ 6.000), não o desconto."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Após a última reunião do Comitê de Política Monetária (Copom), a taxa Selic efetiva passou a ser negociada ACIMA da meta fixada. Para trazê-la de volta à meta, o Banco Central do Brasil deve",
+   "resolucao": "Passo 1: a Selic do dia está ACIMA da meta, então precisa CAIR. Passo 2: para o juro cair, o BC põe dinheiro no mercado. Passo 3: o BC põe dinheiro COMPRANDO títulos públicos (ele paga os bancos por eles). Macete: \"BC Compra → Cai\".",
+   "topico": "Mercado aberto: como o BC leva a Selic à meta",
+   "conceito": "O Copom define a META da Selic; o BC compra e vende títulos públicos para a Selic do dia ficar nela. Comprar = entra dinheiro = Selic cai. Vender = sai dinheiro = Selic sobe.",
+   "materia": "Conhecimentos Bancários",
+   "videoaula": {
+    "busca": "operações de mercado aberto compra e venda de títulos Selic Copom concurso bancário",
+    "canais": []
+   },
+   "alternativas": {
+    "A": "solicitar ao Conselho Monetário Nacional a fixação de uma nova meta para a taxa Selic.",
+    "B": "elevar a meta da taxa Selic na reunião seguinte do Copom.",
+    "C": "emitir novos títulos da dívida pública para financiar o Tesouro Nacional.",
+    "D": "comprar títulos públicos federais no mercado, aumentando a quantidade de recursos disponíveis para os bancos.",
+    "E": "vender títulos públicos federais de sua carteira, retirando recursos do mercado."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "A meta da Selic é do Copom, não do CMN (o CMN fixa a meta de INFLAÇÃO).",
+    "B": "Subir a meta empurraria a taxa ainda mais para cima; o ajuste diário é feito no mercado aberto.",
+    "C": "Quem emite título público federal é o Tesouro Nacional, e emitir não é a forma de seguir a meta.",
+    "D": "Certa: a taxa está acima da meta e precisa cair. Comprando títulos, o BC paga os bancos e põe dinheiro no mercado: com mais dinheiro sobrando, o juro do dia cai até a meta.",
+    "E": "Vender tira dinheiro do mercado e faz a taxa SUBIR: o contrário do que se precisa."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma dívida de R$ 60.000,00 será paga em 120 prestações mensais pelo Sistema de Amortização Constante (SAC), à taxa de 1,5% ao mês, vencendo a primeira um mês após a contratação. O valor da última prestação é",
+   "resolucao": "Amortização = 60.000 ÷ 120 = 500. Antes da última, sobra uma amortização só: saldo = 500. Juros = 1,5% × 500 = 7,50. Última prestação = 500 + 7,50 = R$ 507,50.",
+   "topico": "Achar qualquer prestação (até a última)",
+   "conceito": "SAC: amortização = dívida ÷ n; juros da prestação k = taxa × saldo ANTES dela; prestação = amortização + juros.",
+   "materia": "Matemática Financeira",
+   "videoaula": {
+    "busca": "SAC sistema de amortização constante questões concurso banco",
+    "canais": []
+   },
+   "alternativas": {
+    "A": "R$ 500,00.",
+    "B": "R$ 507,50.",
+    "C": "R$ 900,00.",
+    "D": "R$ 1.392,50.",
+    "E": "R$ 1.400,00."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Esse é só a amortização; falta o juro sobre o saldo antes da última.",
+    "B": "Certa: Amortização = 60.000 ÷ 120 = 500. Antes da última, sobra uma amortização só: saldo = 500. Juros = 1,5% × 500 = 7,50. Última prestação = 500 + 7,50 = R$ 507,50.",
+    "C": "Esse é o juro da PRIMEIRA prestação.",
+    "D": "Essa é a SEGUNDA prestação.",
+    "E": "Essa é a PRIMEIRA prestação."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "O cliente não leu as cláusulas do contrato, por isso pagou uma tarifa que desconhecia.\nO segmento introduzido por \"por isso\" exprime, em relação ao que vem antes,",
+   "resolucao": "Leia como uma seta: [não leu o contrato] → POR ISSO → [pagou a tarifa]. O que está antes da seta é a causa; o que vem depois é a consequência (ou conclusão). Troque por \"portanto\": o sentido se mantém.",
+   "topico": "Conectivos",
+   "conceito": "Ache a relação de sentido trocando pelo conectivo-modelo: mas (oposição), portanto (conclusão), porque (causa), embora (concessão, com subjuntivo), se (condição), para que (finalidade).",
+   "materia": "Português",
+   "videoaula": {
+    "busca": "conjunções coordenativas e subordinativas relação de sentido concurso",
+    "canais": [
+     "Prof. Rosenthal"
+    ]
+   },
+   "alternativas": {
+    "A": "consequência.",
+    "B": "condição.",
+    "C": "causa.",
+    "D": "finalidade.",
+    "E": "concessão."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: pagar a tarifa é o resultado de não ter lido o contrato.",
+    "B": "Condição seria \"se não ler…\"; aqui o fato já aconteceu.",
+    "C": "A causa é a primeira parte (não leu); o que vem depois de \"por isso\" é o efeito.",
+    "D": "Finalidade é o objetivo (para que…); ninguém pagou a tarifa com esse objetivo.",
+    "E": "Concessão é um obstáculo que não impede o fato (embora…)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um título de valor nominal R$ 15.000,00 foi descontado 3 meses antes do vencimento, pelo desconto comercial simples, à taxa de 36% ao ano. O valor líquido recebido foi",
+   "resolucao": "Passo 1, unidade: 36% ao ano ÷ 12 = 3% ao mês. Passo 2, comercial = taxa sobre o NOMINAL: D = 15.000 × 0,03 × 3 = 1.350. Passo 3, valor líquido = N − D = 15.000 − 1.350 = R$ 13.650,00.",
+   "topico": "Comercial × racional: o roteiro",
+   "conceito": "Comercial (por fora): taxa sobre o NOMINAL. Racional (por dentro): juro ao contrário, taxa sobre o ATUAL. Valor atual = líquido = descontado = o que se recebe; desconto = nominal − atual.",
+   "materia": "Matemática Financeira",
+   "videoaula": {
+    "busca": "desconto comercial e racional simples e composto concurso",
+    "canais": []
+   },
+   "alternativas": {
+    "A": "R$ 1.350,00.",
+    "B": "R$ 9.600,00.",
+    "C": "R$ 13.650,00.",
+    "D": "R$ 13.761,47.",
+    "E": "R$ 14.550,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Esse é o DESCONTO (R$ 1.350), não o valor líquido.",
+    "B": "Usou a taxa anual inteira para 3 meses; converta: 36% ao ano = 3% ao mês.",
+    "C": "Certa: Passo 1, unidade: 36% ao ano ÷ 12 = 3% ao mês. Passo 2, comercial = taxa sobre o NOMINAL: D = 15.000 × 0,03 × 3 = 1.350. Passo 3, valor líquido = N − D = 15.000 − 1.350 = R$ 13.650,00.",
+    "D": "Esse é o racional simples (por dentro); o enunciado pede o comercial.",
+    "E": "Contou só 1 mês."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um empréstimo de R$ 24.000,00 será pago em 8 prestações mensais pelo SAC, à taxa de 3% ao mês. O valor da 4ª prestação é",
+   "resolucao": "Amortização = 24.000 ÷ 8 = 3.000. Saldo ANTES da 4ª = 24.000 − 3 × 3.000 = 15.000. Juros = 3% × 15.000 = 450. 4ª prestação = 3.000 + 450 = R$ 3.450,00.",
+   "topico": "Achar qualquer prestação (até a última)",
+   "conceito": "SAC: amortização = dívida ÷ n; juros da prestação k = taxa × saldo ANTES dela; prestação = amortização + juros.",
+   "materia": "Matemática Financeira",
+   "videoaula": {
+    "busca": "SAC sistema de amortização constante questões concurso banco",
+    "canais": []
+   },
+   "alternativas": {
+    "A": "R$ 3.000,00.",
+    "B": "R$ 3.360,00.",
+    "C": "R$ 3.450,00.",
+    "D": "R$ 3.540,00.",
+    "E": "R$ 3.720,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Esse é só a amortização.",
+    "B": "Usou o saldo DEPOIS da 4ª prestação.",
+    "C": "Certa: Amortização = 24.000 ÷ 8 = 3.000. Saldo ANTES da 4ª = 24.000 − 3 × 3.000 = 15.000. Juros = 3% × 15.000 = 450. 4ª prestação = 3.000 + 450 = R$ 3.450,00.",
+    "D": "Usou o saldo antes da 3ª (é a 3ª prestação).",
+    "E": "Juros sobre a dívida inteira: isso só vale para a 1ª."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "O atendimento daquela agência foi rápido, ou melhor, foi imediato: o cliente nem precisou esperar.\nA expressão \"ou melhor\" foi empregada para",
+   "resolucao": "\"Ou melhor\", \"isto é\", \"ou seja\" introduzem uma reformulação: a pessoa diz de novo, com mais precisão. Na sua prova de 2018, o gabarito para \"ou melhor\" foi justamente \"explicar melhor algo escrito antes\", e não \"corrigir um erro\".",
+   "topico": "Conectivos",
+   "conceito": "Ache a relação de sentido trocando pelo conectivo-modelo: mas (oposição), portanto (conclusão), porque (causa), embora (concessão, com subjuntivo), se (condição), para que (finalidade).",
+   "materia": "Português",
+   "videoaula": {
+    "busca": "conjunções coordenativas e subordinativas relação de sentido concurso",
+    "canais": [
+     "Prof. Rosenthal"
+    ]
+   },
+   "alternativas": {
+    "A": "indicar a conclusão de um raciocínio.",
+    "B": "apresentar a causa do atendimento rápido.",
+    "C": "introduzir uma ideia oposta à anterior.",
+    "D": "estabelecer uma condição para o atendimento.",
+    "E": "reformular e precisar o que foi dito antes."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Conclusão seria \"portanto\"; aqui só se ajusta a palavra.",
+    "B": "A causa viria com \"porque\"; \"ou melhor\" não explica o motivo.",
+    "C": "Não há oposição: imediato reforça rápido.",
+    "D": "Condição seria \"se…\".",
+    "E": "Certa: \"imediato\" diz com mais exatidão o que \"rápido\" já começava a dizer."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 8.177/1991, além da remuneração básica, os depósitos de poupança recebem uma remuneração adicional que, enquanto a meta da taxa Selic ao ano for SUPERIOR a 8,5%, corresponde a",
+   "resolucao": "A poupança rende TR + um adicional que depende da META da Selic: meta acima de 8,5% ao ano → 0,5% ao mês; meta de 8,5% ou menos → 70% da meta, mensalizada. Vale a meta vigente no início do período de rendimento.",
+   "topico": "Poupança: quanto rende (regra da lei)",
+   "conceito": "Poupança = TR + adicional. Meta da Selic acima de 8,5% a.a.: 0,5% ao mês. Até 8,5%: 70% da meta da Selic, mensalizada (Lei 8.177/1991, art. 12).",
+   "materia": "Conhecimentos Bancários",
+   "videoaula": {
+    "busca": "regra da poupança 0,5% ao mês 70% da Selic concurso bancário",
+    "canais": []
+   },
+   "alternativas": {
+    "A": "70% da meta da taxa Selic ao ano, mensalizada.",
+    "B": "70% da taxa Selic diária, apurada no dia do aniversário da conta.",
+    "C": "100% da variação do Certificado de Depósito Interbancário (CDI).",
+    "D": "juros de 0,5% ao mês.",
+    "E": "juros de 0,5% ao ano."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Essa é a regra quando a meta é de 8,5% ou MENOS (art. 12, II, \"b\").",
+    "B": "O parâmetro é a META da Selic, não a taxa diária.",
+    "C": "O CDI não entra na conta da poupança.",
+    "D": "Certa: art. 12, II, \"a\".",
+    "E": "É 0,5% ao MÊS, não ao ano."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um título foi descontado 2 meses antes do vencimento pelo desconto comercial composto, à taxa de 25% ao mês, e o valor atual foi R$ 2.812,50. Se, com a mesma taxa e o mesmo prazo, o desconto fosse racional composto, o valor atual seria",
+   "resolucao": "Passo 1, volte ao nominal pelo comercial composto: N = 2.812,50 ÷ 0,75² = 2.812,50 ÷ 0,5625 = 5.000. Passo 2, aplique o racional composto: A = 5.000 ÷ 1,25² = 5.000 ÷ 1,5625 = R$ 3.200,00.",
+   "topico": "Comercial × racional: o roteiro",
+   "conceito": "Comercial (por fora): taxa sobre o NOMINAL. Racional (por dentro): juro ao contrário, taxa sobre o ATUAL. Valor atual = líquido = descontado = o que se recebe; desconto = nominal − atual.",
+   "materia": "Matemática Financeira",
+   "videoaula": {
+    "busca": "desconto comercial e racional simples e composto concurso",
+    "canais": []
+   },
+   "alternativas": {
+    "A": "R$ 1.800,00.",
+    "B": "R$ 3.200,00.",
+    "C": "R$ 3.333,33.",
+    "D": "R$ 4.394,53.",
+    "E": "R$ 5.000,00."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Aplicou o racional sobre o valor ATUAL; volte primeiro ao nominal.",
+    "B": "Certa: Passo 1, volte ao nominal pelo comercial composto: N = 2.812,50 ÷ 0,75² = 2.812,50 ÷ 0,5625 = 5.000. Passo 2, aplique o racional composto: A = 5.000 ÷ 1,25² = 5.000 ÷ 1,5625 = R$ 3.200,00.",
+    "C": "Usou o racional SIMPLES.",
+    "D": "Capitalizou o valor atual em vez de achar o nominal pelo comercial.",
+    "E": "Esse é o valor nominal; falta aplicar o desconto racional."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Na sociedade de empréstimo entre pessoas (SEP), conforme a Resolução CMN nº 5.050/2022,",
+   "resolucao": "SEP = \"Entre Pessoas\": ela só faz a ponte. O dinheiro sai dos credores e vai para os devedores pela plataforma; a SEP não empresta o que é dela, não garante o pagamento e não adianta dinheiro de ninguém.",
+   "topico": "Fintechs de crédito: SCD × SEP",
+   "conceito": "SCD empresta o próprio dinheiro (capital próprio) e não capta do público, salvo por ações. SEP só aproxima credores e devedores, sem recursos próprios e sem garantir o pagamento.",
+   "materia": "Conhecimentos Bancários",
+   "videoaula": {
+    "busca": "fintechs de crédito SCD SEP conhecimentos bancários",
+    "canais": []
+   },
+   "alternativas": {
+    "A": "a sociedade é instituição de pagamento e, por isso, não depende de autorização do Banco Central.",
+    "B": "a própria SEP se coobriga perante os credores, garantindo o pagamento das operações que intermedeia.",
+    "C": "o credor pessoa natural pode contratar com um mesmo devedor, na mesma SEP, operações sem qualquer limite de valor.",
+    "D": "os recursos podem ser transferidos aos devedores antes de os credores os disponibilizarem.",
+    "E": "os recursos coletados dos credores são direcionados aos devedores após negociação em plataforma eletrônica, sendo vedado à SEP realizar empréstimos com recursos próprios."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "A SEP é instituição FINANCEIRA (art. 11) e depende de autorização do BC (art. 13).",
+    "B": "É vedado à SEP coobrigar-se ou prestar garantia (art. 22, III).",
+    "C": "Há limite de R$ 15.000 em saldo devedor por credor e devedor na mesma SEP, salvo investidor qualificado (art. 24).",
+    "D": "É vedado transferir aos devedores antes da disponibilização pelos credores (art. 22, V).",
+    "E": "Certa: arts. 16 e 22, I."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Nos termos da Resolução CMN nº 5.050/2022, a sociedade de crédito direto (SCD)",
+   "resolucao": "SCD = \"Dinheiro Dela\": empresta capital próprio (e, desde 2024, repasses do BNDES), só por plataforma eletrônica, e não pode captar do público, exceto emitindo ações. É instituição financeira, S.A., e precisa de autorização do BC.",
+   "topico": "Fintechs de crédito: SCD × SEP",
+   "conceito": "SCD empresta o próprio dinheiro (capital próprio) e não capta do público, salvo por ações. SEP só aproxima credores e devedores, sem recursos próprios e sem garantir o pagamento.",
+   "materia": "Conhecimentos Bancários",
+   "videoaula": {
+    "busca": "fintechs de crédito SCD SEP conhecimentos bancários",
+    "canais": []
+   },
+   "alternativas": {
+    "A": "realiza empréstimos e financiamentos exclusivamente por meio de plataforma eletrônica, sendo-lhe vedado captar recursos do público, exceto mediante emissão de ações.",
+    "B": "não é instituição financeira e, por isso, dispensa autorização do Banco Central para funcionar.",
+    "C": "pode participar livremente do capital de outras instituições financeiras.",
+    "D": "pode captar depósitos à vista do público para financiar suas operações de crédito.",
+    "E": "apenas aproxima credores e devedores, sendo proibida de emprestar com recursos próprios."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: arts. 7º e 10, I.",
+    "B": "A SCD É instituição financeira (art. 3º) e depende de autorização do BC (art. 5º).",
+    "C": "É vedado à SCD participar do capital de instituições financeiras (art. 10, II).",
+    "D": "Captar do público é vedado, salvo por emissão de ações (art. 10, I).",
+    "E": "Essa é a SEP. A SCD empresta justamente com capital próprio."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma duplicata de valor nominal R$ 5.000,00, com vencimento em 2 meses, foi descontada hoje pelo desconto comercial composto, à taxa de 10% ao mês. O valor descontado (valor atual) foi",
+   "resolucao": "Comercial composto: A = N · (1 − d)ⁿ = 5.000 × 0,9 × 0,9 = 5.000 × 0,81 = R$ 4.050,00. Lembre: \"valor descontado\" = valor atual (o que se recebe), não o desconto.",
+   "topico": "Comercial × racional: o roteiro",
+   "conceito": "Comercial (por fora): taxa sobre o NOMINAL. Racional (por dentro): juro ao contrário, taxa sobre o ATUAL. Valor atual = líquido = descontado = o que se recebe; desconto = nominal − atual.",
+   "materia": "Matemática Financeira",
+   "videoaula": {
+    "busca": "desconto comercial e racional simples e composto concurso",
+    "canais": []
+   },
+   "alternativas": {
+    "A": "R$ 950,00.",
+    "B": "R$ 4.000,00.",
+    "C": "R$ 4.050,00.",
+    "D": "R$ 4.132,23.",
+    "E": "R$ 4.166,67."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Esse é o desconto (R$ 950), não o valor descontado.",
+    "B": "Esse é o comercial SIMPLES (10% × 2 de uma vez).",
+    "C": "Certa: Comercial composto: A = N · (1 − d)ⁿ = 5.000 × 0,9 × 0,9 = 5.000 × 0,81 = R$ 4.050,00. Lembre: \"valor descontado\" = valor atual (o que se recebe), não o desconto.",
+    "D": "Esse é o racional composto (dividiu por 1,1²).",
+    "E": "Esse é o racional simples."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Embora a taxa fosse alta, o cliente aceitou o empréstimo.\nMantendo-se o sentido e a correção, a frase pode ser reescrita assim:",
+   "resolucao": "Concessão (embora, ainda que, conquanto + subjuntivo) e oposição (mas, porém, contudo + indicativo) dizem a mesma coisa: houve um obstáculo e, mesmo assim, o fato aconteceu. Para reescrever, troque o conectivo E ajuste o verbo: \"embora fosse\" → \"era…, mas\".",
+   "topico": "Conectivos",
+   "conceito": "Ache a relação de sentido trocando pelo conectivo-modelo: mas (oposição), portanto (conclusão), porque (causa), embora (concessão, com subjuntivo), se (condição), para que (finalidade).",
+   "materia": "Português",
+   "videoaula": {
+    "busca": "conjunções coordenativas e subordinativas relação de sentido concurso",
+    "canais": [
+     "Prof. Rosenthal"
+    ]
+   },
+   "alternativas": {
+    "A": "Embora a taxa era alta, o cliente aceitou o empréstimo.",
+    "B": "Se a taxa fosse alta, o cliente aceitaria o empréstimo.",
+    "C": "Como a taxa era alta, o cliente aceitou o empréstimo.",
+    "D": "A taxa era alta, portanto o cliente aceitou o empréstimo.",
+    "E": "A taxa era alta, mas o cliente aceitou o empréstimo."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "\"Embora\" exige subjuntivo (\"fosse\"), não indicativo (\"era\").",
+    "B": "\"Se\" cria uma hipótese; no original o fato aconteceu.",
+    "C": "\"Como\" no início é de causa: diria que ele aceitou POR CAUSA da taxa alta.",
+    "D": "\"Portanto\" é de conclusão: mesmo erro de sentido da causa.",
+    "E": "Certa: a concessão (embora + subjuntivo) vira oposição (mas + indicativo), e o sentido de contraste se mantém."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Os juros subiram no último trimestre; o volume de empréstimos, no entanto, continuou crescendo.\nSem prejuízo da correção e do sentido, o elemento \"no entanto\" pode ser substituído por",
+   "resolucao": "Teste da troca: os juros subiram, MAS os empréstimos cresceram. Há quebra de expectativa entre duas orações completas → oposição → mas, porém, contudo, todavia, entretanto. \"Conquanto/embora\" também indicam contraste, mas são concessivos e pedem subjuntivo (\"conquanto os juros tivessem subido…\"), por isso não entram no mesmo lugar sem reescrever.",
+   "topico": "Conectivos",
+   "conceito": "Ache a relação de sentido trocando pelo conectivo-modelo: mas (oposição), portanto (conclusão), porque (causa), embora (concessão, com subjuntivo), se (condição), para que (finalidade).",
+   "materia": "Português",
+   "videoaula": {
+    "busca": "conjunções coordenativas e subordinativas relação de sentido concurso",
+    "canais": [
+     "Prof. Rosenthal"
+    ]
+   },
+   "alternativas": {
+    "A": "contudo",
+    "B": "à medida que",
+    "C": "conquanto",
+    "D": "porquanto",
+    "E": "portanto"
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: \"no entanto\" e \"contudo\" são de oposição (adversativas) e ligam duas orações completas.",
+    "B": "\"À medida que\" é de proporção.",
+    "C": "\"Conquanto\" é de concessão (= embora) e exigiria o verbo no subjuntivo: mudaria a estrutura.",
+    "D": "\"Porquanto\" é de causa (= porque): mudaria o sentido.",
+    "E": "\"Portanto\" é de conclusão: diria que o crescimento é consequência da alta dos juros."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Em determinado dia, a mesa de operações do mercado aberto do Banco Central vendeu títulos públicos federais que estavam em sua carteira. O efeito esperado dessa operação é",
+   "resolucao": "Quem VENDE título RECEBE dinheiro: o BC recolhe reservas dos bancos (contração da liquidez). Dinheiro mais escasso = dinheiro mais caro = Selic do dia SOBE. Use a tabela: compra → expande → cai; vende → contrai → sobe.",
+   "topico": "Mercado aberto: como o BC leva a Selic à meta",
+   "conceito": "O Copom define a META da Selic; o BC compra e vende títulos públicos para a Selic do dia ficar nela. Comprar = entra dinheiro = Selic cai. Vender = sai dinheiro = Selic sobe.",
+   "materia": "Conhecimentos Bancários",
+   "videoaula": {
+    "busca": "operações de mercado aberto compra e venda de títulos Selic Copom concurso bancário",
+    "canais": []
+   },
+   "alternativas": {
+    "A": "a alteração automática da meta da taxa Selic definida pelo Copom.",
+    "B": "o aumento da liquidez do mercado e a pressão para a ALTA da taxa Selic efetiva.",
+    "C": "o aumento da liquidez do mercado e a pressão para a QUEDA da taxa Selic efetiva.",
+    "D": "a redução da liquidez do mercado e a pressão para a ALTA da taxa Selic efetiva.",
+    "E": "a redução da liquidez do mercado e a pressão para a QUEDA da taxa Selic efetiva."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "A meta só muda em reunião do Copom; a operação mexe na taxa do dia.",
+    "B": "Vender títulos RETIRA dinheiro; não aumenta a liquidez.",
+    "C": "Esse é o efeito da COMPRA de títulos, não da venda.",
+    "D": "Certa: ao vender, o BC recebe dinheiro dos bancos; sobra menos dinheiro e o juro do dia sobe.",
+    "E": "A primeira parte está certa, a segunda não: com menos dinheiro, o juro sobe."
+   },
+   "habilidade": "aplicar regra"
+  }
+ ],
+ "fontes": [
+  "Banco Central do Brasil, páginas \"Taxa Selic\" e \"Copom\" (bcb.gov.br, lidas em 08/12/2026): o Copom define a meta; o BC compra e vende títulos públicos federais no mercado aberto para a Selic efetiva ficar na meta; a Selic é a taxa média das compromissadas de um dia com títulos públicos federais",
+  "Direção das operações (comprar títulos = mais dinheiro e Selic para baixo; vender = menos dinheiro e Selic para cima) conferida nos gabaritos oficiais da prova Banestes 2018 (FGV), questões 54 e 55",
+  "Lei 8.177/1991, art. 12, II, \"a\" e \"b\", e §§ 1º a 4º (redação da Lei 12.703/2012) — planalto.gov.br, lido em 08/12/2026",
+  "Resolução CMN 5.050/2022 (SCD e SEP), arts. 3º, 5º, 7º, 10, 11, 13, 15, 16, 22 e 24, com a redação da Resolução CMN 5.159/2024 — bcb.gov.br, texto vigente lido em 08/12/2026",
+  "Classificação tradicional das conjunções (coordenativas e subordinativas); os usos cobrados conferidos nos gabaritos oficiais das provas Banese 2012 (FCC) e Banestes 2018 e 2023 (FGV) que você fez",
+  "Todas as contas conferidas em Python com frações exatas (fractions.Fraction)"
+ ]
+}

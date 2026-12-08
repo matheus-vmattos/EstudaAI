@@ -1,0 +1,15 @@
+{
+ "materia": "Português",
+ "notas": [
+  {
+   "lugar": [
+    "Sintaxe",
+    "Conectivos"
+   ],
+   "texto": "## Conectivos: o sentido vem antes do nome\n\nA banca quase nunca pede o nome da conjunção. Ela pede: **\"que relação de sentido o conectivo exprime?\"** ou **\"por qual conectivo dá para trocar sem mudar o sentido?\"**\n\n### O teste da troca\nTroque o conectivo por um **conectivo-modelo**. Se a frase continua com o mesmo sentido, você achou a relação.\n\n| Relação | Conectivo-modelo | Outros do mesmo grupo |\n|---|---|---|\n| **Oposição** (adversativa) | **mas** | porém, contudo, todavia, entretanto, no entanto |\n| **Conclusão** | **portanto** | logo, por isso, por conseguinte, então, assim |\n| **Explicação / causa** | **porque** | pois (antes do verbo), já que, visto que, porquanto, como (no início) |\n| **Concessão** | **embora** | ainda que, mesmo que, conquanto, apesar de que |\n| **Condição** | **se** | caso, desde que, contanto que |\n| **Finalidade** | **para que** | a fim de que |\n| **Proporção** | **à medida que** | à proporção que, quanto mais… mais |\n| **Tempo** | **quando** | assim que, logo que, enquanto |\n| **Reformulação** | **isto é** | ou seja, ou melhor, quer dizer |\n\n### Os 4 erros mais comuns (os seus)\n1. **Causa × consequência.** \"Choveu, **por isso** as ruas alagaram\": o que vem DEPOIS de \"por isso\" é a **consequência**; a chuva é a **causa**.\n2. **Oposição × concessão.** \"Mas/contudo\" ligam frases completas: \"A taxa era alta, **mas** ele aceitou\". \"Embora/conquanto\" pedem o verbo no **subjuntivo**: \"**Embora** a taxa **fosse** alta, ele aceitou\". Por isso \"no entanto\" se troca por **contudo**, e **não** por \"embora\", \"ainda que\" ou \"conquanto\": mudaria a estrutura.\n3. **\"Ou melhor\" não é erro corrigido.** Ele **reformula e precisa** o que foi dito: \"O poder não satisfaz, ou melhor, sempre exige mais\" (foi o gabarito da sua prova de 2018: \"explicar melhor algo escrito antes\").\n4. **Sinal de pontuação no lugar do conectivo.** Ponto, dois-pontos ou ponto e vírgula também carregam uma relação. Pergunte: a 2ª parte **explica** a 1ª (→ porque/pois), **conclui** (→ portanto) ou **opõe** (→ mas)?\n\n> **PEGADINHA** \"Pois\" **depois** do verbo, entre vírgulas, é **conclusivo** (\"Estudou; passará, pois, na prova\" = portanto). \"Pois\" **antes** do verbo é explicativo (\"Passou, pois estudou\" = porque).\n\n> **PEGADINHA** \"Visto que\", \"porquanto\" e \"já que\" são de **causa**; \"conquanto\" é de **concessão**. Parecem iguais e caem juntos nas alternativas."
+  }
+ ],
+ "fontes": [
+  "Classificação tradicional das conjunções (coordenativas e subordinativas); os usos cobrados conferidos nos gabaritos oficiais das provas Banese 2012 (FCC) e Banestes 2018 e 2023 (FGV) que você fez"
+ ]
+}
