@@ -27,6 +27,12 @@
     "D": "Rotativo é do cartão de crédito (Res. 4.549).",
     "E": "Certa: Res. BCB 96/2021, art. 3º, II (conta pós-paga), e Res. 3.919, art. 2º, I (débito ligado à conta à vista)."
    },
+   "enganos": {
+    "A": "errou as tarifas do cartão (Res. 3.919)",
+    "B": "confundiu o produto bancário com outro",
+    "C": "confundiu o produto bancário com outro",
+    "D": "confundiu o produto bancário com outro"
+   },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
   },
@@ -53,6 +59,12 @@
     "C": "É maioria simples, e o voto de qualidade é do Presidente.",
     "D": "Certa: art. 6º.",
     "E": "O Ministro da Fazenda não integra o Copom; o voto de qualidade é do Presidente do BC."
+   },
+   "enganos": {
+    "A": "trocou o papel do Copom e do CMN",
+    "B": "errou como o Copom vota e divulga",
+    "C": "errou como o Copom vota e divulga",
+    "E": "errou como o Copom vota e divulga"
    },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
@@ -81,6 +93,11 @@
     "D": "A resolução NÃO se aplica aos cartões consignados (art. 4º).",
     "E": "O rotativo só vai até o vencimento da fatura SEGUINTE."
    },
+   "enganos": {
+    "B": "errou as regras do parcelamento da fatura",
+    "C": "errou as regras do parcelamento da fatura",
+    "E": "errou o prazo do rotativo do cartão"
+   },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
   },
@@ -107,6 +124,12 @@
     "C": "São oito reuniões ordinárias, e o calendário sai até junho do ano anterior.",
     "D": "São oito reuniões ordinárias por ano.",
     "E": "Certa: art. 3º e parágrafo único."
+   },
+   "enganos": {
+    "A": "errou os prazos e o calendário do Copom",
+    "B": "errou os prazos e o calendário do Copom",
+    "C": "errou os prazos e o calendário do Copom",
+    "D": "errou os prazos e o calendário do Copom"
    },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
@@ -135,6 +158,12 @@
     "D": "Usou 10%; o teto é 2%.",
     "E": "Usou 20%; o teto é 2%."
    },
+   "enganos": {
+    "A": "errou o teto da multa de mora",
+    "C": "errou o teto da multa de mora",
+    "D": "errou o teto da multa de mora",
+    "E": "errou o teto da multa de mora"
+   },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
   },
@@ -161,6 +190,12 @@
     "C": "É vedado associar o básico a programas de benefícios (art. 10, § 3º).",
     "D": "Certa: art. 10, caput e § 3º.",
     "E": "O aviso é de no mínimo 45 dias para serviços de cartão de crédito (art. 18, I)."
+   },
+   "enganos": {
+    "A": "errou as tarifas do cartão (Res. 3.919)",
+    "B": "errou as tarifas do cartão (Res. 3.919)",
+    "C": "errou as tarifas do cartão (Res. 3.919)",
+    "E": "errou o aviso de aumento de tarifa"
    },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
@@ -189,6 +224,10 @@
     "D": "Os valores financiados devem entrar na avaliação de risco e nos limites (art. 3º).",
     "E": "Não volta ao rotativo: o rotativo só vai até a fatura seguinte."
    },
+   "enganos": {
+    "C": "errou as regras do parcelamento da fatura",
+    "E": "errou o prazo do rotativo do cartão"
+   },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
   },
@@ -215,6 +254,12 @@
     "C": "A taxa já está abaixo da meta: baixar mais seria o contrário.",
     "D": "Comprar injeta dinheiro e faz a taxa CAIR, não subir.",
     "E": "A execução da meta é do Banco Central, no mercado aberto."
+   },
+   "enganos": {
+    "B": "confundiu ajuste diário com mudança da meta",
+    "C": "inverteu o efeito de comprar e vender títulos",
+    "D": "inverteu o efeito de comprar e vender títulos",
+    "E": "achou que o Tesouro opera a Selic"
    },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
@@ -243,6 +288,11 @@
     "D": "O padrão é o valor TOTAL, não o mínimo.",
     "E": "A notificação é obrigatória, gratuita e com pelo menos 2 dias de antecedência (art. 11-C, I)."
    },
+   "enganos": {
+    "A": "errou as regras da fatura do cartão",
+    "D": "errou as regras da fatura do cartão",
+    "E": "errou as regras da fatura do cartão"
+   },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
   },
@@ -269,6 +319,11 @@
     "C": "Pode haver uma tarifa, a de menor valor.",
     "D": "Só se cobra uma tarifa, a de menor valor.",
     "E": "Não há essa previsão."
+   },
+   "enganos": {
+    "A": "errou as tarifas do cartão (Res. 3.919)",
+    "C": "errou as tarifas do cartão (Res. 3.919)",
+    "D": "errou as tarifas do cartão (Res. 3.919)"
    },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
@@ -297,6 +352,11 @@
     "D": "Esse é o total da dívida mais o teto de juros (R$ 1.500 + R$ 1.500), não o teto dos juros.",
     "E": "Não há multiplicação por três."
    },
+   "enganos": {
+    "A": "errou o teto legal de juros",
+    "B": "errou o teto legal de juros",
+    "D": "errou o teto legal de juros"
+   },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
   },
@@ -323,6 +383,12 @@
     "C": "Ata em até 4 dias úteis; comunicado no próprio dia da 2ª sessão.",
     "D": "A ata é pública, em até 4 dias úteis.",
     "E": "Certa: art. 8º e parágrafo único."
+   },
+   "enganos": {
+    "A": "errou como o Copom vota e divulga",
+    "B": "errou como o Copom vota e divulga",
+    "C": "errou os prazos e o calendário do Copom",
+    "D": "errou como o Copom vota e divulga"
    },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
@@ -351,6 +417,12 @@
     "D": "Soma cheia: ignorou a redução proporcional dos juros.",
     "E": "Capitalizou em vez de descontar."
    },
+   "enganos": {
+    "A": "usou o mesmo prazo para todas as parcelas",
+    "C": "usou o mesmo prazo para todas as parcelas",
+    "D": "errou os direitos na quitação antecipada",
+    "E": "capitalizou em vez de descontar"
+   },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
   },
@@ -377,6 +449,12 @@
     "C": "Instituição de pagamento não concede financiamento.",
     "D": "Certa: definição do Glossário do BC.",
     "E": "São regulamentadas pelo Banco Central."
+   },
+   "enganos": {
+    "A": "errou a natureza e a captação das financeiras",
+    "B": "errou a natureza e a captação das financeiras",
+    "C": "confundiu instituição de pagamento com financeira",
+    "E": "errou a natureza e a captação das financeiras"
    },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
@@ -405,6 +483,9 @@
     "D": "Isso descreve o EMPRÉSTIMO, não o financiamento.",
     "E": "O financiamento inclui juros, tarifas, impostos e outros encargos."
    },
+   "enganos": {
+    "D": "confundiu o produto bancário com outro"
+   },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
   },
@@ -431,6 +512,12 @@
     "C": "O total é a opção padrão, mas o obrigatório é a soma do art. 11.",
     "D": "Não é só isso: entram o rotativo, as prestações de parcelamentos e o mínimo do contrato.",
     "E": "Certa: art. 11, I a III."
+   },
+   "enganos": {
+    "A": "errou as regras da fatura do cartão",
+    "B": "errou as regras da fatura do cartão",
+    "C": "errou as regras da fatura do cartão",
+    "D": "errou as regras da fatura do cartão"
    },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
@@ -459,6 +546,12 @@
     "D": "Alienação fiduciária é garantia sobre o próprio bem.",
     "E": "O bem fica no nome da instituição, que pode vendê-lo se o cliente parar de pagar."
    },
+   "enganos": {
+    "A": "errou as regras da alienação fiduciária",
+    "C": "errou as regras da alienação fiduciária",
+    "D": "confundiu garantia pessoal com real",
+    "E": "errou as regras da alienação fiduciária"
+   },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
   },
@@ -485,6 +578,11 @@
     "C": "Não são 30 dias.",
     "D": "Certa: art. 11, parágrafo único.",
     "E": "Isso proibiria declarações o ano inteiro."
+   },
+   "enganos": {
+    "A": "errou os prazos e o calendário do Copom",
+    "B": "errou os prazos e o calendário do Copom",
+    "C": "errou os prazos e o calendário do Copom"
    },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
@@ -513,6 +611,12 @@
     "D": "A regra é de no mínimo três opções com sete dias de diferença.",
     "E": "Não há vínculo com o salário; são três opções."
    },
+   "enganos": {
+    "A": "errou as regras da fatura do cartão",
+    "C": "errou as regras da fatura do cartão",
+    "D": "errou as regras da fatura do cartão",
+    "E": "errou as regras da fatura do cartão"
+   },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
   },
@@ -539,6 +643,12 @@
     "C": "Não são 90 dias.",
     "D": "Certa: art. 18, I.",
     "E": "É bem mais: 45 dias."
+   },
+   "enganos": {
+    "A": "errou o aviso de aumento de tarifa",
+    "B": "errou o aviso de aumento de tarifa",
+    "C": "errou o aviso de aumento de tarifa",
+    "E": "errou o aviso de aumento de tarifa"
    },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
@@ -567,6 +677,12 @@
     "D": "A ata sai em até 4 dias úteis, mas a meta já vale desde o dia útil seguinte à reunião.",
     "E": "Às 18h30 sai o COMUNICADO (art. 7º); a meta vale a partir do dia útil seguinte."
    },
+   "enganos": {
+    "B": "trocou o papel do Copom e do CMN",
+    "C": "errou os prazos e o calendário do Copom",
+    "D": "errou os prazos e o calendário do Copom",
+    "E": "errou os prazos e o calendário do Copom"
+   },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
   },
@@ -593,6 +709,12 @@
     "C": "Certa: art. 2º, I, \"a\" e \"b\".",
     "D": "O cartão de crédito básico admite tarifa de anuidade (Tabela I).",
     "E": "A segunda via também é gratuita, salvo os casos de perda, roubo, furto ou danificação."
+   },
+   "enganos": {
+    "A": "errou as tarifas do cartão (Res. 3.919)",
+    "B": "errou as tarifas do cartão (Res. 3.919)",
+    "D": "errou as tarifas do cartão (Res. 3.919)",
+    "E": "errou as tarifas do cartão (Res. 3.919)"
    },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
@@ -621,6 +743,12 @@
     "D": "Hoje vale a taxa pactuada no contrato (Res. 5.004, art. 7º); a regra antiga da Selic foi revogada.",
     "E": "A liquidação antecipada, total ou parcial, é assegurada (CDC, art. 52, § 2º)."
    },
+   "enganos": {
+    "A": "errou os direitos na quitação antecipada",
+    "B": "errou os direitos na quitação antecipada",
+    "D": "errou os direitos na quitação antecipada",
+    "E": "errou os direitos na quitação antecipada"
+   },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
   },
@@ -648,6 +776,12 @@
     "D": "Não há valor mínimo.",
     "E": "Cláusula que proíba ou restrinja a diferenciação é NULA (parágrafo único)."
    },
+   "enganos": {
+    "B": "errou o preço diferenciado por meio de pagamento",
+    "C": "errou o preço diferenciado por meio de pagamento",
+    "D": "errou o preço diferenciado por meio de pagamento",
+    "E": "errou o preço diferenciado por meio de pagamento"
+   },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
   },
@@ -674,6 +808,12 @@
     "C": "Isso é VEDADO na oferta de crédito (art. 54-C, II).",
     "D": "A validade é de no mínimo 2 dias (art. 54-B, III).",
     "E": "Certa: art. 54-B, I a III."
+   },
+   "enganos": {
+    "A": "errou as informações obrigatórias da oferta de crédito",
+    "B": "errou as informações obrigatórias da oferta de crédito",
+    "C": "errou as vedações na oferta de crédito",
+    "D": "errou a validade mínima da oferta de crédito"
    },
    "materia": "Conhecimentos Bancários",
    "habilidade": "aplicar regra"
