@@ -663,6 +663,14 @@
       "arquivo": "banestes-missao6.json",
       "data": "2026-12-08",
       "versaoMinima": "0.1.27"
+    },
+    {
+      "id": "banestes-mix-copom-cdc-cartoes-v1",
+      "tipo": "simulado",
+      "titulo": "Mix: Copom, CDC, cartão de crédito e cartão de débito",
+      "descricao": "25 questões FCC (Bancários, peso 2): Copom (6), Crédito Direto ao Consumidor (7), cartão de crédito (8) e cartão de débito (4), cada uma com resolução passo a passo, o porquê de cada alternativa e a norma conferida.",
+      "arquivo": "banestes-mix-copom-cdc-cartoes.json",
+      "data": "2026-12-10"
     }
   ]
 }
