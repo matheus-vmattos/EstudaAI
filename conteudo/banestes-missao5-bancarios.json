@@ -413,7 +413,7 @@
    "enganos": {
     "A": "errou o valor de referência do Coaf",
     "C": "confundiu comunicação por suspeita e por valor",
-    "E": "confundiu as atribuições dos órgãos do SFN"
+    "E": "errou o destinatário da comunicação (Coaf)"
    },
    "topico": "Lavagem de dinheiro e COAF",
    "conceito": "Leia sempre \"igual ou superior\": o limite exato já está dentro da regra.",

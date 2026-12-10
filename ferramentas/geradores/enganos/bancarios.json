@@ -98,9 +98,9 @@
   ],
   "Lavagem de dinheiro e COAF": [
    "achou que o cliente é avisado do Coaf",
-   "confundiu as atribuições dos órgãos do SFN",
    "confundiu comunicação por suspeita e por valor",
    "contou o prazo do marco errado",
+   "errou o destinatário da comunicação (Coaf)",
    "errou o valor de referência do Coaf",
    "errou os prazos da prevenção à lavagem"
   ],
@@ -418,7 +418,7 @@
   "banestes-missao5-bancarios#15": {
    "A": "errou o valor de referência do Coaf",
    "C": "confundiu comunicação por suspeita e por valor",
-   "E": "confundiu as atribuições dos órgãos do SFN"
+   "E": "errou o destinatário da comunicação (Coaf)"
   },
   "banestes-mix-copom-cdc-cartoes#1": {
    "A": "errou as tarifas do cartão (Res. 3.919)",
