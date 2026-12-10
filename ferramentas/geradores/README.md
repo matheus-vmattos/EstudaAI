@@ -15,3 +15,8 @@ Scripts em Python que geraram os arquivos de `conteudo/`. Não vão para o app
 - Arquivo de conteúdo que o dono já recebeu não se regera por cima sem
   seguir a regra de errata do `CLAUDE.md`.
 - Provas reais (texto de banca) nunca entram aqui.
+- `enganos.py` grava o campo `enganos` (o engano de cada letra errada) a partir
+  de `enganos/<matéria>.json`, que guarda o vocabulário por assunto e o rótulo
+  de cada questão (`<arquivo>#<n>`, n a partir de 1). Questão nova: reusar um
+  rótulo do vocabulário quando o engano é o mesmo; rodar `python3 enganos.py`
+  depois de regerar um arquivo.

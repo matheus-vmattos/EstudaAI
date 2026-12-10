@@ -20,6 +20,11 @@
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 400,00.",
     "E": "Calculou os juros sobre a dívida INTEIRA (R$ 24.000,00); no SAC, os juros da 3ª são sobre o saldo depois de 2 amortizações."
    },
+   "enganos": {
+    "A": "calculou juros sobre a amortização",
+    "B": "usou o saldo depois da parcela",
+    "E": "calculou juros sobre a dívida inteira"
+   },
    "topico": "Sistemas de amortização",
    "conceito": "SAC: amortização constante (dívida ÷ n); juros sobre o saldo, que cai; prestação decrescente. Price: prestação constante; no começo quase tudo é juro.",
    "explicar": "No SAC, por que a prestação cai a cada mês, e na Tabela Price ela fica igual? Explique pelo que acontece com os juros e a amortização.",
@@ -41,6 +46,11 @@
     "E": "R$ 29.000,00 é o MONTANTE (capital + juros); a pergunta é só os juros.",
     "D": "R$ 11.026,56 seria a juros COMPOSTOS; aqui é simples.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 9.000,00."
+   },
+   "enganos": {
+    "A": "usou só 1 período do prazo",
+    "D": "usou juros compostos no lugar de simples",
+    "E": "deu o montante em vez dos juros"
    },
    "topico": "Juros simples",
    "conceito": "Juros simples: o juro de cada período é sempre sobre o capital inicial. J = C · i · n e M = C · (1 + i · n). Taxa e prazo na mesma unidade.",
@@ -64,6 +74,11 @@
     "E": "Elevou a 3; são 2 meses.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 10.404,00."
    },
+   "enganos": {
+    "A": "ignorou o valor do dinheiro no tempo",
+    "B": "usou juros simples no lugar de compostos",
+    "E": "contou períodos a mais ou a menos"
+   },
    "topico": "Valor presente e equivalência",
    "conceito": "Dinheiro em datas diferentes só se compara levado à mesma data: VF = VP · (1 + i)^n e VP = VF ÷ (1 + i)^n.",
    "explicar": "O que significa dizer que R$ 1.000 hoje e R$ 1.100 daqui a um mês são \"equivalentes\" a 10% ao mês? Como você compara pagamentos em datas diferentes?",
@@ -85,6 +100,11 @@
     "A": "R$ 250,00 é o desconto, não o valor atual.",
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 2.500,00.",
     "E": "R$ 2.750,00 é o nominal."
+   },
+   "enganos": {
+    "A": "deu o desconto em vez do valor atual",
+    "C": "confundiu desconto comercial com racional",
+    "E": "parou no valor nominal, sem descontar"
    },
    "topico": "Desconto simples",
    "conceito": "Desconto comercial (por fora): D = N · d · n, sobre o valor NOMINAL. Racional (por dentro): A = N ÷ (1 + i · n), o desconto é sobre o valor ATUAL. Para a mesma taxa, o comercial é maior.",
@@ -108,6 +128,11 @@
     "E": "R$ 8.000,00 é o valor nominal (de face).",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 7.520,00."
    },
+   "enganos": {
+    "B": "confundiu desconto comercial com racional",
+    "D": "usou só 1 período do prazo",
+    "E": "parou no valor nominal, sem descontar"
+   },
    "topico": "Desconto simples",
    "conceito": "Desconto comercial (por fora): D = N · d · n, sobre o valor NOMINAL. Racional (por dentro): A = N ÷ (1 + i · n), o desconto é sobre o valor ATUAL. Para a mesma taxa, o comercial é maior.",
    "explicar": "Explique a diferença entre desconto comercial (por fora) e racional (por dentro): sobre qual valor cada um calcula o desconto?",
@@ -129,6 +154,11 @@
     "A": "R$ 3.310,00 são só os juros; o montante soma o capital.",
     "B": "R$ 11.000,00 é o montante de 1 mês só.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 13.310,00."
+   },
+   "enganos": {
+    "A": "deu os juros em vez do montante",
+    "B": "usou só 1 período do prazo",
+    "C": "usou juros simples no lugar de compostos"
    },
    "topico": "Juros compostos",
    "conceito": "Juros compostos: juro sobre juro. M = C · (1 + i)^n. Cada período multiplica pelo mesmo fator (1 + i).",
@@ -152,6 +182,11 @@
     "D": "Dividiu por 4 (trimestre); o pedido é mensal.",
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 2% ao mês."
    },
+   "enganos": {
+    "C": "errou quantos períodos cabem no ano",
+    "D": "errou quantos períodos cabem no ano",
+    "E": "usou a taxa sem converter o período"
+   },
    "topico": "Taxas: proporcional, equivalente, nominal e real",
    "conceito": "Proporcional (simples): divide ou multiplica a taxa pelo tempo (12% a.a. → 1% a.m.). Equivalente (composta): (1 + i_mês)^12 = 1 + i_ano. Nominal capitalizada: a taxa dita \"ao ano, capitalizada mensalmente\" vira taxa efetiva mensal pela divisão; a efetiva anual sai do fator. Real: (1 + aparente) = (1 + real) · (1 + inflação).",
    "explicar": "Qual a diferença entre taxa proporcional e taxa equivalente? Por que 1% ao mês composto não dá 12% ao ano?",
@@ -173,6 +208,11 @@
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 5.000,00.",
     "E": "R$ 6.655,00 é o montante; o capital é menor.",
     "D": "Dividiu pelo fator de 1 mês só."
+   },
+   "enganos": {
+    "A": "subtraiu juros do montante em vez de dividir",
+    "D": "usou só 1 período do prazo",
+    "E": "deu o montante em vez do capital"
    },
    "topico": "Juros compostos",
    "conceito": "Juros compostos: juro sobre juro. M = C · (1 + i)^n. Cada período multiplica pelo mesmo fator (1 + i).",
@@ -196,6 +236,11 @@
     "D": "Dividiu por 4 (trimestre); o pedido é mensal.",
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 3% ao mês."
    },
+   "enganos": {
+    "C": "errou quantos períodos cabem no ano",
+    "D": "errou quantos períodos cabem no ano",
+    "E": "usou a taxa sem converter o período"
+   },
    "topico": "Taxas: proporcional, equivalente, nominal e real",
    "conceito": "Proporcional (simples): divide ou multiplica a taxa pelo tempo (12% a.a. → 1% a.m.). Equivalente (composta): (1 + i_mês)^12 = 1 + i_ano. Nominal capitalizada: a taxa dita \"ao ano, capitalizada mensalmente\" vira taxa efetiva mensal pela divisão; a efetiva anual sai do fator. Real: (1 + aparente) = (1 + real) · (1 + inflação).",
    "explicar": "Qual a diferença entre taxa proporcional e taxa equivalente? Por que 1% ao mês composto não dá 12% ao ano?",
@@ -217,6 +262,11 @@
     "C": "Dividiu por 6 (semestre); o pedido é mensal: divida por 12.",
     "D": "Dividiu por 4 (trimestre); o pedido é mensal.",
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 2,5% ao mês."
+   },
+   "enganos": {
+    "C": "errou quantos períodos cabem no ano",
+    "D": "errou quantos períodos cabem no ano",
+    "E": "usou a taxa sem converter o período"
    },
    "topico": "Taxas: proporcional, equivalente, nominal e real",
    "conceito": "Proporcional (simples): divide ou multiplica a taxa pelo tempo (12% a.a. → 1% a.m.). Equivalente (composta): (1 + i_mês)^12 = 1 + i_ano. Nominal capitalizada: a taxa dita \"ao ano, capitalizada mensalmente\" vira taxa efetiva mensal pela divisão; a efetiva anual sai do fator. Real: (1 + aparente) = (1 + real) · (1 + inflação).",
@@ -240,6 +290,11 @@
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 100,00.",
     "E": "R$ 900,00 é o valor recebido (nominal − desconto); leia o que se pede."
    },
+   "enganos": {
+    "A": "usou só 1 período do prazo",
+    "C": "confundiu desconto comercial com racional",
+    "E": "deu o valor atual em vez do desconto"
+   },
    "topico": "Desconto simples",
    "conceito": "Desconto comercial (por fora): D = N · d · n, sobre o valor NOMINAL. Racional (por dentro): A = N ÷ (1 + i · n), o desconto é sobre o valor ATUAL. Para a mesma taxa, o comercial é maior.",
    "explicar": "Explique a diferença entre desconto comercial (por fora) e racional (por dentro): sobre qual valor cada um calcula o desconto?",
@@ -261,6 +316,11 @@
     "D": "14,4% é a taxa aparente (nominal).",
     "E": "Somou a inflação; ela tem de ser descontada.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 10%."
+   },
+   "enganos": {
+    "B": "subtraiu a inflação em vez de dividir",
+    "D": "deu a taxa aparente como real",
+    "E": "somou a inflação em vez de descontar"
    },
    "topico": "Taxas: proporcional, equivalente, nominal e real",
    "conceito": "Proporcional (simples): divide ou multiplica a taxa pelo tempo (12% a.a. → 1% a.m.). Equivalente (composta): (1 + i_mês)^12 = 1 + i_ano. Nominal capitalizada: a taxa dita \"ao ano, capitalizada mensalmente\" vira taxa efetiva mensal pela divisão; a efetiva anual sai do fator. Real: (1 + aparente) = (1 + real) · (1 + inflação).",
@@ -284,6 +344,11 @@
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 240,00.",
     "E": "Calculou os juros sobre a dívida INTEIRA (R$ 48.000,00); no SAC, os juros da 6ª são sobre o saldo depois de 5 amortizações."
    },
+   "enganos": {
+    "A": "calculou juros sobre a amortização",
+    "B": "usou o saldo depois da parcela",
+    "E": "calculou juros sobre a dívida inteira"
+   },
    "topico": "Sistemas de amortização",
    "conceito": "SAC: amortização constante (dívida ÷ n); juros sobre o saldo, que cai; prestação decrescente. Price: prestação constante; no começo quase tudo é juro.",
    "explicar": "No SAC, por que a prestação cai a cada mês, e na Tabela Price ela fica igual? Explique pelo que acontece com os juros e a amortização.",
@@ -305,6 +370,11 @@
     "E": "36% é a taxa nominal anual, não a efetiva do período de capitalização.",
     "D": "Dividiu por 6; o ano tem 12 períodos de capitalização.",
     "C": "Somou 1 ponto sem motivo: a efetiva do período é a nominal ÷ número de períodos."
+   },
+   "enganos": {
+    "A": "errou quantos períodos cabem no ano",
+    "D": "errou quantos períodos cabem no ano",
+    "E": "usou a taxa sem converter o período"
    },
    "topico": "Taxas: proporcional, equivalente, nominal e real",
    "conceito": "Proporcional (simples): divide ou multiplica a taxa pelo tempo (12% a.a. → 1% a.m.). Equivalente (composta): (1 + i_mês)^12 = 1 + i_ano. Nominal capitalizada: a taxa dita \"ao ano, capitalizada mensalmente\" vira taxa efetiva mensal pela divisão; a efetiva anual sai do fator. Real: (1 + aparente) = (1 + real) · (1 + inflação).",
@@ -328,6 +398,12 @@
     "D": "Calculou os juros sobre a dívida INTEIRA (R$ 12.000,00); no SAC, os juros da 3ª são sobre o saldo depois de 2 amortizações.",
     "E": "Somou a amortização; a pergunta é só os juros."
    },
+   "enganos": {
+    "A": "calculou juros sobre a amortização",
+    "B": "usou o saldo depois da parcela",
+    "D": "calculou juros sobre a dívida inteira",
+    "E": "deu a prestação inteira, não a parte pedida"
+   },
    "topico": "Sistemas de amortização",
    "conceito": "SAC: amortização constante (dívida ÷ n); juros sobre o saldo, que cai; prestação decrescente. Price: prestação constante; no começo quase tudo é juro.",
    "explicar": "No SAC, por que a prestação cai a cada mês, e na Tabela Price ela fica igual? Explique pelo que acontece com os juros e a amortização.",
@@ -349,6 +425,11 @@
     "D": "Usou o saldo depois da 5ª parcela; os juros da 5ª são sobre o saldo ANTES dela.",
     "B": "Aplicou a taxa sobre a amortização; os juros são sobre o saldo devedor.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 2.320,00."
+   },
+   "enganos": {
+    "A": "deu só a amortização, sem os juros",
+    "B": "calculou juros sobre a amortização",
+    "D": "usou o saldo depois da parcela"
    },
    "topico": "Sistemas de amortização",
    "conceito": "SAC: amortização constante (dívida ÷ n); juros sobre o saldo, que cai; prestação decrescente. Price: prestação constante; no começo quase tudo é juro.",
@@ -372,6 +453,11 @@
     "E": "Elevou a 3; o prazo é 2 meses.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 11.025,00."
    },
+   "enganos": {
+    "A": "deu os juros em vez do montante",
+    "B": "usou juros simples no lugar de compostos",
+    "E": "contou períodos a mais ou a menos"
+   },
    "topico": "Juros compostos",
    "conceito": "Juros compostos: juro sobre juro. M = C · (1 + i)^n. Cada período multiplica pelo mesmo fator (1 + i).",
    "explicar": "Por que, nos juros compostos, o juro de cada mês é maior que o do mês anterior? Explique com o fator (1 + i) e um exemplo seu.",
@@ -393,6 +479,10 @@
     "C": "Confira: J = M − C, e i = J ÷ (C · n).",
     "D": "Dividiu pelo número errado: são 8 meses.",
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 5% ao mês."
+   },
+   "enganos": {
+    "D": "contou períodos a mais ou a menos",
+    "E": "deu a taxa do período todo, não mensal"
    },
    "topico": "Juros simples",
    "conceito": "Juros simples: o juro de cada período é sempre sobre o capital inicial. J = C · i · n e M = C · (1 + i · n). Taxa e prazo na mesma unidade.",
@@ -416,6 +506,11 @@
     "E": "Somou a inflação; ela tem de ser descontada.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 8%."
    },
+   "enganos": {
+    "B": "subtraiu a inflação em vez de dividir",
+    "D": "deu a taxa aparente como real",
+    "E": "somou a inflação em vez de descontar"
+   },
    "topico": "Taxas: proporcional, equivalente, nominal e real",
    "conceito": "Proporcional (simples): divide ou multiplica a taxa pelo tempo (12% a.a. → 1% a.m.). Equivalente (composta): (1 + i_mês)^12 = 1 + i_ano. Nominal capitalizada: a taxa dita \"ao ano, capitalizada mensalmente\" vira taxa efetiva mensal pela divisão; a efetiva anual sai do fator. Real: (1 + aparente) = (1 + real) · (1 + inflação).",
    "explicar": "Qual a diferença entre taxa proporcional e taxa equivalente? Por que 1% ao mês composto não dá 12% ao ano?",
@@ -437,6 +532,12 @@
     "A": "R$ 100,00 é o desconto, não o valor atual.",
     "E": "R$ 1.100,00 é o nominal.",
     "D": "Usou só 1 mês; são 2."
+   },
+   "enganos": {
+    "A": "deu o desconto em vez do valor atual",
+    "B": "confundiu desconto comercial com racional",
+    "D": "usou só 1 período do prazo",
+    "E": "parou no valor nominal, sem descontar"
    },
    "topico": "Desconto simples",
    "conceito": "Desconto comercial (por fora): D = N · d · n, sobre o valor NOMINAL. Racional (por dentro): A = N ÷ (1 + i · n), o desconto é sobre o valor ATUAL. Para a mesma taxa, o comercial é maior.",
@@ -460,6 +561,11 @@
     "E": "R$ 10.000,00 é o valor nominal (de face).",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 2.400,00."
    },
+   "enganos": {
+    "A": "confundiu desconto comercial com racional",
+    "D": "deu o valor atual em vez do desconto",
+    "E": "parou no valor nominal, sem descontar"
+   },
    "topico": "Desconto simples",
    "conceito": "Desconto comercial (por fora): D = N · d · n, sobre o valor NOMINAL. Racional (por dentro): A = N ÷ (1 + i · n), o desconto é sobre o valor ATUAL. Para a mesma taxa, o comercial é maior.",
    "explicar": "Explique a diferença entre desconto comercial (por fora) e racional (por dentro): sobre qual valor cada um calcula o desconto?",
@@ -481,6 +587,11 @@
     "C": "Dividiu e somou 1 mês de juros; na Price o fator já embute os juros de todo o prazo.",
     "A": "Usou o fator ao contrário; prestação = valor ÷ fator.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 5.640,16."
+   },
+   "enganos": {
+    "A": "multiplicou pelo fator em vez de dividir",
+    "B": "dividiu a dívida por n, sem juros",
+    "C": "pôs só 1 mês de juros na parcela"
    },
    "topico": "Sistemas de amortização",
    "conceito": "SAC: amortização constante (dívida ÷ n); juros sobre o saldo, que cai; prestação decrescente. Price: prestação constante; no começo quase tudo é juro.",
@@ -504,6 +615,10 @@
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 33,1% ao ano.",
     "E": "Conta quase certa: refaça o fator."
    },
+   "enganos": {
+    "A": "usou a taxa sem converter o período",
+    "B": "usou taxa proporcional no lugar da equivalente"
+   },
    "topico": "Taxas: proporcional, equivalente, nominal e real",
    "conceito": "Proporcional (simples): divide ou multiplica a taxa pelo tempo (12% a.a. → 1% a.m.). Equivalente (composta): (1 + i_mês)^12 = 1 + i_ano. Nominal capitalizada: a taxa dita \"ao ano, capitalizada mensalmente\" vira taxa efetiva mensal pela divisão; a efetiva anual sai do fator. Real: (1 + aparente) = (1 + real) · (1 + inflação).",
    "explicar": "Qual a diferença entre taxa proporcional e taxa equivalente? Por que 1% ao mês composto não dá 12% ao ano?",
@@ -525,6 +640,11 @@
     "A": "Usou só 1 mês; são 2.",
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 120,00.",
     "E": "R$ 5.880,00 é o valor recebido (nominal − desconto); leia o que se pede."
+   },
+   "enganos": {
+    "A": "usou só 1 período do prazo",
+    "C": "confundiu desconto comercial com racional",
+    "E": "deu o valor atual em vez do desconto"
    },
    "topico": "Desconto simples",
    "conceito": "Desconto comercial (por fora): D = N · d · n, sobre o valor NOMINAL. Racional (por dentro): A = N ÷ (1 + i · n), o desconto é sobre o valor ATUAL. Para a mesma taxa, o comercial é maior.",
@@ -548,6 +668,11 @@
     "E": "Elevou a 2; são 1 mês.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 5.500,00."
    },
+   "enganos": {
+    "A": "ignorou o valor do dinheiro no tempo",
+    "D": "contou períodos a mais ou a menos",
+    "E": "contou períodos a mais ou a menos"
+   },
    "topico": "Valor presente e equivalência",
    "conceito": "Dinheiro em datas diferentes só se compara levado à mesma data: VF = VP · (1 + i)^n e VP = VF ÷ (1 + i)^n.",
    "explicar": "O que significa dizer que R$ 1.000 hoje e R$ 1.100 daqui a um mês são \"equivalentes\" a 10% ao mês? Como você compara pagamentos em datas diferentes?",
@@ -569,6 +694,11 @@
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 10%.",
     "D": "15,5% − 5% = 10,5%: subtrair é a aproximação; o certo é dividir os fatores.",
     "E": "15,5% é a taxa aparente (nominal)."
+   },
+   "enganos": {
+    "A": "deu a inflação como taxa real",
+    "D": "subtraiu a inflação em vez de dividir",
+    "E": "deu a taxa aparente como real"
    },
    "topico": "Taxas: proporcional, equivalente, nominal e real",
    "conceito": "Proporcional (simples): divide ou multiplica a taxa pelo tempo (12% a.a. → 1% a.m.). Equivalente (composta): (1 + i_mês)^12 = 1 + i_ano. Nominal capitalizada: a taxa dita \"ao ano, capitalizada mensalmente\" vira taxa efetiva mensal pela divisão; a efetiva anual sai do fator. Real: (1 + aparente) = (1 + real) · (1 + inflação).",
@@ -592,6 +722,11 @@
     "E": "R$ 2.420,00 é o montante; o capital é menor.",
     "D": "Dividiu pelo fator de 1 mês só."
    },
+   "enganos": {
+    "B": "subtraiu juros do montante em vez de dividir",
+    "D": "usou só 1 período do prazo",
+    "E": "deu o montante em vez do capital"
+   },
    "topico": "Juros compostos",
    "conceito": "Juros compostos: juro sobre juro. M = C · (1 + i)^n. Cada período multiplica pelo mesmo fator (1 + i).",
    "explicar": "Por que, nos juros compostos, o juro de cada mês é maior que o do mês anterior? Explique com o fator (1 + i) e um exemplo seu.",
@@ -613,6 +748,11 @@
     "E": "60% é a taxa do PERÍODO todo (12 meses); divida por 12.",
     "C": "Confira: J = M − C, e i = J ÷ (C · n).",
     "D": "Dividiu pelo número errado: são 12 meses."
+   },
+   "enganos": {
+    "A": "usou o montante como se fosse juros",
+    "D": "contou períodos a mais ou a menos",
+    "E": "deu a taxa do período todo, não mensal"
    },
    "topico": "Juros simples",
    "conceito": "Juros simples: o juro de cada período é sempre sobre o capital inicial. J = C · i · n e M = C · (1 + i · n). Taxa e prazo na mesma unidade.",
@@ -636,6 +776,11 @@
     "E": "Elevou a 4; o prazo é 3 meses.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 34.560,00."
    },
+   "enganos": {
+    "A": "deu os juros em vez do montante",
+    "B": "usou juros simples no lugar de compostos",
+    "E": "contou períodos a mais ou a menos"
+   },
    "topico": "Juros compostos",
    "conceito": "Juros compostos: juro sobre juro. M = C · (1 + i)^n. Cada período multiplica pelo mesmo fator (1 + i).",
    "explicar": "Por que, nos juros compostos, o juro de cada mês é maior que o do mês anterior? Explique com o fator (1 + i) e um exemplo seu.",
@@ -657,6 +802,12 @@
     "D": "15,5% é a taxa aparente (nominal).",
     "E": "Somou a inflação; ela tem de ser descontada.",
     "C": "10% é a inflação, não o ganho real."
+   },
+   "enganos": {
+    "B": "subtraiu a inflação em vez de dividir",
+    "C": "deu a inflação como taxa real",
+    "D": "deu a taxa aparente como real",
+    "E": "somou a inflação em vez de descontar"
    },
    "topico": "Taxas: proporcional, equivalente, nominal e real",
    "conceito": "Proporcional (simples): divide ou multiplica a taxa pelo tempo (12% a.a. → 1% a.m.). Equivalente (composta): (1 + i_mês)^12 = 1 + i_ano. Nominal capitalizada: a taxa dita \"ao ano, capitalizada mensalmente\" vira taxa efetiva mensal pela divisão; a efetiva anual sai do fator. Real: (1 + aparente) = (1 + real) · (1 + inflação).",
@@ -680,6 +831,11 @@
     "B": "R$ 2.200,00 é o montante de 1 mês só.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 2.420,00."
    },
+   "enganos": {
+    "A": "deu os juros em vez do montante",
+    "B": "usou só 1 período do prazo",
+    "D": "usou juros simples no lugar de compostos"
+   },
    "topico": "Juros compostos",
    "conceito": "Juros compostos: juro sobre juro. M = C · (1 + i)^n. Cada período multiplica pelo mesmo fator (1 + i).",
    "explicar": "Por que, nos juros compostos, o juro de cada mês é maior que o do mês anterior? Explique com o fator (1 + i) e um exemplo seu.",
@@ -701,6 +857,11 @@
     "C": "Sem juros, a prazo e à vista não seriam equivalentes.",
     "B": "Trouxe para o presente; o pedido é levar para o futuro (multiplicar pelo fator).",
     "A": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 1.040,40."
+   },
+   "enganos": {
+    "B": "descapitalizou em vez de capitalizar",
+    "C": "ignorou o valor do dinheiro no tempo",
+    "D": "usou juros simples no lugar de compostos"
    },
    "topico": "Valor presente e equivalência",
    "conceito": "Dinheiro em datas diferentes só se compara levado à mesma data: VF = VP · (1 + i)^n e VP = VF ÷ (1 + i)^n.",
@@ -724,6 +885,11 @@
     "A": "Usou o fator ao contrário; prestação = valor ÷ fator.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 10.402,58."
    },
+   "enganos": {
+    "A": "multiplicou pelo fator em vez de dividir",
+    "B": "dividiu a dívida por n, sem juros",
+    "C": "pôs só 1 mês de juros na parcela"
+   },
    "topico": "Sistemas de amortização",
    "conceito": "SAC: amortização constante (dívida ÷ n); juros sobre o saldo, que cai; prestação decrescente. Price: prestação constante; no começo quase tudo é juro.",
    "explicar": "No SAC, por que a prestação cai a cada mês, e na Tabela Price ela fica igual? Explique pelo que acontece com os juros e a amortização.",
@@ -745,6 +911,11 @@
     "E": "R$ 7.620,00 é o MONTANTE (capital + juros); a pergunta é só os juros.",
     "D": "R$ 1.828,64 seria a juros COMPOSTOS; aqui é simples.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 1.620,00."
+   },
+   "enganos": {
+    "A": "usou só 1 período do prazo",
+    "D": "usou juros compostos no lugar de simples",
+    "E": "deu o montante em vez dos juros"
    },
    "topico": "Juros simples",
    "conceito": "Juros simples: o juro de cada período é sempre sobre o capital inicial. J = C · i · n e M = C · (1 + i · n). Taxa e prazo na mesma unidade.",
@@ -768,6 +939,11 @@
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 160,00.",
     "E": "R$ 2.160,00 é o MONTANTE (capital + juros); a pergunta é só os juros."
    },
+   "enganos": {
+    "A": "errou a vírgula da porcentagem",
+    "B": "usou só 1 período do prazo",
+    "E": "deu o montante em vez dos juros"
+   },
    "topico": "Juros simples",
    "conceito": "Juros simples: o juro de cada período é sempre sobre o capital inicial. J = C · i · n e M = C · (1 + i · n). Taxa e prazo na mesma unidade.",
    "explicar": "Explique a diferença entre juros simples e compostos com um exemplo seu de 3 meses: em qual deles o juro de cada mês é sempre o mesmo, e por quê?",
@@ -789,6 +965,11 @@
     "D": "Dividiu e somou 1 mês de juros; na Price o fator já embute os juros de todo o prazo.",
     "A": "Usou o fator ao contrário; prestação = valor ÷ fator.",
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 1.733,76."
+   },
+   "enganos": {
+    "A": "multiplicou pelo fator em vez de dividir",
+    "C": "dividiu a dívida por n, sem juros",
+    "D": "pôs só 1 mês de juros na parcela"
    },
    "topico": "Sistemas de amortização",
    "conceito": "SAC: amortização constante (dívida ÷ n); juros sobre o saldo, que cai; prestação decrescente. Price: prestação constante; no começo quase tudo é juro.",
@@ -812,6 +993,11 @@
     "D": "Usou só 1 mês; são 6.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 2.500,00."
    },
+   "enganos": {
+    "A": "confundiu desconto comercial com racional",
+    "D": "usou só 1 período do prazo",
+    "E": "parou no valor nominal, sem descontar"
+   },
    "topico": "Desconto simples",
    "conceito": "Desconto comercial (por fora): D = N · d · n, sobre o valor NOMINAL. Racional (por dentro): A = N ÷ (1 + i · n), o desconto é sobre o valor ATUAL. Para a mesma taxa, o comercial é maior.",
    "explicar": "Explique a diferença entre desconto comercial (por fora) e racional (por dentro): sobre qual valor cada um calcula o desconto?",
@@ -833,6 +1019,11 @@
     "E": "R$ 9.600,00 é o nominal.",
     "D": "Usou só 1 mês; são 10.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 8.000,00."
+   },
+   "enganos": {
+    "A": "confundiu desconto comercial com racional",
+    "D": "usou só 1 período do prazo",
+    "E": "parou no valor nominal, sem descontar"
    },
    "topico": "Desconto simples",
    "conceito": "Desconto comercial (por fora): D = N · d · n, sobre o valor NOMINAL. Racional (por dentro): A = N ÷ (1 + i · n), o desconto é sobre o valor ATUAL. Para a mesma taxa, o comercial é maior.",
@@ -856,6 +1047,11 @@
     "A": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 1.020,00.",
     "E": "Somou o juro duas vezes."
    },
+   "enganos": {
+    "B": "descapitalizou em vez de capitalizar",
+    "C": "ignorou o valor do dinheiro no tempo",
+    "E": "contou períodos a mais ou a menos"
+   },
    "topico": "Valor presente e equivalência",
    "conceito": "Dinheiro em datas diferentes só se compara levado à mesma data: VF = VP · (1 + i)^n e VP = VF ÷ (1 + i)^n.",
    "explicar": "O que significa dizer que R$ 1.000 hoje e R$ 1.100 daqui a um mês são \"equivalentes\" a 10% ao mês? Como você compara pagamentos em datas diferentes?",
@@ -877,6 +1073,11 @@
     "D": "Dividiu e somou 1 mês de juros; na Price o fator já embute os juros de todo o prazo.",
     "A": "Usou o fator ao contrário; prestação = valor ÷ fator.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá R$ 5.125,58."
+   },
+   "enganos": {
+    "A": "multiplicou pelo fator em vez de dividir",
+    "B": "dividiu a dívida por n, sem juros",
+    "D": "pôs só 1 mês de juros na parcela"
    },
    "topico": "Sistemas de amortização",
    "conceito": "SAC: amortização constante (dívida ÷ n); juros sobre o saldo, que cai; prestação decrescente. Price: prestação constante; no começo quase tudo é juro.",
