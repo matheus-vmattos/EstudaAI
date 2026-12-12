@@ -1,0 +1,1629 @@
+{
+ "tema": "Prova Banestes TB 2026 · modelo 2 (70 questões)",
+ "banca": "FCC",
+ "questoes": [
+  {
+   "enunciado": "Leia o texto:\n\nMinha avó guardava o dinheiro da casa numa lata de biscoitos, no alto do armário. Nos anos de inflação alta, porém, a lata era um mau lugar para economias: o que sobrava no fim do mês valia menos no começo do outro. Os preços mudavam tanto que os funcionários dos supermercados passavam o dia remarcando etiquetas, e quem recebia o salário corria às compras antes que ele encolhesse.\nHoje a lata virou enfeite. O dinheiro, que antes cabia na mão, ganhou asas: atravessa a cidade em segundos, de um celular a outro, a qualquer hora. A mudança trouxe conforto, mas cobra um preço que nem sempre aparece na tela. Quando pagar fica fácil demais, gastar também fica, e muitos só percebem o tamanho da conta quando ela chega.\nNão se trata de ter saudade da lata. Ainda assim, ela ensinava uma coisa que os aplicativos raramente ensinam: o dinheiro tem peso. Quem o via diminuir dentro de casa sabia exatamente quanto ainda podia gastar. Recuperar essa noção, agora que as moedas são números numa tela, é tarefa da educação financeira, a qual não depende de tecnologia, mas de hábito.\n\nDepreende-se do texto que o autor",
+   "resolucao": "O texto compara o tempo da lata de biscoitos ao do dinheiro digital: reconhece o conforto (\"A mudança trouxe conforto\"), mas aponta o risco (\"cobra um preço que nem sempre aparece na tela\") e conclui que a solução é educação financeira, que depende de hábito.",
+   "topico": "Compreensão e interpretação de textos",
+   "conceito": "Na interpretação, responda pelo que o texto diz, não pelo que você acha: cada alternativa tem de caber nas palavras do autor.",
+   "materia": "Português",
+   "alternativas": {
+    "A": "afirma que a inflação alta ajudava as famílias a economizar.",
+    "B": "sustenta que os aplicativos substituem a educação financeira.",
+    "C": "reconhece as vantagens dos pagamentos digitais, mas alerta que a facilidade de pagar pode esconder o quanto se gasta.",
+    "D": "defende a volta ao uso do dinheiro em espécie guardado em casa.",
+    "E": "considera a tecnologia a principal responsável pelo endividamento das famílias."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "É o contrário: na inflação alta a lata \"era um mau lugar para economias\".",
+    "B": "Ele diz que os aplicativos \"raramente ensinam\" a noção de que o dinheiro tem peso.",
+    "C": "Certa: \"A mudança trouxe conforto, mas cobra um preço\" e \"Quando pagar fica fácil demais, gastar também fica\".",
+    "D": "O autor nega isso: \"Não se trata de ter saudade da lata\".",
+    "E": "Ele diz que a educação financeira \"não depende de tecnologia, mas de hábito\"; não culpa a tecnologia."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Leia o texto:\n\nMinha avó guardava o dinheiro da casa numa lata de biscoitos, no alto do armário. Nos anos de inflação alta, porém, a lata era um mau lugar para economias: o que sobrava no fim do mês valia menos no começo do outro. Os preços mudavam tanto que os funcionários dos supermercados passavam o dia remarcando etiquetas, e quem recebia o salário corria às compras antes que ele encolhesse.\nHoje a lata virou enfeite. O dinheiro, que antes cabia na mão, ganhou asas: atravessa a cidade em segundos, de um celular a outro, a qualquer hora. A mudança trouxe conforto, mas cobra um preço que nem sempre aparece na tela. Quando pagar fica fácil demais, gastar também fica, e muitos só percebem o tamanho da conta quando ela chega.\nNão se trata de ter saudade da lata. Ainda assim, ela ensinava uma coisa que os aplicativos raramente ensinam: o dinheiro tem peso. Quem o via diminuir dentro de casa sabia exatamente quanto ainda podia gastar. Recuperar essa noção, agora que as moedas são números numa tela, é tarefa da educação financeira, a qual não depende de tecnologia, mas de hábito.\n\nA referência aos funcionários que \"passavam o dia remarcando etiquetas\" (1º parágrafo) remete a um período em que",
+   "resolucao": "O contexto histórico está no próprio parágrafo: \"Nos anos de inflação alta (...) o que sobrava no fim do mês valia menos no começo do outro\". Remarcar etiquetas o dia inteiro é a imagem da alta rápida dos preços.",
+   "topico": "Relação do texto com seu contexto histórico",
+   "conceito": "Na interpretação, responda pelo que o texto diz, não pelo que você acha: cada alternativa tem de caber nas palavras do autor.",
+   "materia": "Português",
+   "alternativas": {
+    "A": "os pagamentos digitais tinham substituído o dinheiro em espécie.",
+    "B": "os supermercados haviam sido proibidos de exibir preços nas mercadorias.",
+    "C": "o comércio vivia um período de preços congelados e estáveis.",
+    "D": "os salários eram reajustados diariamente, o que tornava as compras desnecessárias.",
+    "E": "os preços subiam com tanta rapidez que o dinheiro perdia valor de um dia para outro."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "O pagamento digital é o tempo de \"hoje\", no 2º parágrafo.",
+    "B": "O texto não fala em proibição; fala em preços que mudavam.",
+    "C": "Preços estáveis não exigiriam remarcar etiquetas o dia todo.",
+    "D": "Ao contrário: quem recebia \"corria às compras antes que ele encolhesse\".",
+    "E": "Certa: o parágrafo fala dos \"anos de inflação alta\", em que o que sobrava \"valia menos no começo do outro\" mês."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Leia o texto:\n\nMinha avó guardava o dinheiro da casa numa lata de biscoitos, no alto do armário. Nos anos de inflação alta, porém, a lata era um mau lugar para economias: o que sobrava no fim do mês valia menos no começo do outro. Os preços mudavam tanto que os funcionários dos supermercados passavam o dia remarcando etiquetas, e quem recebia o salário corria às compras antes que ele encolhesse.\nHoje a lata virou enfeite. O dinheiro, que antes cabia na mão, ganhou asas: atravessa a cidade em segundos, de um celular a outro, a qualquer hora. A mudança trouxe conforto, mas cobra um preço que nem sempre aparece na tela. Quando pagar fica fácil demais, gastar também fica, e muitos só percebem o tamanho da conta quando ela chega.\nNão se trata de ter saudade da lata. Ainda assim, ela ensinava uma coisa que os aplicativos raramente ensinam: o dinheiro tem peso. Quem o via diminuir dentro de casa sabia exatamente quanto ainda podia gastar. Recuperar essa noção, agora que as moedas são números numa tela, é tarefa da educação financeira, a qual não depende de tecnologia, mas de hábito.\n\nSem prejuízo do sentido, a expressão \"Ainda assim\", que inicia o segundo período do 3º parágrafo, pode ser substituída por",
+   "resolucao": "Antes: \"Não se trata de ter saudade da lata.\" Depois: \"Ainda assim, ela ensinava uma coisa...\". Apesar de não haver saudade, a lata tinha um mérito: é a ideia de concessão/oposição. Equivalentes: mesmo assim, apesar disso, contudo.",
+   "topico": "Conectivos",
+   "conceito": "Ache a relação de sentido trocando pelo conectivo-modelo: mas (oposição), embora (concessão), portanto (conclusão), porque (causa).",
+   "materia": "Português",
+   "alternativas": {
+    "A": "Mesmo assim",
+    "B": "Por isso",
+    "C": "Por exemplo",
+    "D": "Desse modo",
+    "E": "Em seguida"
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: as duas indicam que algo vale apesar do que foi dito antes (concessão).",
+    "B": "\"Por isso\" indica conclusão/consequência: o sentido mudaria.",
+    "C": "Introduziria exemplo, não contraste.",
+    "D": "\"Desse modo\" indica conclusão ou modo, não oposição.",
+    "E": "Indicaria tempo (sequência)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Leia o texto:\n\nMinha avó guardava o dinheiro da casa numa lata de biscoitos, no alto do armário. Nos anos de inflação alta, porém, a lata era um mau lugar para economias: o que sobrava no fim do mês valia menos no começo do outro. Os preços mudavam tanto que os funcionários dos supermercados passavam o dia remarcando etiquetas, e quem recebia o salário corria às compras antes que ele encolhesse.\nHoje a lata virou enfeite. O dinheiro, que antes cabia na mão, ganhou asas: atravessa a cidade em segundos, de um celular a outro, a qualquer hora. A mudança trouxe conforto, mas cobra um preço que nem sempre aparece na tela. Quando pagar fica fácil demais, gastar também fica, e muitos só percebem o tamanho da conta quando ela chega.\nNão se trata de ter saudade da lata. Ainda assim, ela ensinava uma coisa que os aplicativos raramente ensinam: o dinheiro tem peso. Quem o via diminuir dentro de casa sabia exatamente quanto ainda podia gastar. Recuperar essa noção, agora que as moedas são números numa tela, é tarefa da educação financeira, a qual não depende de tecnologia, mas de hábito.\n\nNo trecho \"é tarefa da educação financeira, a qual não depende de tecnologia, mas de hábito\" (3º parágrafo), o pronome \"a qual\" retoma",
+   "resolucao": "O relativo \"a qual\" (feminino singular) retoma o termo imediatamente anterior que concorda com ele e completa o sentido: a educação financeira, que depende de hábito.",
+   "topico": "Pronomes",
+   "conceito": "Pronome relativo retoma o antecedente: teste trocando o pronome pelo nome (\"a educação financeira não depende de tecnologia\").",
+   "materia": "Português",
+   "alternativas": {
+    "A": "\"tela\".",
+    "B": "\"tarefa\".",
+    "C": "\"educação financeira\".",
+    "D": "\"lata\".",
+    "E": "\"essa noção\"."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Não faz sentido a tela \"não depender de tecnologia\".",
+    "B": "Quem não depende de tecnologia é a educação financeira, não a tarefa.",
+    "C": "Certa: é a educação financeira que \"não depende de tecnologia, mas de hábito\".",
+    "D": "A lata aparece no período anterior.",
+    "E": "\"Noção\" vem antes, mas o pronome está colado a \"educação financeira\", o antecedente."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Leia o texto:\n\nMinha avó guardava o dinheiro da casa numa lata de biscoitos, no alto do armário. Nos anos de inflação alta, porém, a lata era um mau lugar para economias: o que sobrava no fim do mês valia menos no começo do outro. Os preços mudavam tanto que os funcionários dos supermercados passavam o dia remarcando etiquetas, e quem recebia o salário corria às compras antes que ele encolhesse.\nHoje a lata virou enfeite. O dinheiro, que antes cabia na mão, ganhou asas: atravessa a cidade em segundos, de um celular a outro, a qualquer hora. A mudança trouxe conforto, mas cobra um preço que nem sempre aparece na tela. Quando pagar fica fácil demais, gastar também fica, e muitos só percebem o tamanho da conta quando ela chega.\nNão se trata de ter saudade da lata. Ainda assim, ela ensinava uma coisa que os aplicativos raramente ensinam: o dinheiro tem peso. Quem o via diminuir dentro de casa sabia exatamente quanto ainda podia gastar. Recuperar essa noção, agora que as moedas são números numa tela, é tarefa da educação financeira, a qual não depende de tecnologia, mas de hábito.\n\nEm \"O dinheiro, que antes cabia na mão, ganhou asas\" (2º parágrafo), a expressão \"ganhou asas\" foi empregada em sentido",
+   "resolucao": "Denotação = sentido literal; conotação = sentido figurado. \"Ganhou asas\" é metáfora: o dinheiro não voa de verdade, mas circula depressa (\"atravessa a cidade em segundos, de um celular a outro\").",
+   "topico": "Denotação, conotação e figuras de linguagem",
+   "conceito": "Conotação é o sentido figurado (metáfora, comparação implícita); denotação é o sentido do dicionário.",
+   "materia": "Português",
+   "alternativas": {
+    "A": "denotativo, indicando que o dinheiro perdeu valor com a inflação.",
+    "B": "conotativo, sugerindo que o dinheiro passou a circular com rapidez e facilidade.",
+    "C": "conotativo, sugerindo que o dinheiro passou a ser guardado em lugares altos.",
+    "D": "denotativo, pois o dinheiro digital passou a ser transportado por via aérea.",
+    "E": "irônico, indicando que o dinheiro digital é menos seguro que o físico."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Não é literal e não fala de perda de valor.",
+    "B": "Certa: é uma metáfora; o próprio texto explica: \"atravessa a cidade em segundos\".",
+    "C": "O \"alto do armário\" era o lugar da lata, no passado.",
+    "D": "O sentido não é literal.",
+    "E": "Não há ironia nem comparação de segurança."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "O sinal indicativo de crase está empregado corretamente em:",
+   "resolucao": "Crase = preposição \"a\" + artigo \"a(s)\". Exige um termo que peça a preposição (referir-se a) e uma palavra feminina com artigo (as metas). Não há crase antes de verbo, de pronome pessoal e de numeral sem artigo; em \"de... a\" sem artigo também não.",
+   "topico": "Emprego do sinal indicativo de crase",
+   "conceito": "Crase: preposição \"a\" + artigo \"a\". Nunca antes de verbo, pronome pessoal (ele, ela) e masculino; em \"de... a\" sem artigo, não há crase.",
+   "materia": "Português",
+   "alternativas": {
+    "A": "A agência fica à duas quadras da praça.",
+    "B": "O atendimento vai de segunda à sexta-feira.",
+    "C": "Entregou o relatório à ele no fim do dia.",
+    "D": "O gerente referiu-se às metas do trimestre na reunião.",
+    "E": "O cliente começou à pagar as parcelas em dia."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Antes de numeral sem artigo não há crase: \"a duas quadras\".",
+    "B": "Com \"de... a\" sem artigo, não há crase (\"de segunda a sexta\"); com artigo seria \"da segunda à sexta\".",
+    "C": "Não há crase antes de pronome pessoal (\"a ele\").",
+    "D": "Certa: \"referir-se A\" + \"AS metas\" = às.",
+    "E": "Não há crase antes de verbo (\"a pagar\")."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A frase em que a concordância verbal está de acordo com a norma-padrão é:",
+   "resolucao": "Verbos impessoais ficam na 3ª pessoa do singular: \"haver\" no sentido de existir e \"fazer\" indicando tempo decorrido. Já \"existir\" é pessoal e concorda com o sujeito (\"existem opiniões\").",
+   "topico": "Concordância nominal e verbal",
+   "conceito": "Haver (= existir) e fazer (tempo) são impessoais: singular. Existir concorda com o sujeito.",
+   "materia": "Português",
+   "alternativas": {
+    "A": "Os relatórios que foi enviado ontem estavam incompletos.",
+    "B": "Fazem três meses que o cartão foi bloqueado.",
+    "C": "Existe, entre os clientes, opiniões diferentes sobre a tarifa.",
+    "D": "Haviam muitas reclamações sobre o novo aplicativo.",
+    "E": "Fazia dois anos que a agência não reformava o salão."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "\"Que\" retoma \"os relatórios\": \"foram enviados\".",
+    "B": "\"Fazer\" (tempo) é impessoal: \"Faz três meses\".",
+    "C": "\"Existir\" concorda com o sujeito: \"Existem opiniões\".",
+    "D": "\"Haver\" no sentido de existir é impessoal: \"Havia muitas reclamações\".",
+    "E": "Certa: \"fazer\" indicando tempo decorrido é impessoal e fica no singular."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A regência verbal está de acordo com a norma-padrão em:",
+   "resolucao": "Preferir: preferir X A Y (sem \"mais\", sem \"do que\"). Assistir (ver) e aspirar (desejar) pedem a preposição \"a\". Informar: algo A alguém ou alguém DE algo.",
+   "topico": "Regência nominal e verbal",
+   "conceito": "Regência: preferir algo A outra coisa; assistir A (ver); aspirar A (desejar); informar algo a alguém ou alguém de algo.",
+   "materia": "Português",
+   "alternativas": {
+    "A": "O cliente prefere mais o aplicativo do que a agência.",
+    "B": "O cliente preferiu o débito automático ao boleto.",
+    "C": "Os funcionários assistiram o treinamento sobre fraudes.",
+    "D": "O banco informou aos clientes de que a tarifa mudaria.",
+    "E": "Ele aspira o cargo de gerente desde o ano passado."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "\"Preferir\" não admite \"mais\" nem \"do que\": \"prefere o aplicativo à agência\".",
+    "B": "Certa: \"preferir uma coisa A outra\".",
+    "C": "No sentido de ver, \"assistir\" pede \"a\": \"assistiram ao treinamento\".",
+    "D": "Informar algo a alguém (\"informou aos clientes que\") ou alguém de algo (\"informou os clientes de que\"); não as duas preposições.",
+    "E": "No sentido de desejar, \"aspirar\" pede \"a\": \"aspira ao cargo\"."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A frase corretamente pontuada é:",
+   "resolucao": "Regra de ouro: não se põe vírgula entre sujeito e verbo nem entre verbo e complemento na ordem direta. \"Que usam o aplicativo\" restringe quais clientes; por isso fica sem vírgulas.",
+   "topico": "Pontuação",
+   "conceito": "Na ordem direta (sujeito + verbo + complemento) não há vírgula; oração adjetiva restritiva fica sem vírgulas.",
+   "materia": "Português",
+   "alternativas": {
+    "A": "A educação financeira depende de hábito e, de informação clara.",
+    "B": "O gerente explicou, aos clientes as novas regras do cartão.",
+    "C": "Ontem à tarde o banco, divulgou o novo calendário.",
+    "D": "Os clientes que usam o aplicativo recebem os avisos de vencimento por mensagem.",
+    "E": "Os clientes, recebem os avisos de vencimento por mensagem."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Não há motivo para vírgula depois de \"e\" aqui.",
+    "B": "Não se separa o verbo do complemento; o \"aos clientes\" não está deslocado.",
+    "C": "A vírgula separa o sujeito (\"o banco\") do verbo.",
+    "D": "Certa: oração restritiva sem vírgulas e nenhuma vírgula entre sujeito e verbo.",
+    "E": "Não se separa o sujeito do verbo por vírgula."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Transpondo-se para a voz passiva analítica a frase \"O banco renovou os contratos dos clientes\", a forma verbal resultante é:",
+   "resolucao": "Na passiva analítica, o objeto (\"os contratos dos clientes\") vira sujeito; o verbo vira ser + particípio, no MESMO tempo do original: \"renovou\" (pretérito perfeito) → \"foram renovados\". O sujeito antigo vira agente: \"pelo banco\".",
+   "topico": "Vozes do verbo",
+   "conceito": "Voz passiva analítica: ser (no tempo do verbo original) + particípio, concordando com o novo sujeito.",
+   "materia": "Português",
+   "alternativas": {
+    "A": "serão renovados",
+    "B": "foi renovado",
+    "C": "eram renovados",
+    "D": "foram renovados",
+    "E": "renovaram-se"
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Mudou o tempo para o futuro.",
+    "B": "O novo sujeito é \"os contratos\" (plural): \"foram renovados\".",
+    "C": "Mudou o tempo: \"renovou\" (pretérito perfeito) vira \"foram\", não \"eram\" (imperfeito).",
+    "D": "Certa: \"Os contratos dos clientes foram renovados pelo banco\".",
+    "E": "Essa é a passiva SINTÉTICA (com o pronome se); a questão pede a analítica (ser + particípio)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Ana, Bruno e Carla moram em cidades diferentes (Vitória, Serra e Vila Velha) e cada um aplicou em um produto diferente (CDB, LCI e poupança). Sabe-se que:\n• quem aplicou em LCI mora na Serra;\n• Bruno não mora na Serra e não aplicou em poupança;\n• Carla mora em Vila Velha.\nÉ correto concluir que",
+   "resolucao": "Monte a tabela: Carla = Vila Velha (dado). Bruno não é da Serra → Vitória. Sobra Serra para Ana; quem é da Serra aplicou em LCI → Ana = LCI. Bruno não aplicou em poupança → CDB. Sobra poupança para Carla.",
+   "topico": "Estrutura lógica de relações",
+   "conceito": "Associação lógica: comece pelas certezas, preencha a tabela e use a eliminação.",
+   "materia": "Matemática e Raciocínio Lógico",
+   "alternativas": {
+    "A": "Ana aplicou em poupança.",
+    "B": "Carla aplicou em CDB.",
+    "C": "Carla aplicou em poupança.",
+    "D": "Bruno aplicou em LCI.",
+    "E": "Ana mora em Vitória."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Ana mora na Serra; quem mora na Serra aplicou em LCI.",
+    "B": "O CDB é de Bruno.",
+    "C": "Certa: Carla em Vila Velha; Bruno, sem ser da Serra, fica em Vitória; Ana na Serra, com LCI; Bruno não pode poupança → CDB; sobra poupança para Carla.",
+    "D": "Quem aplicou em LCI mora na Serra, e Bruno não mora lá.",
+    "E": "Ana mora na Serra (é a única cidade que sobra para ela)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Na sequência 2, 5, 11, 23, 47, …, mantida a mesma lei de formação, o próximo termo é",
+   "resolucao": "Cada termo é o anterior vezes 2, mais 1: 2→5→11→23→47→47×2+1 = 95. Outro jeito: as diferenças dobram (3, 6, 12, 24), então a próxima é 48 e 47 + 48 = 95.",
+   "topico": "Sequências (raciocínio sequencial)",
+   "conceito": "Sequência: teste diferenças e razões; aqui é ×2 + 1.",
+   "materia": "Matemática e Raciocínio Lógico",
+   "alternativas": {
+    "A": "71.",
+    "B": "93.",
+    "C": "94.",
+    "D": "95.",
+    "E": "96."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Somou 24 (a diferença anterior); as diferenças dobram: 3, 6, 12, 24, 48.",
+    "B": "Fez 47 × 2 − 1.",
+    "C": "Só dobrou o 47; falta somar 1.",
+    "D": "Certa: Cada termo é o anterior vezes 2, mais 1: 2→5→11→23→47→47×2+1 = 95. Outro jeito: as diferenças dobram (3, 6, 12, 24), então a próxima é 48 e 47 + 48 = 95.",
+    "E": "Somou 49; cada termo é o anterior × 2 + 1."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Considere verdadeiras as afirmações:\n• Todo gerente é economista.\n• Nenhum economista é estagiário.\nA partir delas, conclui-se corretamente que",
+   "resolucao": "Diagrama: o círculo dos gerentes fica dentro do dos economistas; o dos estagiários fica fora do dos economistas. Logo, gerentes e estagiários não se tocam: \"nenhum gerente é estagiário\".",
+   "topico": "Argumentação lógica (conclusões válidas)",
+   "conceito": "Silogismo: desenhe os conjuntos. \"Todo A é B\" põe A dentro de B; \"nenhum B é C\" separa B e C.",
+   "materia": "Matemática e Raciocínio Lógico",
+   "alternativas": {
+    "A": "todo estagiário é economista.",
+    "B": "algum economista é estagiário.",
+    "C": "algum estagiário é gerente.",
+    "D": "todo economista é gerente.",
+    "E": "nenhum gerente é estagiário."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Contraria a segunda afirmação: nenhum estagiário é economista.",
+    "B": "Contraria a segunda afirmação.",
+    "C": "Impossível: gerente é economista, e nenhum economista é estagiário.",
+    "D": "A primeira afirmação não pode ser invertida: pode haver economista que não é gerente.",
+    "E": "Certa: todo gerente está dentro do conjunto dos economistas, que não tem ponto em comum com os estagiários."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Em determinado ano, o dia 10 de março caiu em um domingo. Nesse mesmo ano, o dia 20 de abril caiu em",
+   "resolucao": "Conte os dias: de 10 a 31 de março = 21 dias; mais 20 dias de abril = 41 dias. 41 ÷ 7 = 5 semanas e resto 6. Domingo + 6 dias = sábado. (Conferido no calendário de 2024.)",
+   "topico": "Orientação temporal",
+   "conceito": "Calendário: conte os dias entre as datas, divida por 7 e ande o resto a partir do dia conhecido.",
+   "materia": "Matemática e Raciocínio Lógico",
+   "alternativas": {
+    "A": "um sábado.",
+    "B": "uma quinta-feira.",
+    "C": "um domingo.",
+    "D": "uma sexta-feira.",
+    "E": "uma segunda-feira."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: de 10/3 a 20/4 são 41 dias; 41 = 5 semanas + 6 dias; domingo + 6 = sábado.",
+    "B": "Andou 4 dias em vez de 6.",
+    "C": "Só seria domingo se a distância fosse múltiplo de 7.",
+    "D": "Contou 40 dias; março tem 31 dias: de 10 a 31 são 21, mais 20 de abril = 41.",
+    "E": "Andou 1 dia em vez de 6."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma pessoa gastou 2/5 do salário com aluguel e 1/3 do que restou com alimentação, sobrando R$ 1.200,00. O salário dessa pessoa é",
+   "resolucao": "Aluguel: 2/5 → restam 3/5. Alimentação: 1/3 de 3/5 = 1/5. Sobra: 3/5 − 1/5 = 2/5 do salário = R$ 1.200 → salário = 1.200 ÷ 2/5 = R$ 3.000,00.",
+   "topico": "Frações e operações com frações",
+   "conceito": "Fração \"do restante\": aplique sobre o que sobrou, não sobre o total.",
+   "materia": "Matemática e Raciocínio Lógico",
+   "alternativas": {
+    "A": "R$ 2.000,00.",
+    "B": "R$ 3.000,00.",
+    "C": "R$ 3.600,00.",
+    "D": "R$ 4.500,00.",
+    "E": "R$ 6.000,00."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Considerou que R$ 1.200 eram 3/5 do salário.",
+    "B": "Certa: Aluguel: 2/5 → restam 3/5. Alimentação: 1/3 de 3/5 = 1/5. Sobra: 3/5 − 1/5 = 2/5 do salário = R$ 1.200 → salário = 1.200 ÷ 2/5 = R$ 3.000,00.",
+    "C": "Tratou R$ 1.200 como 1/3 do salário.",
+    "D": "Tirou 1/3 do salário inteiro; é 1/3 do RESTANTE.",
+    "E": "Tratou R$ 1.200 como 1/5 do salário."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Três sócios investiram R$ 20.000,00, R$ 30.000,00 e R$ 40.000,00 em um negócio e vão dividir um lucro de R$ 36.000,00 em partes diretamente proporcionais ao valor investido. O sócio que investiu mais receberá",
+   "resolucao": "Soma dos investimentos: 90.000. Constante: 36.000 ÷ 90.000 = 0,4 por real investido. Maior sócio: 40.000 × 0,4 = R$ 16.000,00. (Os outros: 8.000 e 12.000.)",
+   "topico": "Divisão em partes proporcionais",
+   "conceito": "Partes diretamente proporcionais: total ÷ soma dos pesos = constante; multiplique cada peso por ela.",
+   "materia": "Matemática e Raciocínio Lógico",
+   "alternativas": {
+    "A": "R$ 9.000,00.",
+    "B": "R$ 12.000,00.",
+    "C": "R$ 14.400,00.",
+    "D": "R$ 16.000,00.",
+    "E": "R$ 18.000,00."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Dividiu por 4.",
+    "B": "Dividiu igualmente entre os três.",
+    "C": "Usou 40% do lucro.",
+    "D": "Certa: Soma dos investimentos: 90.000. Constante: 36.000 ÷ 90.000 = 0,4 por real investido. Maior sócio: 40.000 × 0,4 = R$ 16.000,00. (Os outros: 8.000 e 12.000.)",
+    "E": "Usou 40/80, esquecendo um dos sócios."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Em uma agência, 6 caixas atendem 240 clientes em 4 horas. Mantido o mesmo ritmo de cada caixa, 9 caixas atenderão, em 6 horas,",
+   "resolucao": "Mais caixas → mais clientes (direta); mais horas → mais clientes (direta). 240 × (9/6) × (6/4) = 240 × 1,5 × 1,5 = 540 clientes.",
+   "topico": "Regra de três composta",
+   "conceito": "Regra de três composta: compare cada grandeza com a incógnita (direta ou inversa) e multiplique as razões.",
+   "materia": "Matemática e Raciocínio Lógico",
+   "alternativas": {
+    "A": "160 clientes.",
+    "B": "360 clientes.",
+    "C": "480 clientes.",
+    "D": "540 clientes.",
+    "E": "810 clientes."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Tratou caixas como inversamente proporcionais.",
+    "B": "Considerou só uma das grandezas (caixas ou horas).",
+    "C": "Somou os aumentos (50% + 50%) em vez de multiplicar.",
+    "D": "Certa: Mais caixas → mais clientes (direta); mais horas → mais clientes (direta). 240 × (9/6) × (6/4) = 240 × 1,5 × 1,5 = 540 clientes.",
+    "E": "Multiplicou por 1,5 três vezes."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um produto custava R$ 250,00. Sofreu um aumento de 20% e, depois, um desconto de 20% sobre o novo preço. O preço final é",
+   "resolucao": "Fatores: aumento de 20% = × 1,2; desconto de 20% = × 0,8. 250 × 1,2 × 0,8 = 250 × 0,96 = R$ 240,00 (queda de 4%).",
+   "topico": "Porcentagem: acréscimos e descontos",
+   "conceito": "Variações sucessivas: multiplique os fatores (1 + taxa) ou (1 − taxa); +x% e −x% não se anulam.",
+   "materia": "Matemática e Raciocínio Lógico",
+   "alternativas": {
+    "A": "R$ 240,00.",
+    "B": "R$ 245,00.",
+    "C": "R$ 250,00.",
+    "D": "R$ 260,00.",
+    "E": "R$ 300,00."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Fatores: aumento de 20% = × 1,2; desconto de 20% = × 0,8. 250 × 1,2 × 0,8 = 250 × 0,96 = R$ 240,00 (queda de 4%).",
+    "B": "Descontou só 2%.",
+    "C": "Achou que +20% e −20% se anulam; o desconto incide sobre um valor maior.",
+    "D": "Aumentou 4% em vez de diminuir.",
+    "E": "Aplicou só o aumento."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Duas fitas, de 84 cm e de 120 cm, serão cortadas em pedaços todos do mesmo tamanho, o maior possível, sem sobra. O número total de pedaços obtidos é",
+   "resolucao": "O maior tamanho comum que divide 84 e 120 é o MDC(84, 120) = 12 cm. Pedaços: 84 ÷ 12 = 7 e 120 ÷ 12 = 10 → 17 pedaços.",
+   "topico": "Múltiplos e divisores",
+   "conceito": "\"Maior pedaço possível, sem sobra\" = MDC; \"próximo encontro\" = MMC.",
+   "materia": "Matemática e Raciocínio Lógico",
+   "alternativas": {
+    "A": "10 pedaços.",
+    "B": "12 pedaços.",
+    "C": "17 pedaços.",
+    "D": "34 pedaços.",
+    "E": "51 pedaços."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Contou só os pedaços da fita maior.",
+    "B": "Esse é o tamanho de cada pedaço (MDC), não a quantidade.",
+    "C": "Certa: O maior tamanho comum que divide 84 e 120 é o MDC(84, 120) = 12 cm. Pedaços: 84 ÷ 12 = 7 e 120 ÷ 12 = 10 → 17 pedaços.",
+    "D": "Usou pedaços de 6 cm.",
+    "E": "Usou pedaços de 4 cm, que não são o maior possível."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma comissão de 3 pessoas será formada a partir de 5 homens e 4 mulheres. O número de comissões com pelo menos uma mulher é",
+   "resolucao": "Total sem restrição: C(9, 3) = 84. Comissões sem nenhuma mulher (só homens): C(5, 3) = 10. Pelo menos uma mulher = 84 − 10 = 74.",
+   "topico": "Contagem: combinações",
+   "conceito": "\"Pelo menos um\": total menos os casos com nenhum. Comissão: a ordem não importa (combinação).",
+   "materia": "Matemática e Raciocínio Lógico",
+   "alternativas": {
+    "A": "10.",
+    "B": "40.",
+    "C": "74.",
+    "D": "80.",
+    "E": "84."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Esse é o número de comissões só de homens.",
+    "B": "Contou só as comissões com exatamente 1 mulher.",
+    "C": "Certa: Total sem restrição: C(9, 3) = 84. Comissões sem nenhuma mulher (só homens): C(5, 3) = 10. Pelo menos uma mulher = 84 − 10 = 74.",
+    "D": "Tirou 4 (só mulheres) em vez de 10 (só homens).",
+    "E": "Esse é o total de comissões, sem tirar as só de homens."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Nos termos da Lei nº 14.478/2022 e do Decreto nº 11.563/2023, as prestadoras de serviços de ativos virtuais",
+   "resolucao": "Ativo virtual (art. 3º): representação digital de valor negociada ou transferida eletronicamente, para pagamento ou investimento (fora: moeda nacional e estrangeira, moeda eletrônica, pontos de fidelidade, valores mobiliários). Prestadora (art. 5º) só funciona com prévia autorização (art. 2º); o Decreto 11.563/2023 deu ao Banco Central a disciplina e a supervisão.",
+   "topico": "Moedas digitais e ativos virtuais",
+   "conceito": "Ativos virtuais: autorização prévia; Banco Central regula e supervisiona as prestadoras (Decreto 11.563/2023).",
+   "materia": "Atualidades do Mercado Financeiro",
+   "alternativas": {
+    "A": "negociam apenas pontos de programas de fidelidade.",
+    "B": "só podem funcionar no País mediante prévia autorização e são disciplinadas e supervisionadas pelo Banco Central do Brasil.",
+    "C": "são supervisionadas pela Susep, por equipararem ativos virtuais a seguros.",
+    "D": "dispensam autorização, por operarem exclusivamente pela internet.",
+    "E": "emitem moeda nacional em formato digital."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Pontos de fidelidade estão FORA do conceito de ativo virtual.",
+    "B": "Certa: Lei 14.478, art. 2º; Decreto 11.563, art. 2º.",
+    "C": "Quem disciplina e supervisiona é o Banco Central.",
+    "D": "Dependem de prévia autorização (art. 2º).",
+    "E": "Moeda nacional não é ativo virtual (art. 3º)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Segundo o Regulamento do Pix (anexo à Resolução BCB nº 1/2020), pagamento instantâneo é a transferência eletrônica de fundos na qual",
+   "resolucao": "Regulamento do Pix: pagamento instantâneo é a transferência em que a ordem e a disponibilidade dos fundos ao recebedor ocorrem em tempo real, e o serviço fica disponível 24 horas por dia, todos os dias do ano.",
+   "topico": "Pix e pagamentos instantâneos",
+   "conceito": "Pix: tempo real, 24 horas, 7 dias, o ano todo.",
+   "materia": "Atualidades do Mercado Financeiro",
+   "alternativas": {
+    "A": "a transmissão da ordem e a disponibilidade dos fundos para o recebedor ocorrem em tempo real, com o serviço disponível 24 horas por dia, em todos os dias do ano.",
+    "B": "o recebedor precisa ter conta na mesma instituição do pagador.",
+    "C": "os fundos ficam disponíveis no dia útil seguinte ao da ordem.",
+    "D": "a ordem só pode ser iniciada por cartão de crédito.",
+    "E": "o serviço funciona apenas em dias úteis, em horário bancário."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: definição do Regulamento.",
+    "B": "O Pix liga instituições diferentes.",
+    "C": "Essa seria uma liquidação diferida; no Pix é em tempo real.",
+    "D": "Não há essa restrição na definição.",
+    "E": "Funciona 24 horas, todos os dias do ano."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A Estratégia Nacional de Educação Financeira (ENEF), nos termos do Decreto nº 10.393/2020, tem a finalidade de promover a educação",
+   "resolucao": "Decreto 10.393/2020, art. 1º: a ENEF promove a educação financeira, securitária, previdenciária e fiscal. O Fórum Brasileiro de Educação Financeira (FBEF) implementa a ENEF e reúne, entre outros, Banco Central, CVM, Susep e Previc (arts. 2º e 3º).",
+   "topico": "Educação e inclusão financeira",
+   "conceito": "ENEF: educação financeira, securitária, previdenciária e fiscal (Decreto 10.393/2020).",
+   "materia": "Atualidades do Mercado Financeiro",
+   "alternativas": {
+    "A": "previdenciária, sob coordenação exclusiva do INSS.",
+    "B": "financeira e tributária, exclusivamente para servidores públicos.",
+    "C": "apenas financeira, nas escolas públicas de ensino médio.",
+    "D": "bancária, sob coordenação exclusiva da Febraban.",
+    "E": "financeira, securitária, previdenciária e fiscal no País."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Não é só previdenciária.",
+    "B": "Não é exclusiva para servidores; e inclui securitária e previdenciária.",
+    "C": "Não é só financeira nem só em escolas.",
+    "D": "É política pública; o Fórum (FBEF) reúne órgãos como BCB, CVM, Susep e Previc.",
+    "E": "Certa: art. 1º."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A taxa Selic, conforme o Regulamento do Copom (Resolução BCB nº 61/2021), é",
+   "resolucao": "Selic: \"taxa média ajustada dos financiamentos diários apurados no Sistema Especial de Liquidação e de Custódia (Selic) para títulos públicos federais\" (Res. BCB 61, art. 1º, § 1º). O Copom define a META dessa taxa.",
+   "topico": "Selic e indicadores",
+   "conceito": "Selic = média ajustada dos financiamentos diários com títulos públicos federais no sistema Selic; o Copom define a meta.",
+   "materia": "Atualidades do Mercado Financeiro",
+   "alternativas": {
+    "A": "a taxa média dos empréstimos pessoais concedidos pelos bancos comerciais.",
+    "B": "a taxa de remuneração mínima garantida da caderneta de poupança.",
+    "C": "o índice oficial de inflação usado no sistema de metas.",
+    "D": "a taxa dos depósitos interbancários entre bancos privados (CDI).",
+    "E": "a taxa média ajustada dos financiamentos diários apurados no Sistema Especial de Liquidação e de Custódia para títulos públicos federais."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Não é taxa de empréstimo ao consumidor.",
+    "B": "A poupança tem regra própria, que usa a META da Selic como parâmetro.",
+    "C": "Isso é o índice de preços (escolhido pelo CMN), não a Selic.",
+    "D": "O CDI é outra taxa.",
+    "E": "Certa: art. 1º, § 1º."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A Resolução CMN nº 4.945/2021 trata da Política de Responsabilidade Social, Ambiental e Climática (PRSAC) das instituições financeiras. Para essa norma, considera-se de natureza climática",
+   "resolucao": "Res. CMN 4.945/2021, art. 3º, § 1º: social = direitos e garantias fundamentais e interesse comum; ambiental = preservação e reparação do meio ambiente; climática = transição para economia de baixo carbono e redução dos impactos de eventos climáticos.",
+   "topico": "Finanças sustentáveis e ESG",
+   "conceito": "PRSAC: social (direitos fundamentais), ambiental (preservar e reparar), climático (baixo carbono e eventos extremos).",
+   "materia": "Atualidades do Mercado Financeiro",
+   "alternativas": {
+    "A": "a contribuição positiva da instituição para a transição para uma economia de baixo carbono e para a redução dos impactos de eventos climáticos frequentes e severos.",
+    "B": "a preservação e a reparação do meio ambiente, incluindo sua recuperação, quando possível.",
+    "C": "a maximização do lucro da instituição em períodos de seca.",
+    "D": "a previsão do tempo usada na concessão de crédito rural.",
+    "E": "o respeito, a proteção e a promoção de direitos e garantias fundamentais e de interesse comum."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: art. 3º, § 1º.",
+    "B": "Essa é a definição de natureza AMBIENTAL.",
+    "C": "Não há essa definição.",
+    "D": "Não é isso que a norma define.",
+    "E": "Essa é a definição de natureza SOCIAL."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Segundo o Guia de Conduta Ética do Sistema Financeiro Banestes, um empregado pode aceitar, por amizade, presentes em datas comemorativas desde que",
+   "resolucao": "Guia Banestes, cap. VII: recusar o que possa influenciar decisão. Exceções (7.2): brindes de uso cotidiano; eventos e refeições estritamente comerciais e não frequentes; presentes por amizade em datas comemorativas até R$ 100,00, somados no mesmo ano civil, por pessoa que envia. Acima disso: informar por escrito e entregar, mediante recibo, ao Conselho de Conduta Ética, que destina a instituições filantrópicas.",
+   "topico": "Guia de Conduta Ética do Banestes: presentes",
+   "conceito": "Presentes no Guia Banestes: até R$ 100 somados no ano civil por remetente; acima, entrega ao Conselho de Conduta Ética.",
+   "materia": "Ética, Compliance e ESG",
+   "alternativas": {
+    "A": "o presente seja entregue diretamente ao gerente da agência.",
+    "B": "o valor não ultrapasse R$ 100,00, somados no mesmo ano civil, por pessoa que envia.",
+    "C": "o valor não ultrapasse R$ 500,00 por presente.",
+    "D": "o cliente tenha conta há mais de cinco anos.",
+    "E": "cada presente isoladamente não ultrapasse R$ 100,00, sem limite anual."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Não é isso que o Guia exige; passando do limite, entrega-se ao Conselho de Conduta Ética.",
+    "B": "Certa: item 7.2 do Guia.",
+    "C": "O limite do Guia é R$ 100,00 somados no ano.",
+    "D": "O Guia não traz esse critério.",
+    "E": "O limite é a SOMA no ano civil, por remetente."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "De acordo com o Guia de Conduta Ética do Banestes, constitui situação que o profissional deve recusar, por caracterizar conflito de interesses,",
+   "resolucao": "Guia Banestes, 5.2: conflito de interesse é situação em que o julgamento pode ser afetado para favorecer interesses pessoais, de terceiros ou políticos. Entre as condutas a recusar (5.2.2): tratamento preferencial e usar a condição de empregado para pegar empréstimo com cliente, fornecedor ou prestador. Na dúvida, comunicar o superior (8.9.1).",
+   "topico": "Conflito de interesses",
+   "conceito": "Conflito de interesse: usar o cargo para benefício próprio ou de terceiros; na dúvida, comunicar o superior.",
+   "materia": "Ética, Compliance e ESG",
+   "alternativas": {
+    "A": "usar a condição de empregado para obter empréstimo com cliente, fornecedor ou prestador de serviço.",
+    "B": "recusar brinde de valor elevado oferecido por fornecedor.",
+    "C": "participar de treinamento obrigatório sobre prevenção à lavagem de dinheiro.",
+    "D": "comunicar ao superior imediato uma dúvida sobre possível conflito.",
+    "E": "oferecer a todos os clientes em situação semelhante a mesma condição comercial."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: item 5.2.2.",
+    "B": "Recusar é a conduta correta.",
+    "C": "Não há conflito nisso.",
+    "D": "Isso é o que o Guia manda fazer (8.9.1).",
+    "E": "O tratamento igual para todos é o correto; o vedado é o preferencial."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Nos termos da Resolução CMN nº 4.968/2021, o sistema de controles internos das instituições financeiras deve ter como objetivos",
+   "resolucao": "Res. CMN 4.968/2021, art. 3º: (1) desempenho: eficiência e efetividade no uso dos recursos; (2) informação: informações financeiras, operacionais e gerenciais úteis; (3) conformidade: cumprimento de leis, regulamentos e políticas internas. Os controles devem ser contínuos, cobrir todos os riscos e ser revisados periodicamente (art. 4º).",
+   "topico": "Controles internos",
+   "conceito": "Controles internos: desempenho, informação e conformidade.",
+   "materia": "Ética, Compliance e ESG",
+   "alternativas": {
+    "A": "auditoria externa, tributação e publicidade.",
+    "B": "lucro, crescimento e participação de mercado.",
+    "C": "sigilo, discrição e lealdade.",
+    "D": "fiscalização, punição e indenização.",
+    "E": "desempenho, informação e conformidade."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Não são os objetivos definidos no art. 3º.",
+    "B": "Objetivos comerciais não são os objetivos do sistema de controles internos.",
+    "C": "São valores de conduta, não os objetivos da norma.",
+    "D": "Não são os objetivos definidos no art. 3º.",
+    "E": "Certa: art. 3º."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Entre os parâmetros de avaliação de um programa de integridade previstos no Decreto nº 11.129/2022, que regulamenta a Lei Anticorrupção, está",
+   "resolucao": "Decreto 11.129/2022, art. 56: o programa de integridade reúne mecanismos de integridade, auditoria e incentivo à denúncia e aplica códigos de ética. Art. 57 (parâmetros): I comprometimento da alta direção; IV treinamentos; V gestão de riscos com reavaliação periódica; X canais de denúncia e proteção ao denunciante de boa-fé; XIII diligência sobre terceiros; XV monitoramento contínuo.",
+   "topico": "Programas de integridade",
+   "conceito": "Programa de integridade: alta direção comprometida, treinamento, gestão de riscos, canal de denúncia, diligência sobre terceiros, monitoramento.",
+   "materia": "Ética, Compliance e ESG",
+   "alternativas": {
+    "A": "a dispensa de diligências sobre terceiros contratados.",
+    "B": "o comprometimento da alta direção da pessoa jurídica com o programa.",
+    "C": "a garantia de que nenhum empregado será treinado, para preservar o sigilo das regras.",
+    "D": "a avaliação única dos riscos, feita apenas na criação do programa.",
+    "E": "a proibição de canais de denúncia, para evitar acusações infundadas."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Diligências sobre terceiros são parâmetro (art. 57, XIII).",
+    "B": "Certa: art. 57, I.",
+    "C": "Treinamentos periódicos são parâmetro (art. 57, IV).",
+    "D": "A gestão de riscos deve ter reavaliação periódica (art. 57, V).",
+    "E": "Canais de denúncia são parâmetro (art. 57, X)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Sobre a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), é correto afirmar que",
+   "resolucao": "LGPD, art. 7º: bases legais incluem consentimento, cumprimento de obrigação legal, execução de contrato, exercício de direitos, proteção da vida, legítimo interesse e proteção do crédito. Banco trata muitos dados sem consentimento, com base legal própria.",
+   "topico": "Proteção de dados e LGPD",
+   "conceito": "LGPD: consentimento é uma das bases legais, não a única; banco usa muito obrigação legal e proteção do crédito.",
+   "materia": "Ética, Compliance e ESG",
+   "alternativas": {
+    "A": "a multa simples por infração é ilimitada, podendo alcançar todo o faturamento da empresa.",
+    "B": "o tratamento de dados pessoais só é permitido com o consentimento por escrito do titular.",
+    "C": "o consentimento do titular não é a única base legal para o tratamento de dados, que pode ocorrer também, por exemplo, para cumprir obrigação legal ou para a proteção do crédito.",
+    "D": "a autoridade nacional de proteção de dados é órgão da Presidência da República sem autonomia.",
+    "E": "o titular não tem direito de acessar os dados que a instituição mantém sobre ele."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "A multa simples é de até 2% do faturamento, limitada a R$ 50 milhões por infração (art. 52, II).",
+    "B": "Há várias bases legais além do consentimento (art. 7º).",
+    "C": "Certa: art. 7º.",
+    "D": "É a Agência Nacional de Proteção de Dados, autarquia de natureza especial (art. 55-A, redação da Lei 15.352/2026).",
+    "E": "O acesso é direito do titular (art. 18)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Nos termos da Lei Complementar nº 179/2021, o Banco Central do Brasil tem por objetivo fundamental",
+   "resolucao": "LC 179/2021, art. 1º: objetivo fundamental = estabilidade de preços. Sem prejuízo dele: zelar pela estabilidade e eficiência do sistema financeiro, suavizar flutuações da atividade econômica e fomentar o pleno emprego. Art. 6º: autarquia de natureza especial, sem vinculação a Ministério.",
+   "topico": "Banco Central: objetivo e autonomia",
+   "conceito": "BC: objetivo fundamental = estabilidade de preços; pleno emprego vem \"sem prejuízo\".",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "fiscalizar as seguradoras e as entidades abertas de previdência.",
+    "B": "fomentar o pleno emprego, objetivo ao qual se subordina a estabilidade de preços.",
+    "C": "financiar diretamente o Tesouro Nacional.",
+    "D": "fixar a meta de inflação, como órgão normativo do sistema.",
+    "E": "assegurar a estabilidade de preços."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Isso é da Susep.",
+    "B": "O pleno emprego é objetivo \"sem prejuízo\" do fundamental, não o principal.",
+    "C": "Não é objetivo do BC.",
+    "D": "A meta de inflação é fixada pelo CMN.",
+    "E": "Certa: art. 1º."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "De acordo com a Lei nº 4.595/1964, as instituições financeiras",
+   "resolucao": "Lei 4.595, art. 17: IF é a pessoa jurídica pública ou privada que tem como atividade a coleta, intermediação ou aplicação de recursos financeiros e a custódia de valor de terceiros. Art. 18: só funciona com prévia autorização do BC; estrangeira, por decreto do Poder Executivo.",
+   "topico": "Instituições financeiras: autorização",
+   "conceito": "IF funciona só com autorização do BC; estrangeira, por decreto do Executivo.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "podem funcionar livremente, bastando o registro na Junta Comercial.",
+    "B": "somente podem funcionar no País mediante prévia autorização do Banco Central ou, quando estrangeiras, por decreto do Poder Executivo.",
+    "C": "não podem custodiar valores de terceiros.",
+    "D": "dependem de autorização da CVM para captar depósitos à vista.",
+    "E": "são exclusivamente pessoas jurídicas públicas."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Dependem de prévia autorização (art. 18).",
+    "B": "Certa: art. 18.",
+    "C": "A custódia de valor de terceiros está no conceito (art. 17).",
+    "D": "Quem autoriza é o Banco Central.",
+    "E": "Podem ser públicas ou privadas (art. 17)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Nos termos da Lei nº 12.865/2013, os recursos mantidos pelos usuários em contas de pagamento de uma instituição de pagamento",
+   "resolucao": "Lei 12.865/2013, art. 12: os recursos em conta de pagamento são patrimônio separado: não respondem por dívidas da IP, não podem ser penhorados por elas, não entram na falência nem na liquidação e não podem ser dados em garantia. E a IP não pode fazer atividade privativa de instituição financeira (art. 6º, § 2º).",
+   "topico": "Instituições de pagamento",
+   "conceito": "Conta de pagamento: patrimônio separado do da instituição de pagamento.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "podem ser dados em garantia de empréstimos da própria instituição.",
+    "B": "são garantidos pelo FGC como depósitos à vista.",
+    "C": "constituem patrimônio separado, que não se confunde com o da instituição e não responde por suas dívidas.",
+    "D": "integram o patrimônio da instituição e entram na massa falida.",
+    "E": "podem ser penhorados por credores da instituição de pagamento."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Não podem ser dados em garantia (art. 12).",
+    "B": "Conta de pagamento não é depósito à vista; a proteção é o patrimônio separado.",
+    "C": "Certa: art. 12.",
+    "D": "Não entram na falência nem na liquidação (art. 12).",
+    "E": "Não podem ser penhorados por dívidas da IP (art. 12)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Para a Lei nº 12.865/2013, arranjo de pagamento é",
+   "resolucao": "Lei 12.865, art. 6º: I arranjo = conjunto de REGRAS de um serviço de pagamento ao público aceito por mais de um recebedor; II instituidor = quem responde pelo arranjo e pela marca; III instituição de pagamento = quem executa; IV conta de pagamento = conta de registro do usuário.",
+   "topico": "Arranjos de pagamento",
+   "conceito": "Arranjo = regras; instituidor = dono das regras/marca; IP = quem executa; conta de pagamento = onde registra.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "o conjunto de regras e procedimentos que disciplina a prestação de determinado serviço de pagamento ao público, aceito por mais de um recebedor.",
+    "B": "a pessoa jurídica responsável pela marca do cartão.",
+    "C": "a instituição que executa a transferência dos recursos entre pagador e recebedor.",
+    "D": "a conta de registro em nome do usuário usada para pagamentos.",
+    "E": "o equipamento usado pelo lojista para aceitar cartões."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: art. 6º, I.",
+    "B": "Esse é o instituidor do arranjo (art. 6º, II).",
+    "C": "Essa é a instituição de pagamento (ou a IF participante), não o arranjo.",
+    "D": "Essa é a conta de pagamento (art. 6º, IV).",
+    "E": "Arranjo é conjunto de regras, não equipamento."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Segundo a Lei nº 6.404/1976, o número de ações preferenciais sem direito a voto, ou sujeitas a restrição no exercício desse direito,",
+   "resolucao": "Lei 6.404, art. 15: as ações são ordinárias, preferenciais ou de fruição. § 2º: as preferenciais sem voto (ou com voto restrito) não podem passar de 50% do total emitido (até 2001 eram 2/3).",
+   "topico": "Mercado de capitais: ações",
+   "conceito": "Ações: ordinárias, preferenciais ou de fruição; preferenciais sem voto até 50% do total.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "não pode ultrapassar 50% do total das ações emitidas.",
+    "B": "não pode ultrapassar 25% do total das ações emitidas.",
+    "C": "não pode ultrapassar dois terços do total das ações emitidas.",
+    "D": "não tem limite, desde que aprovado em assembleia.",
+    "E": "deve ser igual ao número de ações ordinárias."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: art. 15, § 2º (redação da Lei 10.303/2001).",
+    "B": "O limite é 50%.",
+    "C": "Esse era o limite anterior a 2001.",
+    "D": "Há limite de 50%.",
+    "E": "Não há essa exigência."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Conforme o Regulamento do Copom (Resolução BCB nº 61/2021), as reuniões do Comitê realizam-se com a presença de, no mínimo,",
+   "resolucao": "Res. BCB 61, art. 4º: quórum = Presidente (ou substituto) + metade dos Diretores. Art. 2º: membros = Presidente e Diretores do BC. Art. 6º: decisão por maioria simples, com voto de qualidade do Presidente.",
+   "topico": "Copom: funcionamento",
+   "conceito": "Copom: Presidente e Diretores do BC; quórum = Presidente + metade dos Diretores.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "o Diretor de Política Monetária e um representante da CVM.",
+    "B": "dois terços dos membros do Conselho Monetário Nacional.",
+    "C": "o Ministro da Fazenda e o Presidente do Banco Central.",
+    "D": "todos os Diretores, sendo dispensável a presença do Presidente.",
+    "E": "o Presidente do Banco Central, ou seu substituto, e metade do número de Diretores."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "A CVM não integra o Copom.",
+    "B": "O CMN é outro órgão.",
+    "C": "O Ministro da Fazenda não integra o Copom.",
+    "D": "O Presidente (ou substituto) é obrigatório; dos Diretores, basta metade.",
+    "E": "Certa: art. 4º."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Pelo Decreto nº 12.079/2024, que disciplina o sistema de metas para a inflação, considera-se descumprida a meta quando",
+   "resolucao": "Decreto 12.079/2024: a meta vale para a inflação acumulada em 12 meses, apurada mês a mês (art. 1º). Descumprimento: fora do intervalo de tolerância por 6 meses consecutivos (art. 2º). Aí o BC explica em nota no Relatório de Política Monetária e em carta aberta ao Ministro da Fazenda (art. 6º).",
+   "topico": "Sistema de metas para a inflação",
+   "conceito": "Meta contínua: 12 meses, mês a mês; descumpre com 6 meses seguidos fora do intervalo.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "o Copom alterar a meta da taxa Selic duas vezes seguidas.",
+    "B": "a inflação do ano-calendário, apurada em dezembro, ficar acima do centro da meta.",
+    "C": "a inflação ficar abaixo do centro da meta em qualquer mês.",
+    "D": "a inflação acumulada em 12 meses permanecer fora do intervalo de tolerância por seis meses consecutivos.",
+    "E": "a inflação de um único mês ficar acima do intervalo de tolerância."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Não tem relação com o descumprimento da meta de inflação.",
+    "B": "A meta agora é contínua, olhada mês a mês sobre 12 meses; e o critério é ficar fora do intervalo por 6 meses seguidos.",
+    "C": "Ficar abaixo do centro, dentro do intervalo, não é descumprimento.",
+    "D": "Certa: art. 2º.",
+    "E": "Precisa de seis meses consecutivos fora do intervalo."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Pela Circular BCB nº 3.978/2020, as instituições devem comunicar ao Coaf, independentemente de análise, o depósito em espécie de valor",
+   "resolucao": "Circular 3.978, art. 49: comunicar ao Coaf, até o dia útil seguinte, depósito, aporte ou saque em espécie igual ou superior a R$ 50.000,00 (e o pedido de provisionamento de saque nesse valor). Por suspeita, a comunicação é em 24 horas (Lei 9.613, art. 11).",
+   "topico": "Comunicações ao Coaf",
+   "conceito": "Espécie a partir de R$ 50 mil: comunicar ao Coaf até o dia útil seguinte; suspeita: 24 horas, sem avisar o cliente.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "superior a R$ 50.000,00, em até 30 dias.",
+    "B": "igual ou superior a R$ 50.000,00, até o dia útil seguinte ao da operação.",
+    "C": "igual ou superior a R$ 100.000,00, até o fim do mês.",
+    "D": "qualquer, desde que o cliente autorize a comunicação.",
+    "E": "igual ou superior a R$ 10.000,00, no mesmo dia."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "É igual OU superior, e o prazo é até o dia útil seguinte.",
+    "B": "Certa: art. 49.",
+    "C": "O valor é R$ 50 mil e o prazo é o dia útil seguinte.",
+    "D": "A comunicação não depende de autorização nem de ciência do cliente.",
+    "E": "O valor é R$ 50 mil."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Segundo a Lei nº 9.613/1998, com as alterações da Lei nº 12.683/2012, configura crime de lavagem ocultar ou dissimular a origem de bens provenientes",
+   "resolucao": "Lei 9.613, art. 1º: ocultar ou dissimular natureza, origem, localização, disposição, movimentação ou propriedade de bens provenientes de infração penal (qualquer uma, desde a Lei 12.683/2012). Pena: reclusão de 3 a 10 anos e multa. § 4º: aumento de 1/3 a 2/3 se reiterado, por organização criminosa ou por meio de ativo virtual.",
+   "topico": "Crime de lavagem de dinheiro",
+   "conceito": "Lavagem: antecedente = qualquer infração penal; aumento por reiteração, organização criminosa ou ativo virtual.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "somente de tráfico de drogas, terrorismo e contrabando, previstos em lista fechada.",
+    "B": "de infração penal, punida apenas com multa.",
+    "C": "de qualquer infração penal, e a pena é aumentada quando o crime for cometido por meio da utilização de ativo virtual.",
+    "D": "de qualquer infração penal, e a pena é reduzida quando o crime for cometido por organização criminosa.",
+    "E": "apenas de crimes contra a administração pública."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "A lista fechada acabou em 2012: vale qualquer infração penal.",
+    "B": "A pena é de reclusão de 3 a 10 anos e multa.",
+    "C": "Certa: art. 1º, caput e § 4º.",
+    "D": "Organização criminosa AUMENTA a pena (§ 4º).",
+    "E": "Vale qualquer infração penal."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "De acordo com a Resolução CMN nº 4.949/2021, que trata do relacionamento com clientes e usuários, é vedado às instituições",
+   "resolucao": "Res. CMN 4.949/2021: princípios (art. 2º) de ética, responsabilidade, transparência e diligência; deveres (art. 4º) de adequação, informação clara e redação objetiva; e o art. 5º veda impedir, recusar ou dificultar o atendimento presencial, inclusive no caixa.",
+   "topico": "Atendimento e proteção do consumidor",
+   "conceito": "Res. 4.949: o canal digital não pode tomar o lugar do presencial; é vedado recusar atendimento no caixa.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "adequar os produtos às necessidades e objetivos dos clientes.",
+    "B": "recusar ou dificultar o atendimento presencial, inclusive no caixa, mesmo que o serviço esteja disponível em outro canal.",
+    "C": "informar ao cliente os riscos dos produtos oferecidos.",
+    "D": "redigir contratos de forma clara e objetiva.",
+    "E": "observar os princípios de ética, responsabilidade, transparência e diligência."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Adequação é dever (art. 4º, I).",
+    "B": "Certa: art. 5º.",
+    "C": "Informar riscos é dever (art. 4º, III).",
+    "D": "Clareza é dever (art. 4º, IV).",
+    "E": "São os princípios do art. 2º."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Pela Lei nº 15.040/2024 (Marco Legal dos Seguros), no seguro de vida, em caso de suicídio do segurado",
+   "resolucao": "Lei 15.040/2024 (que revogou o capítulo do seguro do Código Civil), art. 120: suicídio nos 2 primeiros anos de vigência → sem capital, mas com a reserva matemática; depois disso, é nula a cláusula que exclua o suicídio. E o capital por morte não é herança (art. 116) e é impenhorável (art. 122).",
+   "topico": "Noções de seguros",
+   "conceito": "Seguro de vida: suicídio nos 2 primeiros anos → só a reserva matemática; capital por morte não é herança.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "nos dois primeiros anos de vigência, o beneficiário perde também a reserva matemática.",
+    "B": "nos cinco primeiros anos de vigência, o capital é pago em dobro.",
+    "C": "em qualquer época, o capital nunca é pago, por ser ato voluntário.",
+    "D": "nos dois primeiros anos de vigência, o beneficiário não tem direito ao capital, mas tem direito à reserva matemática formada.",
+    "E": "o capital é sempre pago, inclusive no primeiro ano de vigência."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "A reserva matemática é devolvida.",
+    "B": "Não há essa regra.",
+    "C": "Depois de 2 anos é nula a cláusula que exclua o suicídio.",
+    "D": "Certa: art. 120.",
+    "E": "Nos 2 primeiros anos não há direito ao capital."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Segundo a Lei Complementar nº 109/2001, as entidades abertas de previdência complementar",
+   "resolucao": "LC 109/2001: abertas (art. 36) = unicamente S.A., planos para quaisquer pessoas físicas. Fechadas (art. 31), os fundos de pensão = só empregados (patrocinador) ou associados (instituidor), como fundação ou sociedade civil sem fins lucrativos.",
+   "topico": "Previdência complementar aberta",
+   "conceito": "Previdência aberta = S.A., para qualquer pessoa; fechada = fundo de pensão, sem fins lucrativos.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "são fundações sem fins lucrativos, acessíveis apenas aos empregados de uma empresa.",
+    "B": "não podem ter fins lucrativos.",
+    "C": "são cooperativas de crédito autorizadas pela CVM.",
+    "D": "constituem-se unicamente sob a forma de sociedades anônimas e oferecem planos acessíveis a quaisquer pessoas físicas.",
+    "E": "atendem exclusivamente associados de entidades de classe."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Essas são as FECHADAS (art. 31).",
+    "B": "São sociedades anônimas, com fins lucrativos.",
+    "C": "Não é a forma prevista na lei.",
+    "D": "Certa: art. 36.",
+    "E": "Isso descreve fechadas com instituidor."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Sobre o consórcio, regulado pela Lei nº 11.795/2008, é correto afirmar:",
+   "resolucao": "Lei 11.795/2008: consórcio = grupo com prazo e número de cotas definidos, promovido por administradora, para aquisição de bens ou serviços por autofinanciamento (art. 2º). Contemplação por sorteio ou lance (art. 22, § 1º). Fiscalização: Banco Central (art. 6º). Custo: taxa de administração.",
+   "topico": "Consórcio",
+   "conceito": "Consórcio: autofinanciamento; sorteio ou lance; taxa de administração; fiscaliza o BC.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "As administradoras de consórcio são fiscalizadas pela Susep.",
+    "B": "A contemplação ocorre apenas por ordem de adesão ao grupo.",
+    "C": "A contemplação ocorre por sorteio ou por lance, e a fiscalização das administradoras cabe ao Banco Central do Brasil.",
+    "D": "A administradora é remunerada por juros cobrados de cada cota.",
+    "E": "O consórcio é uma modalidade de seguro de bens."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Quem fiscaliza é o Banco Central.",
+    "B": "É por sorteio ou lance.",
+    "C": "Certa: arts. 22, § 1º, e 6º.",
+    "D": "O custo é a taxa de administração; consórcio não tem juros.",
+    "E": "É autofinanciamento de grupo."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Na portabilidade de operação de crédito, nos termos da Resolução CMN nº 5.057/2022,",
+   "resolucao": "Res. CMN 5.057/2022: portabilidade = transferência da operação da credora original para a proponente, a pedido do devedor (art. 2º, I); a original deve garanti-la (art. 3º); valor e prazo não podem superar saldo devedor e prazo remanescente (art. 6º), salvo prazo maior quando a portabilidade for para outra modalidade (§ 3º).",
+   "topico": "Portabilidade de crédito",
+   "conceito": "Portabilidade: a pedido do devedor; valor e prazo limitados ao saldo e ao prazo restantes.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "a instituição credora original pode recusar a portabilidade se não quiser perder o cliente.",
+    "B": "o valor e o prazo da operação na instituição proponente não podem ser superiores ao saldo devedor e ao prazo remanescente da operação original.",
+    "C": "a instituição proponente pode emprestar valor maior que o saldo devedor, como crédito novo.",
+    "D": "não se aplica ao saldo devedor da fatura de cartão de crédito em nenhuma hipótese.",
+    "E": "a portabilidade depende de pedido da instituição credora original."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Ela deve garantir a portabilidade a pedido do devedor (art. 3º).",
+    "B": "Certa: art. 6º.",
+    "C": "O valor é limitado ao saldo devedor.",
+    "D": "Desde a Res. 5.112/2023, aplica-se ao saldo devedor da fatura e ao cheque especial.",
+    "E": "É a pedido do devedor (art. 2º, I)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A Resolução CMN nº 4.966/2021, que trata dos instrumentos financeiros, considera ativo com problema de recuperação de crédito (ativo problemático), entre outras hipóteses, aquele com atraso",
+   "resolucao": "Res. CMN 4.966/2021, art. 3º: ativo problemático = atraso superior a 90 dias ou indício de que não será pago sem executar garantias. A norma (que revogou a Res. 2.682/1999) usa a perda ESPERADA em 3 estágios (art. 37); vigência a partir de 1º/1/2025.",
+   "topico": "Resolução CMN 4.966/2021",
+   "conceito": "Res. 4.966: perda esperada em 3 estágios; ativo problemático = atraso acima de 90 dias.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "superior a 30 dias.",
+    "B": "superior a 60 dias.",
+    "C": "superior a 90 dias.",
+    "D": "superior a 180 dias.",
+    "E": "superior a 360 dias."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "O marco é atraso superior a 90 dias.",
+    "B": "O marco é atraso superior a 90 dias.",
+    "C": "Certa: Res. CMN 4.966/2021, art. 3º: ativo problemático = atraso superior a 90 dias ou indício de que não será pago sem executar garantias. A norma (que revogou a Res. 2.682/1999) usa a perda ESPERADA em 3 estágios (art. 37); vigência a partir de 1º/1/2025.",
+    "D": "O marco é atraso superior a 90 dias.",
+    "E": "O marco é atraso superior a 90 dias."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma aplicação rendeu 12,2% em um ano, período em que a inflação foi de 2%. A taxa real de rendimento no período foi de",
+   "resolucao": "Fórmula de Fisher: (1 + aparente) = (1 + real) × (1 + inflação). 1,122 = (1 + r) × 1,02 → 1 + r = 1,122 ÷ 1,02 = 1,10 → taxa real = 10%.",
+   "topico": "Taxa real e inflação",
+   "conceito": "Taxa real: (1 + aparente) ÷ (1 + inflação) − 1; não é a diferença simples.",
+   "materia": "Matemática Financeira",
+   "alternativas": {
+    "A": "6,1%.",
+    "B": "9,8%.",
+    "C": "10%.",
+    "D": "10,2%.",
+    "E": "12,2%."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Dividiu a taxa aparente por 2.",
+    "B": "Errou o sentido da divisão.",
+    "C": "Certa: Fórmula de Fisher: (1 + aparente) = (1 + real) × (1 + inflação). 1,122 = (1 + r) × 1,02 → 1 + r = 1,122 ÷ 1,02 = 1,10 → taxa real = 10%.",
+    "D": "Subtraiu as taxas (12,2 − 2): isso só vale aproximadamente.",
+    "E": "Essa é a taxa aparente, sem descontar a inflação."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma taxa nominal de 24% ao ano, com capitalização trimestral, corresponde a uma taxa efetiva anual de, aproximadamente,",
+   "resolucao": "Nominal 24% a.a. com capitalização trimestral = 24 ÷ 4 = 6% ao trimestre (efetiva trimestral). Anual efetiva: 1,06⁴ − 1 = 1,2625 − 1 ≈ 26,25%.",
+   "topico": "Taxas nominal e efetiva",
+   "conceito": "Nominal → efetiva: divida pela quantidade de capitalizações e capitalize de volta (juros compostos).",
+   "materia": "Matemática Financeira",
+   "alternativas": {
+    "A": "6%.",
+    "B": "24%.",
+    "C": "25%.",
+    "D": "26,25%.",
+    "E": "26,82%."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Essa é a taxa efetiva TRIMESTRAL.",
+    "B": "Essa é a taxa nominal; com capitalização, a efetiva é maior.",
+    "C": "Arredondou sem fazer a conta.",
+    "D": "Certa: Nominal 24% a.a. com capitalização trimestral = 24 ÷ 4 = 6% ao trimestre (efetiva trimestral). Anual efetiva: 1,06⁴ − 1 = 1,2625 − 1 ≈ 26,25%.",
+    "E": "Capitalizou mensalmente (2% ao mês)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um empréstimo de R$ 10.000,00 será pago em 3 prestações mensais iguais (Tabela Price), à taxa de 10% ao mês, a primeira um mês após a contratação. Considerando 1,1³ = 1,331, o valor de cada prestação é, aproximadamente,",
+   "resolucao": "Price: PMT = PV × i ÷ [1 − (1 + i)⁻ⁿ] = 10.000 × 0,1 ÷ (1 − 1/1,331) = 1.000 ÷ (0,331/1,331) = 1.000 × 1,331/0,331 ≈ R$ 4.021,15.",
+   "topico": "Séries de pagamentos (Price)",
+   "conceito": "Price: prestação constante; PMT = PV · i ÷ [1 − (1 + i)⁻ⁿ].",
+   "materia": "Matemática Financeira",
+   "alternativas": {
+    "A": "R$ 3.333,33.",
+    "B": "R$ 3.666,67.",
+    "C": "R$ 4.021,15.",
+    "D": "R$ 4.333,33.",
+    "E": "R$ 4.436,67."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Dividiu a dívida por 3, sem juros.",
+    "B": "Somou 10% a um terço da dívida.",
+    "C": "Certa: Price: PMT = PV × i ÷ [1 − (1 + i)⁻ⁿ] = 10.000 × 0,1 ÷ (1 − 1/1,331) = 1.000 ÷ (0,331/1,331) = 1.000 × 1,331/0,331 ≈ R$ 4.021,15.",
+    "D": "Usou juros simples de 30% e dividiu por 3.",
+    "E": "Capitalizou a dívida por 3 meses e dividiu por 3."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um título de valor nominal R$ 14.520,00, com vencimento em 2 meses, é descontado hoje pelo desconto racional composto à taxa de 10% ao mês. O valor atual do título é",
+   "resolucao": "Racional composto = juro composto ao contrário: A = N ÷ (1 + i)ⁿ = 14.520 ÷ 1,1² = 14.520 ÷ 1,21 = R$ 12.000,00. Desconto = 2.520.",
+   "topico": "Desconto composto",
+   "conceito": "Racional composto: A = N ÷ (1 + i)ⁿ; comercial composto: A = N · (1 − d)ⁿ.",
+   "materia": "Matemática Financeira",
+   "alternativas": {
+    "A": "R$ 2.520,00.",
+    "B": "R$ 11.616,00.",
+    "C": "R$ 11.761,20.",
+    "D": "R$ 12.000,00.",
+    "E": "R$ 12.100,00."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Esse é o desconto, não o valor atual.",
+    "B": "Esse é o comercial simples.",
+    "C": "Esse é o comercial composto (× 0,9²).",
+    "D": "Certa: Racional composto = juro composto ao contrário: A = N ÷ (1 + i)ⁿ = 14.520 ÷ 1,1² = 14.520 ÷ 1,21 = R$ 12.000,00. Desconto = 2.520.",
+    "E": "Esse é o racional SIMPLES (÷ 1,2)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma dívida será paga em duas parcelas: R$ 11.000,00 em 1 mês e R$ 12.100,00 em 2 meses. À taxa de juros compostos de 10% ao mês, o valor que quita essa dívida hoje, em um único pagamento, é",
+   "resolucao": "Traga cada parcela para a data zero: 11.000 ÷ 1,1 = 10.000; 12.100 ÷ 1,1² = 12.100 ÷ 1,21 = 10.000. Total hoje: R$ 20.000,00.",
+   "topico": "Equivalência de capitais",
+   "conceito": "Equivalência: leve todos os valores para a mesma data, descontando (÷) ou capitalizando (×) por (1 + i)ⁿ.",
+   "materia": "Matemática Financeira",
+   "alternativas": {
+    "A": "R$ 19.090,91.",
+    "B": "R$ 20.000,00.",
+    "C": "R$ 21.000,00.",
+    "D": "R$ 22.100,00.",
+    "E": "R$ 23.100,00."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Descontou as duas parcelas por 2 meses.",
+    "B": "Certa: Traga cada parcela para a data zero: 11.000 ÷ 1,1 = 10.000; 12.100 ÷ 1,1² = 12.100 ÷ 1,21 = 10.000. Total hoje: R$ 20.000,00.",
+    "C": "Descontou as duas parcelas por um mês só.",
+    "D": "Descontou só a primeira parcela.",
+    "E": "Somou as parcelas sem descontar os juros."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Para uma pesquisa de satisfação, um banco dividiu seus clientes por faixa de renda e sorteou, dentro de cada faixa, uma quantidade de clientes proporcional ao tamanho dela. Essa técnica é chamada de amostragem",
+   "resolucao": "Estratificada: divide-se a população em estratos homogêneos (faixas de renda) e sorteia-se dentro de CADA estrato, em geral proporcionalmente. Conglomerados: sorteiam-se grupos inteiros. Sistemática: de k em k. Conveniência e cotas: não probabilísticas.",
+   "topico": "População, amostra e amostragem",
+   "conceito": "Estratificada = sorteio dentro de cada grupo; conglomerado = sorteio de grupos inteiros; sistemática = de k em k.",
+   "materia": "Probabilidade e Estatística",
+   "alternativas": {
+    "A": "por conglomerados.",
+    "B": "por conveniência.",
+    "C": "sistemática.",
+    "D": "por cotas.",
+    "E": "estratificada."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Em conglomerados, sorteiam-se grupos inteiros (por exemplo, agências) e pesquisam-se todos deles.",
+    "B": "Conveniência é pegar quem está mais à mão, sem sorteio.",
+    "C": "Sistemática é escolher de k em k a partir de uma lista.",
+    "D": "Por cotas é não probabilística: o entrevistador escolhe até preencher cotas.",
+    "E": "Certa: a população é dividida em grupos (estratos) e sorteia-se dentro de cada um."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Os saldos médios de dois grupos de clientes têm: grupo A, média de R$ 50 mil e desvio padrão de R$ 10 mil; grupo B, média de R$ 200 mil e desvio padrão de R$ 30 mil. Pelo coeficiente de variação, é correto afirmar que",
+   "resolucao": "Coeficiente de variação = desvio padrão ÷ média. A: 10 ÷ 50 = 0,20 = 20%. B: 30 ÷ 200 = 0,15 = 15%. Menor CV = menor dispersão relativa = mais homogêneo: grupo B.",
+   "topico": "Medidas de dispersão (coeficiente de variação)",
+   "conceito": "CV = desvio padrão ÷ média: compara a dispersão de grupos com médias diferentes; menor CV, mais homogêneo.",
+   "materia": "Probabilidade e Estatística",
+   "alternativas": {
+    "A": "o grupo B é relativamente mais homogêneo, com CV de 15%, contra 20% do grupo A.",
+    "B": "os dois grupos têm a mesma dispersão relativa.",
+    "C": "o grupo B tem CV de 30%, por ter o maior desvio padrão.",
+    "D": "o grupo A é mais homogêneo, por ter o menor desvio padrão.",
+    "E": "o grupo A é mais homogêneo, com CV de 5%, contra 6,67% do grupo B."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: CV = desvio ÷ média: A = 10/50 = 20%; B = 30/200 = 15%.",
+    "B": "20% ≠ 15%.",
+    "C": "CV de B = 30 ÷ 200 = 15%.",
+    "D": "O desvio sozinho não compara grupos com médias diferentes; é preciso o CV.",
+    "E": "Inverteu a divisão (média ÷ desvio)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "De 200 clientes de uma agência, 120 têm cartão de crédito. Entre os que têm cartão, 30 estão inadimplentes; entre os que não têm cartão, 10 estão inadimplentes. Sorteado um cliente inadimplente, a probabilidade de que ele tenha cartão de crédito é",
+   "resolucao": "Condição: o cliente é inadimplente → o novo total é 30 + 10 = 40 inadimplentes. Desses, 30 têm cartão. P = 30/40 = 3/4 = 75%.",
+   "topico": "Probabilidade condicional",
+   "conceito": "Probabilidade condicional: o \"dado que\" vira o novo total (o espaço amostral encolhe).",
+   "materia": "Probabilidade e Estatística",
+   "alternativas": {
+    "A": "20%.",
+    "B": "25%.",
+    "C": "50%.",
+    "D": "60%.",
+    "E": "75%."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Dividiu 40 por 200.",
+    "B": "Calculou P(inadimplente | cartão), a condição ao contrário.",
+    "C": "Supôs chances iguais.",
+    "D": "Essa é a proporção de quem tem cartão, sem a condição.",
+    "E": "Certa: Condição: o cliente é inadimplente → o novo total é 30 + 10 = 40 inadimplentes. Desses, 30 têm cartão. P = 30/40 = 3/4 = 75%."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A probabilidade de um cliente usar o Pix em um dia é 0,4, e a de usar o cartão de débito é 0,5. Supondo os eventos independentes, a probabilidade de o cliente usar o Pix OU o cartão de débito nesse dia é",
+   "resolucao": "Independentes: P(A e B) = 0,4 × 0,5 = 0,2. União: P(A ou B) = 0,4 + 0,5 − 0,2 = 0,7 (70%). Conferência pelo complementar: não usar nenhum = 0,6 × 0,5 = 0,3 → 1 − 0,3 = 0,7.",
+   "topico": "Independência de eventos",
+   "conceito": "Independência: P(A e B) = P(A) · P(B); união: P(A) + P(B) − P(A e B).",
+   "materia": "Probabilidade e Estatística",
+   "alternativas": {
+    "A": "0,1.",
+    "B": "0,2.",
+    "C": "0,3.",
+    "D": "0,45.",
+    "E": "0,7."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Subtraiu as probabilidades.",
+    "B": "Essa é a probabilidade de usar os DOIS.",
+    "C": "Essa é a probabilidade de não usar nenhum dos dois.",
+    "D": "Tirou a média.",
+    "E": "Certa: Independentes: P(A e B) = 0,4 × 0,5 = 0,2. União: P(A ou B) = 0,4 + 0,5 − 0,2 = 0,7 (70%). Conferência pelo complementar: não usar nenhum = 0,6 × 0,5 = 0,3 → 1 − 0,3 = 0,7."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Em uma distribuição normal de probabilidades, é correto afirmar que",
+   "resolucao": "A curva normal é simétrica em forma de sino: média = mediana = moda, no centro. Regra empírica (conferida pela função de erro): ≈ 68,27% a até 1 desvio padrão, ≈ 95,45% a até 2, ≈ 99,73% a até 3.",
+   "topico": "Distribuição normal",
+   "conceito": "Normal: simétrica; média = mediana = moda; ~68% a 1σ, ~95% a 2σ, ~99,7% a 3σ.",
+   "materia": "Probabilidade e Estatística",
+   "alternativas": {
+    "A": "a média, a mediana e a moda coincidem, e cerca de 68% dos valores ficam a até um desvio padrão da média.",
+    "B": "a média é sempre maior que a mediana, pois a curva é assimétrica à direita.",
+    "C": "todos os valores ficam a até um desvio padrão da média.",
+    "D": "a moda fica afastada da média em dois desvios padrão.",
+    "E": "cerca de 50% dos valores ficam a até um desvio padrão da média."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: a curva é simétrica em torno da média; entre μ − σ e μ + σ ficam ≈ 68,27%.",
+    "B": "A normal é simétrica.",
+    "C": "Só cerca de 68%; a curva se estende além.",
+    "D": "Média, mediana e moda coincidem no centro.",
+    "E": "São cerca de 68%."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Nos termos da Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), é exemplo de dado pessoal sensível",
+   "resolucao": "LGPD, art. 5º, II: dado sensível = origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico. Renda e conta são dados pessoais, mas não sensíveis.",
+   "topico": "LGPD: conceitos (dado sensível)",
+   "conceito": "Dado sensível (LGPD): raça/etnia, religião, opinião política, sindicato, saúde, vida sexual, genético, biométrico.",
+   "materia": "Informática e Comportamentos Digitais",
+   "alternativas": {
+    "A": "o endereço residencial do cliente.",
+    "B": "o e-mail profissional do cliente.",
+    "C": "a renda mensal informada no cadastro.",
+    "D": "o número da conta corrente do cliente.",
+    "E": "o dado biométrico, como a impressão digital usada para acessar o aplicativo do banco."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Dado pessoal comum.",
+    "B": "Dado pessoal comum.",
+    "C": "Dado pessoal comum; não está na lista do art. 5º, II.",
+    "D": "É dado pessoal, mas não está na lista de sensíveis.",
+    "E": "Certa: dado genético ou biométrico é sensível (art. 5º, II)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um banco contratou uma empresa de tecnologia para armazenar e processar os dados cadastrais dos clientes, seguindo as instruções do banco. Pela LGPD, nessa relação,",
+   "resolucao": "LGPD, art. 5º: titular = pessoa a quem os dados se referem; controlador = quem toma as decisões sobre o tratamento; operador = quem realiza o tratamento em nome do controlador; encarregado = canal de comunicação entre controlador, titulares e a autoridade nacional.",
+   "topico": "LGPD: agentes de tratamento",
+   "conceito": "LGPD: controlador decide; operador executa em nome dele; encarregado é o canal; titular é o dono dos dados.",
+   "materia": "Informática e Comportamentos Digitais",
+   "alternativas": {
+    "A": "a empresa contratada é a encarregada, por ser o canal com a autoridade.",
+    "B": "o banco é o operador, e o cliente é o controlador.",
+    "C": "a empresa contratada é a controladora, por armazenar os dados.",
+    "D": "o banco é o controlador, e a empresa contratada é a operadora.",
+    "E": "ambos são titulares dos dados dos clientes."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "O encarregado é o canal de comunicação entre controlador, titulares e a autoridade; não é quem processa os dados.",
+    "B": "O cliente é o titular dos dados.",
+    "C": "Quem decide sobre o tratamento é o banco.",
+    "D": "Certa: controlador decide; operador trata em nome do controlador (art. 5º, VI e VII).",
+    "E": "Titular é a pessoa natural a quem os dados se referem."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Segundo a Cartilha de Segurança para Internet do CERT.br, entre os métodos de verificação em duas etapas, deve-se usar o código recebido por SMS",
+   "resolucao": "Cartilha CERT.br, \"Autenticação\": a verificação em duas etapas adiciona uma segunda camada; mesmo que o atacante descubra a senha, precisará de outras informações. A chave de segurança física é a opção mais segura; prefira ela ou aplicativo gerador de códigos e use SMS apenas se não houver outras opções.",
+   "topico": "Segurança da informação: autenticação",
+   "conceito": "Segundo fator: chave física > app gerador de código > SMS (só se não houver outro).",
+   "materia": "Informática e Comportamentos Digitais",
+   "alternativas": {
+    "A": "somente junto com a mesma senha usada em todas as contas.",
+    "B": "apenas se não houver outras opções, preferindo-se chave de segurança física ou aplicativo gerador de códigos.",
+    "C": "sempre, por ser o método mais seguro de verificação.",
+    "D": "apenas em computadores públicos, onde é mais seguro.",
+    "E": "no lugar da senha, que se torna dispensável."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "A cartilha manda usar senha diferente para cada conta.",
+    "B": "Certa: fascículo \"Autenticação\".",
+    "C": "O mais seguro é a chave de segurança física.",
+    "D": "Não há essa recomendação.",
+    "E": "O segundo fator é ADICIONAL à senha."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um banco usa um modelo de inteligência artificial que aprova ou recusa pedidos de crédito sem intervenção humana. Pela LGPD (art. 20), o cliente que teve o crédito recusado por essa decisão",
+   "resolucao": "LGPD, art. 20: o titular pode solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado que afetem seus interesses, inclusive as que definem seu perfil pessoal, profissional, de consumo e de CRÉDITO. § 1º: o controlador fornece, quando solicitado, informações claras e adequadas sobre critérios e procedimentos, observados os segredos comercial e industrial. § 2º: se negar com base no segredo, a autoridade pode fazer auditoria para verificar discriminação.",
+   "topico": "IA e decisões automatizadas (LGPD)",
+   "conceito": "Decisão automatizada (IA) que afeta o titular, como a de crédito: direito de pedir revisão e de saber os critérios (LGPD, art. 20).",
+   "materia": "Informática e Comportamentos Digitais",
+   "alternativas": {
+    "A": "tem direito de conhecer o código-fonte completo do modelo, sem nenhuma ressalva.",
+    "B": "só pode contestar a decisão perante o Poder Judiciário.",
+    "C": "deve consentir previamente com o uso de inteligência artificial, sob pena de nulidade de todo contrato de crédito.",
+    "D": "não tem direito a revisão, pois a análise de crédito é atividade privativa do banco.",
+    "E": "pode solicitar a revisão da decisão tomada unicamente com base em tratamento automatizado e pedir informações claras sobre os critérios e procedimentos utilizados, observados os segredos comercial e industrial."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "As informações sobre critérios ressalvam os segredos comercial e industrial (§ 1º).",
+    "B": "O direito de revisão é exercido perante o controlador.",
+    "C": "O art. 20 trata de revisão e informação, não de nulidade.",
+    "D": "O art. 20 garante a revisão, citando expressamente o perfil de crédito.",
+    "E": "Certa: art. 20, caput e § 1º."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Ao compartilhar um documento no Google Drive, um gerente quer que o colega possa fazer comentários e sugestões, mas não alterar o conteúdo nem compartilhar o arquivo com outras pessoas. Deve atribuir ao colega o papel de",
+   "resolucao": "Ajuda do Google Drive (\"Compartilhar e gerenciar o acesso a arquivos e pastas\"): Leitor pode ver e abrir, sem alterar, comentar ou compartilhar; Comentador pode fazer comentários e sugestões; Editor pode abrir, editar, excluir, mover e, por padrão, mudar permissões e compartilhar.",
+   "topico": "Google Workspace: compartilhamento no Drive",
+   "conceito": "Drive: Leitor vê; Comentador comenta e sugere; Editor altera e (por padrão) compartilha.",
+   "materia": "Informática e Comportamentos Digitais",
+   "alternativas": {
+    "A": "Comentador.",
+    "B": "Editor.",
+    "C": "Proprietário.",
+    "D": "Administrador.",
+    "E": "Leitor."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: o comentador pode fazer comentários e sugestões, sem editar nem compartilhar.",
+    "B": "O editor pode alterar o conteúdo e, por padrão, compartilhar.",
+    "C": "O proprietário tem controle total do arquivo.",
+    "D": "Não é um dos níveis de acesso ao compartilhar arquivos.",
+    "E": "O leitor só vê; não pode comentar."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Entre as características dos serviços, a inseparabilidade significa que",
+   "resolucao": "Quatro características: intangibilidade (não se vê nem se toca), inseparabilidade (produzido e consumido ao mesmo tempo, com o prestador presente), variabilidade (depende de quem, onde e quando) e perecibilidade (não se estoca). A banca troca as definições: foi o erro cobrado na Banestes 2018.",
+   "topico": "Características dos serviços",
+   "conceito": "Serviço: intangível, inseparável, variável e perecível; não troque as definições.",
+   "materia": "Vendas, Negociação e Atendimento",
+   "alternativas": {
+    "A": "o serviço é produzido e consumido ao mesmo tempo, e quem o presta faz parte dele.",
+    "B": "a qualidade do serviço depende de quem o presta, de onde e de quando.",
+    "C": "o serviço não pode ser estocado para uso posterior.",
+    "D": "o serviço não pode ser visto nem tocado antes da compra.",
+    "E": "o serviço pode ser padronizado e repetido sem variação."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa.",
+    "B": "Essa é a variabilidade.",
+    "C": "Essa é a perecibilidade.",
+    "D": "Essa é a intangibilidade.",
+    "E": "Serviços são variáveis, não padronizados."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "No atendimento, a satisfação do cliente é melhor definida como",
+   "resolucao": "Satisfação = percebido × esperado (gabarito da Banestes 2018, FGV, q. 74). Valor é outra coisa: benefícios maiores que os custos financeiros e emocionais (q. 75).",
+   "topico": "Satisfação e valor",
+   "conceito": "Satisfação compara com a EXPECTATIVA; valor compara com os CUSTOS.",
+   "materia": "Vendas, Negociação e Atendimento",
+   "alternativas": {
+    "A": "a relação entre o preço pago e os custos da empresa.",
+    "B": "o julgamento do atendente sobre a qualidade do próprio trabalho.",
+    "C": "a soma dos benefícios recebidos, independentemente do que se esperava.",
+    "D": "a relação entre o que o cliente percebeu do serviço e o que ele esperava.",
+    "E": "a criação de expectativas sempre mais altas que o serviço entregue."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Isso não mede a satisfação do cliente.",
+    "B": "Quem julga é o cliente.",
+    "C": "Sem comparar com a expectativa, não há satisfação.",
+    "D": "Certa: satisfação compara percepção com expectativa.",
+    "E": "Expectativa maior que a entrega gera INSATISFAÇÃO."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Os chamados \"momentos da verdade\" no atendimento bancário são",
+   "resolucao": "Momentos da verdade = todos os contatos do cliente com a empresa (atendimento, ofertas, dúvidas, reclamações). Neles o cliente julga a qualidade (Banestes 2023, FGV, q. 61) e, se forem bons, podem favorecer a venda (Banestes 2018, q. 72).",
+   "topico": "Experiência do cliente: momentos da verdade",
+   "conceito": "Momento da verdade: todo contato do cliente com a empresa; é ali que ele julga a qualidade.",
+   "materia": "Vendas, Negociação e Atendimento",
+   "alternativas": {
+    "A": "todos os contatos entre o cliente e a instituição, nos quais ele julga a qualidade dos produtos e serviços.",
+    "B": "os contatos que só o gerente pode construir.",
+    "C": "as reuniões internas em que os gerentes definem metas.",
+    "D": "os contatos que podem ser totalmente uniformizados.",
+    "E": "apenas o primeiro contato do cliente com a agência."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa.",
+    "B": "Qualquer pessoa ou canal que o cliente encontra forma um momento da verdade.",
+    "C": "Não envolvem o cliente.",
+    "D": "Por envolverem pessoas, variam.",
+    "E": "São TODOS os contatos."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Pelo Decreto nº 13.135/2026, que disciplina o Serviço de Atendimento ao Consumidor (SAC), o pedido de cancelamento feito pelo consumidor",
+   "resolucao": "Decreto 13.135/2026 (que revogou o 11.034/2022): cancelamento em todos os níveis do atendimento, com efeito imediato (art. 20); resposta às demandas em até 7 dias corridos (art. 21); canal eletrônico 24 h e atendimento humano das 8h às 20h, todos os dias (arts. 12 e 14).",
+   "topico": "Serviço de Atendimento ao Consumidor (SAC)",
+   "conceito": "SAC (Decreto 13.135/2026): cancelamento imediato em qualquer nível; resposta em até 7 dias corridos.",
+   "materia": "Vendas, Negociação e Atendimento",
+   "alternativas": {
+    "A": "produz efeito apenas após 30 dias da solicitação.",
+    "B": "só pode ser feito presencialmente, na agência.",
+    "C": "deve ser aceito em todos os níveis do atendimento, com efeito imediato.",
+    "D": "depende de o consumidor ser transferido para a ouvidoria.",
+    "E": "deve ser respondido em até 10 dias úteis, como as reclamações à ouvidoria."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "O efeito é imediato.",
+    "B": "Pode ser feito em todos os níveis do atendimento.",
+    "C": "Certa: art. 20.",
+    "D": "A ouvidoria é a última instância; o cancelamento se resolve no SAC.",
+    "E": "O prazo de 10 dias úteis é da ouvidoria; o cancelamento é imediato."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Nos termos da Resolução CMN nº 4.860/2020, a ouvidoria das instituições financeiras",
+   "resolucao": "Res. CMN 4.860/2020: ouvidoria = última instância para o que não se resolveu na agência, correspondente ou SAC, e media conflitos (art. 3º). Prazo: 10 dias úteis, prorrogável uma vez por igual período, justificadamente, limitado a 10% das demandas do mês (art. 6º, § 2º). Independente das áreas de produto, riscos, auditoria e compliance (art. 4º). Acesso gratuito (art. 7º).",
+   "topico": "Ouvidoria e tratamento de reclamações",
+   "conceito": "Ouvidoria: última instância; 10 dias úteis (prorrogável uma vez); gratuita e independente.",
+   "materia": "Vendas, Negociação e Atendimento",
+   "alternativas": {
+    "A": "pode ficar vinculada à área de negociação de produtos, para agilizar as soluções.",
+    "B": "atende em última instância as demandas não solucionadas nos canais de atendimento primário e responde em até 10 dias úteis, prorrogáveis uma vez, de forma justificada.",
+    "C": "responde em até 30 dias corridos, sem possibilidade de prorrogação.",
+    "D": "é o primeiro canal que o cliente deve procurar, antes da agência e do SAC.",
+    "E": "cobra tarifa pelo atendimento telefônico."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "É vedado vincular a ouvidoria a negociação de produtos, riscos, auditoria ou compliance (art. 4º).",
+    "B": "Certa: arts. 3º e 6º, § 2º.",
+    "C": "São 10 dias úteis, prorrogáveis uma vez.",
+    "D": "É a ÚLTIMA instância.",
+    "E": "O acesso é gratuito (art. 7º)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Na negociação baseada em princípios, a sigla BATNA (Best Alternative to a Negotiated Agreement) corresponde",
+   "resolucao": "Negociação por princípios (Fisher, Ury e Patton, Harvard): separar pessoas do problema, focar em interesses e não em posições, gerar opções e usar critérios objetivos. BATNA = melhor alternativa a um acordo negociado: o que você fará se não houver acordo. Quem conhece a própria BATNA sabe quando vale a pena fechar.",
+   "topico": "Negociação",
+   "conceito": "BATNA: o seu plano B se o acordo não sair; negociação por princípios = interesses, não posições.",
+   "materia": "Vendas, Negociação e Atendimento",
+   "alternativas": {
+    "A": "à faixa de valores em que os dois lados podem fechar o acordo.",
+    "B": "à primeira proposta apresentada pelo cliente.",
+    "C": "ao preço mínimo que o vendedor aceitaria no acordo.",
+    "D": "à concessão que se faz para encerrar a negociação rapidamente.",
+    "E": "à melhor alternativa disponível caso não se chegue a um acordo na negociação."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Essa é a zona de possível acordo (ZOPA).",
+    "B": "Não é a definição.",
+    "C": "Isso é o preço de reserva; a BATNA é o que você faz FORA do acordo.",
+    "D": "Não é a definição.",
+    "E": "Certa."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "O uso de bancos de dados com o histórico de contatos, assuntos tratados e transações de cada cliente, para planejar ações comerciais voltadas a ele, caracteriza",
+   "resolucao": "CRM (gestão do relacionamento com o cliente): transformar o histórico de contatos e transações em planejamento comercial voltado a cada cliente, o marketing de relacionamento (Banestes 2023, FGV, q. 58). Limites: a LGPD exige finalidade, adequação e necessidade (art. 6º).",
+   "topico": "CRM e marketing de relacionamento",
+   "conceito": "CRM: dados do cliente → relacionamento personalizado, com finalidade e necessidade (LGPD).",
+   "materia": "Vendas, Negociação e Atendimento",
+   "alternativas": {
+    "A": "uma prática vedada, pois o banco não pode guardar o histórico do cliente.",
+    "B": "a ouvidoria, por registrar os contatos do cliente.",
+    "C": "o marketing de massa, que trata todos os clientes da mesma forma.",
+    "D": "o marketing de relacionamento apoiado em CRM, observados os limites da LGPD quanto à finalidade e à necessidade dos dados.",
+    "E": "a venda casada, por oferecer produtos com base no histórico."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Pode guardar, com finalidade legítima e dentro da LGPD.",
+    "B": "A ouvidoria trata reclamações em última instância.",
+    "C": "O CRM faz o oposto: personaliza por cliente.",
+    "D": "Certa.",
+    "E": "Venda casada é condicionar um produto a outro."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Pela Resolução CVM nº 30/2021 (dever de verificação da adequação, ou suitability), se o cliente quiser fazer um investimento inadequado ao seu perfil, a instituição deve",
+   "resolucao": "Res. CVM 30/2021: não se recomenda produto sem verificar a adequação (art. 2º), com base em objetivos, situação financeira e conhecimento (art. 3º). Inadequado, sem perfil ou com perfil desatualizado: vedado recomendar (art. 6º). Se o cliente insistir: alerta e declaração expressa antes da 1ª operação (art. 7º). Perfil atualizado em até 5 anos (art. 9º).",
+   "topico": "Adequação de produtos ao perfil do cliente",
+   "conceito": "Suitability: verificar perfil; se o cliente insistir no inadequado, alerta + declaração expressa.",
+   "materia": "Vendas, Negociação e Atendimento",
+   "alternativas": {
+    "A": "alertá-lo, antes da primeira operação, e obter dele declaração expressa de que está ciente da ausência de adequação.",
+    "B": "alterar o perfil do cliente para que a operação se torne adequada.",
+    "C": "cobrar tarifa adicional pela operação fora do perfil.",
+    "D": "executar a operação sem qualquer registro, por respeito à vontade do cliente.",
+    "E": "recusar a operação em qualquer hipótese."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: art. 7º.",
+    "B": "O perfil é apurado pelo questionário, não ajustado à operação.",
+    "C": "Não há essa previsão.",
+    "D": "Precisa alertar e obter declaração expressa.",
+    "E": "A norma permite a operação, com alerta e declaração expressa."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um cliente contratou um seguro pelo telefone, oferecido pelo banco. Pelo Código de Defesa do Consumidor, ele pode desistir do contrato no prazo de",
+   "resolucao": "CDC, art. 49: contratação fora do estabelecimento comercial (especialmente por telefone ou a domicílio) → desistência em 7 dias da assinatura ou do recebimento; os valores pagos no prazo de reflexão são devolvidos de imediato, monetariamente atualizados. Não confundir com os prazos para reclamar de vício (30/90 dias, art. 26).",
+   "topico": "Direitos do consumidor no pós-venda",
+   "conceito": "Arrependimento: 7 dias, fora do estabelecimento (telefone, internet, domicílio), com devolução imediata.",
+   "materia": "Vendas, Negociação e Atendimento",
+   "alternativas": {
+    "A": "nenhum, pois a contratação por telefone não admite arrependimento.",
+    "B": "7 dias, contados da assinatura ou do recebimento do produto ou serviço, com devolução imediata dos valores pagos, atualizados.",
+    "C": "7 dias úteis, desde que pague multa de 2%.",
+    "D": "30 dias, contados do primeiro pagamento, sem devolução dos valores.",
+    "E": "90 dias, por se tratar de serviço durável."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "A contratação fora do estabelecimento, como por telefone, é justamente o caso do art. 49.",
+    "B": "Certa: CDC, art. 49: contratação fora do estabelecimento comercial (especialmente por telefone ou a domicílio) → desistência em 7 dias da assinatura ou do recebimento; os valores pagos no prazo de reflexão são devolvidos de imediato, monetariamente atualizados. Não confundir com os prazos para reclamar de vício (30/90 dias, art. 26).",
+    "C": "São 7 dias (corridos), sem multa.",
+    "D": "O prazo é de 7 dias, com devolução imediata e atualizada.",
+    "E": "90 dias é prazo para reclamar de vício (art. 26), não para desistir."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Constitui prática abusiva vedada pelo Código de Defesa do Consumidor (art. 39), no atendimento bancário,",
+   "resolucao": "CDC, art. 39, I: é vedado condicionar o fornecimento de produto ou serviço ao fornecimento de outro (venda casada) e, sem justa causa, a limites quantitativos. Exemplo clássico no banco: empréstimo condicionado a seguro, capitalização ou outro produto.",
+   "topico": "Práticas abusivas na oferta",
+   "conceito": "Venda casada: condicionar um produto a outro; é prática abusiva (CDC, art. 39, I).",
+   "materia": "Vendas, Negociação e Atendimento",
+   "alternativas": {
+    "A": "registrar a reclamação do cliente e fornecer número de protocolo.",
+    "B": "apresentar ao cliente mais de uma opção de produto adequada ao seu perfil.",
+    "C": "condicionar a concessão de um empréstimo à contratação de um título de capitalização.",
+    "D": "recusar, com justa causa, a venda de quantidade acima do limite razoável de um produto em promoção.",
+    "E": "oferecer ao cliente informações claras sobre o custo efetivo total do empréstimo."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "É obrigação do atendimento.",
+    "B": "Oferecer opções é boa prática.",
+    "C": "Certa: venda casada (art. 39, I).",
+    "D": "O CDC veda limitar quantidade SEM justa causa; com justa causa, não é abuso.",
+    "E": "Informar é dever, não abuso."
+   },
+   "habilidade": "aplicar regra"
+  }
+ ],
+ "fontes": [
+  "Edital Banestes 2026 (FCC), Anexo IV: uma questão por item, nas proporções da prova (10/10/5/5 · 15/5/5/5/10)",
+  "Português: texto original escrito para esta prova; gramática pela norma-padrão (crase, concordância, regência, pontuação, vozes verbais)",
+  "Contas e lógica conferidas em Python (Fraction, itertools, math.comb/gcd, datetime para o calendário de 2024, math.erf para a regra empírica da normal)",
+  "Res. BCB 61/2021 (Copom), arts. 1º, 2º, 4º e 6º; Res. BCB 1/2020 (Regulamento do Pix); Circular BCB 3.978/2020, art. 49; Res. CMN 4.945/2021, art. 3º; 4.949/2021, arts. 2º, 4º e 5º; 4.860/2020, arts. 3º, 4º, 6º e 7º; 4.966/2021, arts. 3º e 37; 4.968/2021, arts. 3º e 4º; 5.057/2022, arts. 2º, 3º e 6º — bcb.gov.br",
+  "LC 179/2021, arts. 1º e 6º; Lei 4.595/1964, arts. 17 e 18; Lei 12.865/2013, arts. 6º e 12; Lei 6.404/1976, art. 15; Decreto 12.079/2024, arts. 1º, 2º e 6º; Lei 9.613/1998, art. 1º; Lei 15.040/2024, arts. 116, 120 e 122; LC 109/2001, arts. 31 e 36; Lei 11.795/2008, arts. 2º, 6º e 22; Lei 14.478/2022, arts. 2º, 3º e 5º; Decreto 11.563/2023, art. 2º; Decreto 10.393/2020, arts. 1º a 3º — planalto.gov.br",
+  "Lei 13.709/2018 (LGPD), arts. 5º, 7º, 18, 20, 52 e 55-A (redação da Lei 15.352/2026); Lei 8.078/1990 (CDC), arts. 26, 39 e 49; Decreto 11.129/2022, arts. 56 e 57; Decreto 13.135/2026 (SAC), arts. 12, 14, 20 e 21 — planalto.gov.br",
+  "Res. CVM 30/2021, arts. 2º, 3º, 6º, 7º e 9º — cvm.gov.br",
+  "Guia de Conduta Ética do Sistema Financeiro Banestes (PDF oficial, lido por OCR): itens 5.2, 7.2 e 8.9",
+  "Cartilha de Segurança para Internet (CERT.br), fascículo \"Autenticação\"; Ajuda do Google Drive, \"Compartilhar e gerenciar o acesso a arquivos e pastas\" (support.google.com/drive/answer/2494822)",
+  "Vendas: conceitos cobrados nos gabaritos oficiais Banestes 2018 e 2023 (FGV) e Program on Negotiation da Harvard Law School (BATNA)",
+  "Ficou de fora por não ter fonte primária conferida: Gmail (Cc/Cco), governança corporativa pelo IBGC e conceitos gerais de IA sem norma"
+ ]
+}
