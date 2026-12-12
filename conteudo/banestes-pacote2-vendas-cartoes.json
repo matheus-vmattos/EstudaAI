@@ -1,0 +1,39 @@
+{
+ "materia": "Vendas, Negociação e Atendimento",
+ "cartoes": [
+  {
+   "lugar": [
+    "Lacunas da prova modelo 2",
+    "As trocas que a banca faz"
+   ],
+   "frente": "Inseparabilidade × variabilidade",
+   "verso": "Inseparável: produzido e consumido ao mesmo tempo, com o prestador. Variável: depende de quem, onde e quando."
+  },
+  {
+   "lugar": [
+    "Lacunas da prova modelo 2",
+    "As trocas que a banca faz"
+   ],
+   "frente": "SAC × ouvidoria: prazos",
+   "verso": "SAC: resposta em 7 dias corridos, cancelamento imediato. Ouvidoria: última instância, 10 dias úteis (prorrogável uma vez)."
+  },
+  {
+   "lugar": [
+    "Lacunas da prova modelo 2",
+    "As trocas que a banca faz"
+   ],
+   "frente": "BATNA × ZOPA",
+   "verso": "BATNA: o que você fará se não houver acordo (plano B). ZOPA: faixa onde os pontos de reserva das partes se sobrepõem."
+  }
+ ],
+ "fontes": [
+  "Lacunas da Prova modelo 2 do dono (17 erradas + 12 certas marcadas p/ revisar), lidas da nuvem em 12/12/2026, e itens do edital que nenhuma prova modelo mediu (desconto simples, média ponderada)",
+  "Contas conferidas em Python (Fraction, math.comb/lcm, datetime para o calendário de 2027)",
+  "Lei 15.040/2024, arts. 112, 116, 120 e 122; Lei 11.795/2008, arts. 2º, 6º e 22; Decreto 13.135/2026 (SAC), arts. 20 e 21; Lei 13.709/2018 (LGPD), art. 5º e art. 55-A (redação da Lei 15.352/2026) — planalto.gov.br",
+  "Res. CMN 4.860/2020, arts. 3º e 6º; 4.966/2021, arts. 3º, 4º, 37 e 80; 4.968/2021, arts. 3º e 4º; 5.057/2022, arts. 3º e 6º — bcb.gov.br",
+  "Guia de Conduta Ética do Sistema Financeiro Banestes: itens 5.2.2, 5.4 e 8.9.1",
+  "Program on Negotiation, Harvard Law School: \"How to Find the ZOPA in Business Negotiations\" e \"Translate Your BATNA to the Current Deal\" (pon.harvard.edu), lidos em 12/12/2026",
+  "Português: regras da norma-padrão (crase, verbos impessoais, regência, pontuação, vozes verbais)",
+  "Ficou de fora: bancassurance (sem norma ou glossário oficial que desse para ler; as páginas da Susep carregam por script)"
+ ]
+}

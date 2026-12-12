@@ -1,0 +1,22 @@
+{
+ "materia": "Matemática Financeira",
+ "notas": [
+  {
+   "lugar": [
+    "Lacunas da prova modelo 2",
+    "Qual fórmula usar (as 6 da prova)"
+   ],
+   "texto": "## Matemática Financeira: qual fórmula usar\n\nNa modelo 2 você acertou 4 de 5, mas **marcou todas** como dúvida e errou a Price em 6 segundos. O problema não é conta: é **reconhecer qual situação** a questão descreve. Leia o enunciado procurando a palavra-chave.\n\n| A questão fala em... | É | Fórmula |\n|---|---|---|\n| \"juros simples\", \"taxa proporcional\" | **juros simples** | $M = C \\cdot (1 + i \\cdot n)$ |\n| \"juros compostos\", \"montante\" | **juros compostos** | $M = C \\cdot (1 + i)^n$ |\n| \"taxa equivalente\" (composta) | **equivalência** | $(1 + i_1)^{n_1} = (1 + i_2)^{n_2}$ |\n| \"nominal ... capitalizada mensalmente\" | **nominal → efetiva** | divide a nominal pelos períodos e capitaliza |\n| \"inflação\", \"taxa real\" | **Fisher** | $1 + i_{real} = \\dfrac{1 + i_{aparente}}{1 + i_{infl}}$ |\n| \"prestações iguais\", \"Price\" | **série uniforme** | $PMT = PV \\cdot \\dfrac{i}{1 - (1 + i)^{-n}}$ |\n| \"amortização constante\", \"SAC\" | **SAC** | amortização = dívida ÷ n; juros = taxa × saldo antes |\n| \"pagar tudo hoje\", \"trocar parcelas\" | **equivalência de capitais** | leve tudo para a MESMA data |\n\n### Price em 3 passos (o seu erro)\n1. Calcule $(1 + i)^n$ (a prova costuma dar o valor).\n2. Calcule o fator: $\\dfrac{i \\cdot (1+i)^n}{(1+i)^n - 1}$.\n3. Prestação = dívida × fator.\n\n**Exemplo:** R$ 10.000 em 3 parcelas a 10% (1,1³ = 1,331): fator = 0,1 × 1,331 ÷ 0,331 ≈ 0,40211 → **R$ 4.021,15**.\n\n> **PEGADINHA** \"Dividir a dívida pelo número de parcelas e somar os juros\" NÃO é Price. Na Price a parcela é sempre a mesma e os juros caem a cada mês.\n\n### Desconto simples (não caiu nas provas modelo)\n- **Comercial (por fora):** $D = N \\cdot d \\cdot n$; $A = N - D$.\n- **Racional (por dentro):** $A = \\dfrac{N}{1 + i \\cdot n}$.\n- Prazo em dias: converta (45 dias = 1,5 mês)."
+  }
+ ],
+ "fontes": [
+  "Lacunas da Prova modelo 2 do dono (17 erradas + 12 certas marcadas p/ revisar), lidas da nuvem em 12/12/2026, e itens do edital que nenhuma prova modelo mediu (desconto simples, média ponderada)",
+  "Contas conferidas em Python (Fraction, math.comb/lcm, datetime para o calendário de 2027)",
+  "Lei 15.040/2024, arts. 112, 116, 120 e 122; Lei 11.795/2008, arts. 2º, 6º e 22; Decreto 13.135/2026 (SAC), arts. 20 e 21; Lei 13.709/2018 (LGPD), art. 5º e art. 55-A (redação da Lei 15.352/2026) — planalto.gov.br",
+  "Res. CMN 4.860/2020, arts. 3º e 6º; 4.966/2021, arts. 3º, 4º, 37 e 80; 4.968/2021, arts. 3º e 4º; 5.057/2022, arts. 3º e 6º — bcb.gov.br",
+  "Guia de Conduta Ética do Sistema Financeiro Banestes: itens 5.2.2, 5.4 e 8.9.1",
+  "Program on Negotiation, Harvard Law School: \"How to Find the ZOPA in Business Negotiations\" e \"Translate Your BATNA to the Current Deal\" (pon.harvard.edu), lidos em 12/12/2026",
+  "Português: regras da norma-padrão (crase, verbos impessoais, regência, pontuação, vozes verbais)",
+  "Ficou de fora: bancassurance (sem norma ou glossário oficial que desse para ler; as páginas da Susep carregam por script)"
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "de": "2026-12-13",
+ "ate": "2026-12-20",
+ "frase": "As 29 lacunas da prova modelo 2 (erradas e marcadas) e o que nenhuma prova mediu. Prioridade pelo peso: Matemática Financeira e Vendas primeiro (peso 2), depois Português (desempate). Uma matéria por dia; o simulado só no fim.",
+ "tarefas": [
+  {
+   "id": "p2-explicar-price",
+   "tipo": "explicar",
+   "titulo": "Explique com suas palavras: a Price",
+   "detalhe": "Sem olhar a anotação",
+   "pontos": 30,
+   "topico": "Séries de pagamentos (Price)",
+   "pergunta": "Como você calcula a prestação da Tabela Price? Por que ela não é \"dívida ÷ parcelas + juros\"?"
+  },
+  {
+   "id": "p2-notas-mf",
+   "tipo": "anotacoes",
+   "titulo": "Ler: Matemática Financeira (Qual fórmula usar (as 6 da prova))",
+   "detalhe": "Lacunas da modelo 2",
+   "pontos": 20,
+   "item": "banestes-pacote2-mf-anotacoes-v1"
+  },
+  {
+   "id": "p2-cart-mf",
+   "tipo": "cartoes",
+   "titulo": "Cartões: Matemática Financeira",
+   "detalhe": "5 cartões",
+   "pontos": 20,
+   "item": "banestes-pacote2-mf-cartoes-v1"
+  },
+  {
+   "id": "p2-notas-vendas",
+   "tipo": "anotacoes",
+   "titulo": "Ler: Vendas (As trocas que a banca faz)",
+   "detalhe": "Lacunas da modelo 2",
+   "pontos": 20,
+   "item": "banestes-pacote2-vendas-anotacoes-v1"
+  },
+  {
+   "id": "p2-cart-vendas",
+   "tipo": "cartoes",
+   "titulo": "Cartões: Vendas",
+   "detalhe": "3 cartões",
+   "pontos": 20,
+   "item": "banestes-pacote2-vendas-cartoes-v1"
+  },
+  {
+   "id": "p2-notas-portugues",
+   "tipo": "anotacoes",
+   "titulo": "Ler: Português (As 5 regras de gramática da prova)",
+   "detalhe": "Lacunas da modelo 2",
+   "pontos": 20,
+   "item": "banestes-pacote2-portugues-anotacoes-v1"
+  },
+  {
+   "id": "p2-cart-portugues",
+   "tipo": "cartoes",
+   "titulo": "Cartões: Português",
+   "detalhe": "5 cartões",
+   "pontos": 20,
+   "item": "banestes-pacote2-portugues-cartoes-v1"
+  },
+  {
+   "id": "p2-notas-mrl",
+   "tipo": "anotacoes",
+   "titulo": "Ler: Matemática/RL (Método rápido e leitura do comando)",
+   "detalhe": "Lacunas da modelo 2",
+   "pontos": 20,
+   "item": "banestes-pacote2-mrl-anotacoes-v1"
+  },
+  {
+   "id": "p2-cart-mrl",
+   "tipo": "cartoes",
+   "titulo": "Cartões: Matemática/RL",
+   "detalhe": "4 cartões",
+   "pontos": 20,
+   "item": "banestes-pacote2-mrl-cartoes-v1"
+  },
+  {
+   "id": "p2-notas-estatistica",
+   "tipo": "anotacoes",
+   "titulo": "Ler: Estatística (CV, condicional, normal e média ponderada)",
+   "detalhe": "Lacunas da modelo 2",
+   "pontos": 20,
+   "item": "banestes-pacote2-estatistica-anotacoes-v1"
+  },
+  {
+   "id": "p2-cart-estatistica",
+   "tipo": "cartoes",
+   "titulo": "Cartões: Estatística",
+   "detalhe": "3 cartões",
+   "pontos": 20,
+   "item": "banestes-pacote2-estatistica-cartoes-v1"
+  },
+  {
+   "id": "p2-notas-bancarios",
+   "tipo": "anotacoes",
+   "titulo": "Ler: Bancários (Seguros, portabilidade, 4.966 e consórcio)",
+   "detalhe": "Lacunas da modelo 2",
+   "pontos": 20,
+   "item": "banestes-pacote2-bancarios-anotacoes-v1"
+  },
+  {
+   "id": "p2-cart-bancarios",
+   "tipo": "cartoes",
+   "titulo": "Cartões: Bancários",
+   "detalhe": "4 cartões",
+   "pontos": 20,
+   "item": "banestes-pacote2-bancarios-cartoes-v1"
+  },
+  {
+   "id": "p2-notas-etica",
+   "tipo": "anotacoes",
+   "titulo": "Ler: Ética (Controles internos e leitura do comando)",
+   "detalhe": "Lacunas da modelo 2",
+   "pontos": 20,
+   "item": "banestes-pacote2-etica-anotacoes-v1"
+  },
+  {
+   "id": "p2-cart-etica",
+   "tipo": "cartoes",
+   "titulo": "Cartões: Ética",
+   "detalhe": "1 cartões",
+   "pontos": 20,
+   "item": "banestes-pacote2-etica-cartoes-v1"
+  },
+  {
+   "id": "p2-notas-informatica",
+   "tipo": "anotacoes",
+   "titulo": "Ler: Informática (LGPD: quem é quem)",
+   "detalhe": "Lacunas da modelo 2",
+   "pontos": 20,
+   "item": "banestes-pacote2-informatica-anotacoes-v1"
+  },
+  {
+   "id": "p2-cart-informatica",
+   "tipo": "cartoes",
+   "titulo": "Cartões: Informática",
+   "detalhe": "1 cartões",
+   "pontos": 20,
+   "item": "banestes-pacote2-informatica-cartoes-v1"
+  },
+  {
+   "id": "p2-simulado",
+   "tipo": "simulado",
+   "titulo": "Simulado: o pacote 2 inteiro (31 questões)",
+   "detalhe": "No fim da semana, depois das anotações e dos cartões · marque \"p/ revisar\" o que ainda tiver dúvida",
+   "pontos": 120,
+   "item": "banestes-pacote2-simulado-v1",
+   "tema": "Pacote 2: as lacunas da prova modelo 2"
+  }
+ ]
+}

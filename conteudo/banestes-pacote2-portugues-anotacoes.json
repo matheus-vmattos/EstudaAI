@@ -1,0 +1,22 @@
+{
+ "materia": "Português",
+ "notas": [
+  {
+   "lugar": [
+    "Lacunas da prova modelo 2",
+    "As 5 regras de gramática da prova"
+   ],
+   "texto": "## Gramática: as 5 regras que você errou (todas na modelo 2)\n\nSua **interpretação foi 5/5**; a gramática foi 0/5. São regras fixas: dá para fechar rápido.\n\n1. **Crase:** preposição \"a\" + artigo \"a\". Teste: troque por uma palavra masculina. Se virar \"ao\", há crase (\"fui à agência\" → \"fui ao banco\").\n   - Nunca antes de verbo, de pronome pessoal (ele, ela) nem de palavra masculina.\n   - **\"De... a\" sem artigo, sem crase:** \"de segunda **a** sexta\". Com artigo: \"**da** segunda **à** sexta\".\n2. **Verbos impessoais ficam no singular:** \"**houve** problemas\", \"**havia** reclamações\" (haver = existir); \"**faz** três meses\" (fazer = tempo). Já \"existir\" concorda: \"**existem** problemas\".\n3. **Regência:**\n   - preferir A **a** B (sem \"mais\", sem \"do que\");\n   - assistir **a** (ver), aspirar **a** (desejar), visar **a** (pretender);\n   - informar algo **a** alguém OU alguém **de** algo, nunca as duas preposições juntas.\n4. **Vírgula:** nunca entre o **sujeito** e o **verbo**, nem entre o verbo e o complemento na ordem direta. Sujeito longo continua sem vírgula: \"Os clientes que pagam em dia **recebem** desconto\".\n5. **Voz passiva:**\n   - **analítica** = ser + particípio, no mesmo tempo do verbo: \"O banco **renovou** os contratos\" → \"Os contratos **foram renovados** pelo banco\";\n   - **sintética** = verbo + **se**: \"Renovaram-se os contratos\"."
+  }
+ ],
+ "fontes": [
+  "Lacunas da Prova modelo 2 do dono (17 erradas + 12 certas marcadas p/ revisar), lidas da nuvem em 12/12/2026, e itens do edital que nenhuma prova modelo mediu (desconto simples, média ponderada)",
+  "Contas conferidas em Python (Fraction, math.comb/lcm, datetime para o calendário de 2027)",
+  "Lei 15.040/2024, arts. 112, 116, 120 e 122; Lei 11.795/2008, arts. 2º, 6º e 22; Decreto 13.135/2026 (SAC), arts. 20 e 21; Lei 13.709/2018 (LGPD), art. 5º e art. 55-A (redação da Lei 15.352/2026) — planalto.gov.br",
+  "Res. CMN 4.860/2020, arts. 3º e 6º; 4.966/2021, arts. 3º, 4º, 37 e 80; 4.968/2021, arts. 3º e 4º; 5.057/2022, arts. 3º e 6º — bcb.gov.br",
+  "Guia de Conduta Ética do Sistema Financeiro Banestes: itens 5.2.2, 5.4 e 8.9.1",
+  "Program on Negotiation, Harvard Law School: \"How to Find the ZOPA in Business Negotiations\" e \"Translate Your BATNA to the Current Deal\" (pon.harvard.edu), lidos em 12/12/2026",
+  "Português: regras da norma-padrão (crase, verbos impessoais, regência, pontuação, vozes verbais)",
+  "Ficou de fora: bancassurance (sem norma ou glossário oficial que desse para ler; as páginas da Susep carregam por script)"
+ ]
+}

@@ -687,6 +687,159 @@
       "descricao": "Itens do edital que a modelo 2 não mediu, uma questão por item, nas proporções da prova real. As duas juntas cobrem a maior parte do edital, não tudo: ficam de fora, por exemplo, desconto simples, média ponderada, bancassurance, Gmail, IA em geral e cenário econômico.",
       "arquivo": "banestes-prova3.json",
       "data": "2026-12-12"
+    },
+    {
+      "id": "banestes-pacote2-mf-anotacoes-v1",
+      "tipo": "anotacoes",
+      "titulo": "Anotações: Matemática Financeira · lacunas da prova modelo 2",
+      "descricao": "Qual fórmula usar (as 6 da prova)",
+      "arquivo": "banestes-pacote2-mf-anotacoes.json",
+      "data": "2026-12-12",
+      "versaoMinima": "0.1.19"
+    },
+    {
+      "id": "banestes-pacote2-mf-cartoes-v1",
+      "tipo": "cartoes",
+      "titulo": "Flashcards: Matemática Financeira · lacunas da prova modelo 2",
+      "descricao": "5 cartões. Entram no mapa do edital; o que já existir não duplica.",
+      "arquivo": "banestes-pacote2-mf-cartoes.json",
+      "data": "2026-12-12"
+    },
+    {
+      "id": "banestes-pacote2-vendas-anotacoes-v1",
+      "tipo": "anotacoes",
+      "titulo": "Anotações: Vendas · lacunas da prova modelo 2",
+      "descricao": "As trocas que a banca faz",
+      "arquivo": "banestes-pacote2-vendas-anotacoes.json",
+      "data": "2026-12-12",
+      "versaoMinima": "0.1.19"
+    },
+    {
+      "id": "banestes-pacote2-vendas-cartoes-v1",
+      "tipo": "cartoes",
+      "titulo": "Flashcards: Vendas · lacunas da prova modelo 2",
+      "descricao": "3 cartões. Entram no mapa do edital; o que já existir não duplica.",
+      "arquivo": "banestes-pacote2-vendas-cartoes.json",
+      "data": "2026-12-12"
+    },
+    {
+      "id": "banestes-pacote2-portugues-anotacoes-v1",
+      "tipo": "anotacoes",
+      "titulo": "Anotações: Português · lacunas da prova modelo 2",
+      "descricao": "As 5 regras de gramática da prova",
+      "arquivo": "banestes-pacote2-portugues-anotacoes.json",
+      "data": "2026-12-12",
+      "versaoMinima": "0.1.19"
+    },
+    {
+      "id": "banestes-pacote2-portugues-cartoes-v1",
+      "tipo": "cartoes",
+      "titulo": "Flashcards: Português · lacunas da prova modelo 2",
+      "descricao": "5 cartões. Entram no mapa do edital; o que já existir não duplica.",
+      "arquivo": "banestes-pacote2-portugues-cartoes.json",
+      "data": "2026-12-12"
+    },
+    {
+      "id": "banestes-pacote2-mrl-anotacoes-v1",
+      "tipo": "anotacoes",
+      "titulo": "Anotações: Matemática/RL · lacunas da prova modelo 2",
+      "descricao": "Método rápido e leitura do comando",
+      "arquivo": "banestes-pacote2-mrl-anotacoes.json",
+      "data": "2026-12-12",
+      "versaoMinima": "0.1.19"
+    },
+    {
+      "id": "banestes-pacote2-mrl-cartoes-v1",
+      "tipo": "cartoes",
+      "titulo": "Flashcards: Matemática/RL · lacunas da prova modelo 2",
+      "descricao": "4 cartões. Entram no mapa do edital; o que já existir não duplica.",
+      "arquivo": "banestes-pacote2-mrl-cartoes.json",
+      "data": "2026-12-12"
+    },
+    {
+      "id": "banestes-pacote2-estatistica-anotacoes-v1",
+      "tipo": "anotacoes",
+      "titulo": "Anotações: Estatística · lacunas da prova modelo 2",
+      "descricao": "CV, condicional, normal e média ponderada",
+      "arquivo": "banestes-pacote2-estatistica-anotacoes.json",
+      "data": "2026-12-12",
+      "versaoMinima": "0.1.19"
+    },
+    {
+      "id": "banestes-pacote2-estatistica-cartoes-v1",
+      "tipo": "cartoes",
+      "titulo": "Flashcards: Estatística · lacunas da prova modelo 2",
+      "descricao": "3 cartões. Entram no mapa do edital; o que já existir não duplica.",
+      "arquivo": "banestes-pacote2-estatistica-cartoes.json",
+      "data": "2026-12-12"
+    },
+    {
+      "id": "banestes-pacote2-bancarios-anotacoes-v1",
+      "tipo": "anotacoes",
+      "titulo": "Anotações: Bancários · lacunas da prova modelo 2",
+      "descricao": "Seguros, portabilidade, 4.966 e consórcio",
+      "arquivo": "banestes-pacote2-bancarios-anotacoes.json",
+      "data": "2026-12-12",
+      "versaoMinima": "0.1.19"
+    },
+    {
+      "id": "banestes-pacote2-bancarios-cartoes-v1",
+      "tipo": "cartoes",
+      "titulo": "Flashcards: Bancários · lacunas da prova modelo 2",
+      "descricao": "4 cartões. Entram no mapa do edital; o que já existir não duplica.",
+      "arquivo": "banestes-pacote2-bancarios-cartoes.json",
+      "data": "2026-12-12"
+    },
+    {
+      "id": "banestes-pacote2-etica-anotacoes-v1",
+      "tipo": "anotacoes",
+      "titulo": "Anotações: Ética · lacunas da prova modelo 2",
+      "descricao": "Controles internos e leitura do comando",
+      "arquivo": "banestes-pacote2-etica-anotacoes.json",
+      "data": "2026-12-12",
+      "versaoMinima": "0.1.19"
+    },
+    {
+      "id": "banestes-pacote2-etica-cartoes-v1",
+      "tipo": "cartoes",
+      "titulo": "Flashcards: Ética · lacunas da prova modelo 2",
+      "descricao": "1 cartões. Entram no mapa do edital; o que já existir não duplica.",
+      "arquivo": "banestes-pacote2-etica-cartoes.json",
+      "data": "2026-12-12"
+    },
+    {
+      "id": "banestes-pacote2-informatica-anotacoes-v1",
+      "tipo": "anotacoes",
+      "titulo": "Anotações: Informática · lacunas da prova modelo 2",
+      "descricao": "LGPD: quem é quem",
+      "arquivo": "banestes-pacote2-informatica-anotacoes.json",
+      "data": "2026-12-12",
+      "versaoMinima": "0.1.19"
+    },
+    {
+      "id": "banestes-pacote2-informatica-cartoes-v1",
+      "tipo": "cartoes",
+      "titulo": "Flashcards: Informática · lacunas da prova modelo 2",
+      "descricao": "1 cartões. Entram no mapa do edital; o que já existir não duplica.",
+      "arquivo": "banestes-pacote2-informatica-cartoes.json",
+      "data": "2026-12-12"
+    },
+    {
+      "id": "banestes-pacote2-simulado-v1",
+      "tipo": "simulado",
+      "titulo": "Pacote 2: as lacunas da prova modelo 2",
+      "descricao": "31 questões FCC novas, uma para cada lacuna (erradas e marcadas) da prova modelo 2, com resolução e o porquê de cada alternativa.",
+      "arquivo": "banestes-pacote2-simulado.json",
+      "data": "2026-12-12"
+    },
+    {
+      "id": "banestes-missao7-v1",
+      "tipo": "missao",
+      "titulo": "Missão: pacote 2 · lacunas da prova modelo 2 (13/12 a 20/12)",
+      "descricao": "Ler, fixar e testar cada lacuna da prova modelo 2, da matéria de maior peso para a de menor.",
+      "arquivo": "banestes-missao7.json",
+      "data": "2026-12-12",
+      "versaoMinima": "0.1.27"
     }
   ]
 }

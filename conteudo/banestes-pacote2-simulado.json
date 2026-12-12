@@ -1,0 +1,729 @@
+{
+ "tema": "Pacote 2: as lacunas da prova modelo 2",
+ "banca": "FCC",
+ "questoes": [
+  {
+   "enunciado": "Duas parcelas, de R$ 5.500,00 em 1 mês e de R$ 6.050,00 em 2 meses, serão trocadas por um pagamento único na data 2 (daqui a 2 meses), à taxa composta de 10% ao mês. O valor desse pagamento é",
+   "resolucao": "Leve tudo para a data 2: a parcela da data 1 anda 1 mês (× 1,1): 5.500 × 1,1 = 6.050; a da data 2 já está lá: 6.050. Total: R$ 12.100,00.",
+   "topico": "Equivalência de capitais",
+   "conceito": "Ache a palavra-chave (prestações iguais, taxa real, capitalizada, mesma data, desconto) antes de escolher a fórmula.",
+   "materia": "Matemática Financeira",
+   "alternativas": {
+    "A": "R$ 11.000,00.",
+    "B": "R$ 11.550,00.",
+    "C": "R$ 12.100,00.",
+    "D": "R$ 12.705,00.",
+    "E": "R$ 13.310,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Trouxe tudo para HOJE; a data pedida é a 2.",
+    "B": "Somou as parcelas sem levar a primeira para a data 2.",
+    "C": "Certa: Leve tudo para a data 2: a parcela da data 1 anda 1 mês (× 1,1): 5.500 × 1,1 = 6.050; a da data 2 já está lá: 6.050. Total: R$ 12.100,00.",
+    "D": "Capitalizou a segunda também.",
+    "E": "Capitalizou as duas por 2 meses."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma duplicata de R$ 4.800,00 foi descontada 45 dias antes do vencimento, pelo desconto comercial simples, à taxa de 3% ao mês. O valor líquido recebido foi",
+   "resolucao": "45 dias = 1,5 mês. Comercial simples: D = 4.800 × 0,03 × 1,5 = 216. Valor líquido: 4.800 − 216 = R$ 4.584,00.",
+   "topico": "Desconto simples",
+   "conceito": "Ache a palavra-chave (prestações iguais, taxa real, capitalizada, mesma data, desconto) antes de escolher a fórmula.",
+   "materia": "Matemática Financeira",
+   "alternativas": {
+    "A": "R$ 216,00.",
+    "B": "R$ 4.368,00.",
+    "C": "R$ 4.584,00.",
+    "D": "R$ 4.593,30.",
+    "E": "R$ 4.656,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Esse é o desconto, não o valor líquido.",
+    "B": "Contou 3 meses.",
+    "C": "Certa: 45 dias = 1,5 mês. Comercial simples: D = 4.800 × 0,03 × 1,5 = 216. Valor líquido: 4.800 − 216 = R$ 4.584,00.",
+    "D": "Esse é o racional simples.",
+    "E": "Contou 1 mês em vez de 1,5."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um vendedor aceita fechar um contrato por qualquer valor entre R$ 70 mil e R$ 80 mil; o comprador aceita pagar entre R$ 65 mil e R$ 75 mil. A zona de possível acordo (ZOPA) é",
+   "resolucao": "Program on Negotiation (Harvard): a BATNA de cada parte define o seu ponto de reserva (de saída); se há acordos que as duas preferem ao impasse, existe ZOPA: a faixa em que os pontos de reserva se sobrepõem. Sem sobreposição, não há ZOPA. Aqui: vendedor ≥ 70, comprador ≤ 75 → ZOPA = 70 a 75 mil.",
+   "topico": "Negociação: BATNA e ZOPA",
+   "conceito": "ZOPA = sobreposição das faixas aceitáveis; BATNA = o que você faz se não houver acordo.",
+   "materia": "Vendas, Negociação e Atendimento",
+   "alternativas": {
+    "A": "de R$ 75 mil a R$ 80 mil.",
+    "B": "de R$ 70 mil a R$ 75 mil.",
+    "C": "inexistente, pois as faixas são diferentes.",
+    "D": "de R$ 65 mil a R$ 70 mil.",
+    "E": "de R$ 65 mil a R$ 80 mil."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "O comprador não paga acima de R$ 75 mil.",
+    "B": "Certa: é onde as faixas aceitáveis das duas partes se sobrepõem.",
+    "C": "Faixas diferentes podem se sobrepor; aqui se sobrepõem de 70 a 75.",
+    "D": "O vendedor não aceita abaixo de R$ 70 mil.",
+    "E": "Essa é a união das faixas, não a sobreposição."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Quatro impressoras imprimem 1.200 extratos em 3 horas. Mantido o ritmo de cada uma, seis impressoras imprimirão 1.800 extratos em",
+   "resolucao": "Mais extratos → mais tempo (direta): × 1.800/1.200. Mais impressoras → menos tempo (inversa): × 4/6. Tempo = 3 × 1,5 × 2/3 = 3 horas.",
+   "topico": "Regra de três composta",
+   "conceito": "Composta: compare cada grandeza com a incógnita; inversa inverte a razão.",
+   "materia": "Matemática e Raciocínio Lógico",
+   "alternativas": {
+    "A": "1,5 horas.",
+    "B": "2 horas.",
+    "C": "3 horas.",
+    "D": "4,5 horas.",
+    "E": "6,75 horas."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Inverteu também a razão dos extratos.",
+    "B": "Considerou só o aumento de impressoras.",
+    "C": "Certa: Mais extratos → mais tempo (direta): × 1.800/1.200. Mais impressoras → menos tempo (inversa): × 4/6. Tempo = 3 × 1,5 × 2/3 = 3 horas.",
+    "D": "Considerou só o aumento de extratos.",
+    "E": "Tratou impressoras como diretamente proporcionais ao tempo."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um empréstimo de R$ 6.000,00 será pago em 3 prestações mensais iguais (Tabela Price), à taxa de 2% ao mês, a primeira um mês após a contratação. Considerando 1,02³ = 1,061208, o valor de cada prestação é, aproximadamente,",
+   "resolucao": "Price: PMT = PV × i(1+i)ⁿ ÷ [(1+i)ⁿ − 1] = 6.000 × 0,02 × 1,061208 ÷ 0,061208 = 127,345 ÷ 0,061208 ≈ R$ 2.080,53. A parcela é a mesma nos 3 meses.",
+   "topico": "Séries de pagamentos (Price)",
+   "conceito": "Ache a palavra-chave (prestações iguais, taxa real, capitalizada, mesma data, desconto) antes de escolher a fórmula.",
+   "materia": "Matemática Financeira",
+   "alternativas": {
+    "A": "R$ 2.000,00.",
+    "B": "R$ 2.040,00.",
+    "C": "R$ 2.080,53.",
+    "D": "R$ 2.120,00.",
+    "E": "R$ 2.122,42."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Dividiu a dívida por 3, sem juros.",
+    "B": "Somou 2% a um terço da dívida.",
+    "C": "Certa: Price: PMT = PV × i(1+i)ⁿ ÷ [(1+i)ⁿ − 1] = 6.000 × 0,02 × 1,061208 ÷ 0,061208 = 127,345 ÷ 0,061208 ≈ R$ 2.080,53. A parcela é a mesma nos 3 meses.",
+    "D": "Usou juros simples de 6% e dividiu por 3.",
+    "E": "Capitalizou a dívida por 3 meses e dividiu por 3."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um investimento rendeu 15,5% em um ano em que a inflação foi de 5%. A taxa real de rendimento foi de",
+   "resolucao": "Fisher: 1 + real = 1,155 ÷ 1,05 = 1,10 → taxa real de 10%.",
+   "topico": "Taxa real",
+   "conceito": "Ache a palavra-chave (prestações iguais, taxa real, capitalizada, mesma data, desconto) antes de escolher a fórmula.",
+   "materia": "Matemática Financeira",
+   "alternativas": {
+    "A": "5%.",
+    "B": "10%.",
+    "C": "10,5%.",
+    "D": "15,5%.",
+    "E": "21,27%."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Usou a inflação.",
+    "B": "Certa: Fisher: 1 + real = 1,155 ÷ 1,05 = 1,10 → taxa real de 10%.",
+    "C": "Subtraiu as taxas (15,5 − 5).",
+    "D": "Essa é a taxa aparente.",
+    "E": "Multiplicou os fatores em vez de dividir."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Dois fundos têm: fundo X, retorno médio de 80 e desvio padrão de 12; fundo Y, retorno médio de 20 e desvio padrão de 4. É correto afirmar que",
+   "resolucao": "CV = desvio ÷ média. X: 12 ÷ 80 = 0,15. Y: 4 ÷ 20 = 0,20. X tem desvio maior, mas dispersão RELATIVA menor: é o mais homogêneo.",
+   "topico": "Coeficiente de variação",
+   "conceito": "Menor CV = mais homogêneo, mesmo com desvio maior.",
+   "materia": "Probabilidade e Estatística",
+   "alternativas": {
+    "A": "o fundo Y tem CV de 5%.",
+    "B": "o fundo Y é mais homogêneo, por ter menor desvio padrão.",
+    "C": "o fundo X tem CV de 12%.",
+    "D": "os dois têm a mesma dispersão relativa.",
+    "E": "o fundo X é relativamente mais homogêneo, com CV de 15%, contra 20% do fundo Y."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Inverteu a divisão (20 ÷ 4).",
+    "B": "Com médias diferentes, compara-se o CV, não o desvio.",
+    "C": "CV = 12 ÷ 80 = 15%.",
+    "D": "15% ≠ 20%.",
+    "E": "Certa: 12/80 = 15%; 4/20 = 20%."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "As administradoras de consórcio são fiscalizadas, nos termos da Lei nº 11.795/2008,",
+   "resolucao": "Lei 11.795/2008: consórcio = autofinanciamento em grupo (art. 2º); contemplação por sorteio ou lance (art. 22); administradora fiscalizada pelo Banco Central (art. 6º), remunerada pela taxa de administração.",
+   "topico": "Consórcio",
+   "conceito": "Consórcio: Banco Central fiscaliza; sem juros, com taxa de administração.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "pela Superintendência de Seguros Privados (Susep).",
+    "B": "pela Previc.",
+    "C": "pela Comissão de Valores Mobiliários (CVM).",
+    "D": "pelo Banco Central do Brasil.",
+    "E": "pelo Conselho Nacional de Seguros Privados (CNSP)."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "A Susep cuida de seguros, previdência aberta e capitalização.",
+    "B": "A Previc cuida da previdência fechada.",
+    "C": "A CVM cuida do mercado de valores mobiliários.",
+    "D": "Certa: art. 6º.",
+    "E": "O CNSP é normativo de seguros."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Sobre a Resolução CMN nº 4.966/2021, é correto afirmar:",
+   "resolucao": "Res. 4.966/2021: perda esperada em 3 estágios (art. 37); ativo problemático = atraso > 90 dias (art. 3º); três categorias (art. 4º); revogou a Res. 2.682 (art. 80, I).",
+   "topico": "Resolução CMN 4.966/2021",
+   "conceito": "Res. 4.966: perda esperada, 3 estágios, > 90 dias = problemático.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "A norma manteve em vigor a Resolução nº 2.682/1999.",
+    "B": "O ativo é problemático com atraso superior a 15 dias.",
+    "C": "Os ativos têm uma única categoria contábil.",
+    "D": "A provisão só é feita depois que a perda efetivamente ocorre.",
+    "E": "A provisão é feita pela perda esperada, em três estágios, e o ativo com atraso superior a 90 dias é considerado problemático."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Ela revogou a 2.682 (art. 80).",
+    "B": "O marco é mais de 90 dias.",
+    "C": "São três: custo amortizado, VJORA e VJR (art. 4º).",
+    "D": "A norma usa a perda ESPERADA.",
+    "E": "Certa: arts. 3º e 37."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "De 300 clientes, 150 usam Pix diariamente. Entre os que usam Pix diariamente, 90 têm até 30 anos. Sorteado um cliente que usa Pix diariamente, a probabilidade de ele ter até 30 anos é",
+   "resolucao": "Condição: usa Pix diariamente → novo total = 150. Desses, 90 têm até 30 anos. P = 90/150 = 3/5 = 60%.",
+   "topico": "Probabilidade condicional",
+   "conceito": "\"Dado que\" = o grupo da condição vira o total.",
+   "materia": "Probabilidade e Estatística",
+   "alternativas": {
+    "A": "30%.",
+    "B": "40%.",
+    "C": "50%.",
+    "D": "60%.",
+    "E": "66,67%."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Dividiu pelo total de clientes; a condição é usar Pix.",
+    "B": "Calculou o complementar.",
+    "C": "Essa é a proporção de quem usa Pix.",
+    "D": "Certa: Condição: usa Pix diariamente → novo total = 150. Desses, 90 têm até 30 anos. P = 90/150 = 3/5 = 60%.",
+    "E": "Inverteu a divisão."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A taxa nominal de 12% ao ano, capitalizada mensalmente, corresponde a uma taxa efetiva anual de, aproximadamente,",
+   "resolucao": "12% ao ano com capitalização mensal = 12 ÷ 12 = 1% ao mês (efetiva mensal). Efetiva anual: 1,01¹² − 1 ≈ 12,68%.",
+   "topico": "Taxas nominal e efetiva",
+   "conceito": "Ache a palavra-chave (prestações iguais, taxa real, capitalizada, mesma data, desconto) antes de escolher a fórmula.",
+   "materia": "Matemática Financeira",
+   "alternativas": {
+    "A": "1%.",
+    "B": "12%.",
+    "C": "12,36%.",
+    "D": "12,68%.",
+    "E": "13%."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Essa é a efetiva MENSAL.",
+    "B": "Essa é a nominal; com capitalização, a efetiva é maior.",
+    "C": "Capitalizou semestralmente (6% duas vezes).",
+    "D": "Certa: 12% ao ano com capitalização mensal = 12 ÷ 12 = 1% ao mês (efetiva mensal). Efetiva anual: 1,01¹² − 1 ≈ 12,68%.",
+    "E": "Arredondou sem fazer a conta."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "De acordo com o Guia de Conduta Ética do Banestes, são condutas que o profissional deve RECUSAR por conflito de interesses, EXCETO:",
+   "resolucao": "Comando com EXCETO: procure a alternativa que NÃO é conduta a recusar. Comunicar a dúvida ao superior é o que o Guia determina (8.9.1); as demais são condutas a recusar (5.2.2 e 5.4).",
+   "topico": "Leitura do comando (conflito de interesses)",
+   "conceito": "Sublinhe o comando (EXCETO, NÃO, deve recusar) antes de ler as alternativas.",
+   "materia": "Ética, Compliance e ESG",
+   "alternativas": {
+    "A": "comunicar ao superior imediato a dúvida sobre uma possível situação de conflito.",
+    "B": "prestar serviço a empresa que negocia com o Banestes.",
+    "C": "dar tratamento preferencial a um fornecedor sem oferecê-lo a todos em situação similar.",
+    "D": "usar a condição de empregado para obter empréstimo de um cliente.",
+    "E": "manter sob sua subordinação direta um parente de 2º grau."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: essa é a conduta que o Guia MANDA ter (8.9.1); não é para recusar.",
+    "B": "Deve recusar (5.2.2).",
+    "C": "Deve recusar (5.2.2).",
+    "D": "Deve recusar (5.2.2).",
+    "E": "Nepotismo, a recusar (5.4)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um cliente registrou no SAC uma reclamação que não foi resolvida e quer recorrer. Segundo as normas, ele deve procurar",
+   "resolucao": "Caminho: atendimento primário (agência, correspondente, SAC: resposta em 7 dias corridos, cancelamento imediato) → ouvidoria (última instância, 10 dias úteis, prorrogável uma vez).",
+   "topico": "SAC × ouvidoria",
+   "conceito": "SAC = primeiro canal (7 dias corridos); ouvidoria = última instância (10 dias úteis).",
+   "materia": "Vendas, Negociação e Atendimento",
+   "alternativas": {
+    "A": "a ouvidoria, que atua em última instância e responde em até 10 dias úteis, prorrogáveis uma vez.",
+    "B": "a agência, que é obrigada a cancelar todos os contratos dele.",
+    "C": "novamente o SAC, que é a última instância, com prazo de 30 dias.",
+    "D": "o Banco Central, antes de qualquer canal da instituição.",
+    "E": "a ouvidoria, que responde em até 7 dias corridos."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Res. CMN 4.860/2020, arts. 3º e 6º, § 2º.",
+    "B": "Não é a solução prevista.",
+    "C": "A última instância é a ouvidoria.",
+    "D": "Primeiro os canais da instituição: atendimento, SAC e ouvidoria.",
+    "E": "São 7 dias corridos no SAC; na ouvidoria, 10 dias úteis."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um cliente reclama que o atendimento na agência muda muito conforme o funcionário e o horário em que é atendido. Essa reclamação está ligada à característica dos serviços chamada",
+   "resolucao": "Palavra-chave: \"muda conforme o funcionário e o horário\" = depende de quem, onde e quando → variabilidade.",
+   "topico": "Características dos serviços",
+   "conceito": "Serviço: intangível (não se toca), inseparável (ao mesmo tempo), variável (quem/onde/quando), perecível (não estoca).",
+   "materia": "Vendas, Negociação e Atendimento",
+   "alternativas": {
+    "A": "inseparabilidade.",
+    "B": "variabilidade.",
+    "C": "intangibilidade.",
+    "D": "perecibilidade.",
+    "E": "padronização."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Inseparabilidade é ser produzido e consumido ao mesmo tempo, com o prestador presente.",
+    "B": "Certa: o serviço depende de quem presta, de onde e de quando.",
+    "C": "Intangibilidade é não poder ser visto nem tocado.",
+    "D": "Perecibilidade é não poder ser estocado.",
+    "E": "Padronização é o oposto da variabilidade e não é característica do serviço."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Segundo a Resolução CMN nº 4.968/2021, os controles internos das instituições financeiras devem ser",
+   "resolucao": "Res. 4.968/2021: objetivos (art. 3º) = desempenho, informação e conformidade; características (art. 4º) = contínuos e efetivos, todos os níveis e riscos, integrados à rotina, revisados periodicamente.",
+   "topico": "Controles internos",
+   "conceito": "Controles internos: desempenho, informação, conformidade; contínuos, todos os riscos, revisados.",
+   "materia": "Ética, Compliance e ESG",
+   "alternativas": {
+    "A": "definidos apenas pela auditoria externa.",
+    "B": "voltados exclusivamente ao aumento do lucro.",
+    "C": "revistos somente quando houver fraude comprovada.",
+    "D": "aplicados apenas às áreas comerciais, uma vez por ano.",
+    "E": "contínuos e efetivos, cobrindo todos os níveis de negócio e todos os riscos, e revisados periodicamente."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "São da própria instituição, integrados à rotina.",
+    "B": "Os objetivos são desempenho, informação e conformidade (art. 3º).",
+    "C": "A revisão é periódica.",
+    "D": "Cobrem todos os níveis e todos os riscos, de forma contínua.",
+    "E": "Certa: art. 4º."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um prêmio de R$ 4.000,00 será dividido entre três funcionários em partes diretamente proporcionais a 2, 3 e 5. O funcionário que recebe a maior parte ganhará",
+   "resolucao": "Constante = 4.000 ÷ (2 + 3 + 5) = 400. Partes: 800, 1.200 e 2.000. Maior: R$ 2.000,00.",
+   "topico": "Divisão em partes proporcionais",
+   "conceito": "Proporcional: total ÷ soma dos pesos = constante; parte = peso × constante.",
+   "materia": "Matemática e Raciocínio Lógico",
+   "alternativas": {
+    "A": "R$ 800,00.",
+    "B": "R$ 1.200,00.",
+    "C": "R$ 1.333,33.",
+    "D": "R$ 2.000,00.",
+    "E": "R$ 2.500,00."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Essa é a menor parte.",
+    "B": "Essa é a parte de quem tem peso 3.",
+    "C": "Dividiu igualmente.",
+    "D": "Certa: Constante = 4.000 ÷ (2 + 3 + 5) = 400. Partes: 800, 1.200 e 2.000. Maior: R$ 2.000,00.",
+    "E": "Usou 5/8."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A regência está de acordo com a norma-padrão em:",
+   "resolucao": "Visar (pretender), assistir (ver), aspirar (desejar) pedem a preposição \"a\". Preferir: X a Y. Informar: algo a alguém OU alguém de algo.",
+   "topico": "Regência",
+   "conceito": "Regência: visar a, assistir a, aspirar a, preferir X a Y.",
+   "materia": "Português",
+   "alternativas": {
+    "A": "Os funcionários assistiram o treinamento.",
+    "B": "O banco visa ao crescimento da carteira de clientes.",
+    "C": "O estagiário aspira o cargo de gerente.",
+    "D": "O gerente informou ao cliente de que a tarifa mudou.",
+    "E": "O cliente prefere mais o Pix do que o boleto."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "\"Assistir\" (ver) pede \"a\": \"assistiram ao treinamento\".",
+    "B": "Certa: \"visar\" no sentido de pretender pede \"a\".",
+    "C": "\"Aspirar\" (desejar) pede \"a\": \"aspira ao cargo\".",
+    "D": "Informar algo a alguém ou alguém de algo; não os dois.",
+    "E": "\"Prefere o Pix ao boleto\"."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um título de R$ 13.310,00, que vence em 3 meses, foi descontado hoje pelo desconto racional composto a 10% ao mês. O valor atual é",
+   "resolucao": "Racional composto: A = N ÷ (1 + i)ⁿ = 13.310 ÷ 1,1³ = 13.310 ÷ 1,331 = R$ 10.000,00.",
+   "topico": "Desconto composto",
+   "conceito": "Ache a palavra-chave (prestações iguais, taxa real, capitalizada, mesma data, desconto) antes de escolher a fórmula.",
+   "materia": "Matemática Financeira",
+   "alternativas": {
+    "A": "R$ 3.310,00.",
+    "B": "R$ 9.317,00.",
+    "C": "R$ 9.702,99.",
+    "D": "R$ 10.000,00.",
+    "E": "R$ 10.238,46."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Esse é o desconto, não o valor atual.",
+    "B": "Esse é o comercial simples.",
+    "C": "Esse é o comercial composto (× 0,9³).",
+    "D": "Certa: Racional composto: A = N ÷ (1 + i)ⁿ = 13.310 ÷ 1,1³ = 13.310 ÷ 1,331 = R$ 10.000,00.",
+    "E": "Esse é o racional SIMPLES (÷ 1,3)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "De 6 propostas (4 de crédito e 2 de investimento), serão escolhidas 3 para análise. O número de escolhas com pelo menos uma proposta de investimento é",
+   "resolucao": "Total: C(6, 3) = 20. Sem nenhuma de investimento (só crédito): C(4, 3) = 4. Pelo menos uma: 20 − 4 = 16.",
+   "topico": "Contagem: \"pelo menos um\"",
+   "conceito": "\"Pelo menos um\" = total − nenhum.",
+   "materia": "Matemática e Raciocínio Lógico",
+   "alternativas": {
+    "A": "4.",
+    "B": "12.",
+    "C": "16.",
+    "D": "20.",
+    "E": "120."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Esse é o número de escolhas só de crédito.",
+    "B": "Contou só \"exatamente 1 de investimento\".",
+    "C": "Certa: Total: C(6, 3) = 20. Sem nenhuma de investimento (só crédito): C(4, 3) = 4. Pelo menos uma: 20 − 4 = 16.",
+    "D": "Esse é o total, sem tirar as escolhas só de crédito.",
+    "E": "Contou a ordem (arranjo)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Em uma avaliação, um funcionário tirou 7 na prova escrita (peso 2), 5 na prática (peso 3) e 9 na entrevista (peso 5). Sua média ponderada é",
+   "resolucao": "Média ponderada = (7 × 2 + 5 × 3 + 9 × 5) ÷ (2 + 3 + 5) = (14 + 15 + 45) ÷ 10 = 74 ÷ 10 = 7,4.",
+   "topico": "Média ponderada",
+   "conceito": "Média ponderada: soma de (valor × peso) ÷ soma dos pesos.",
+   "materia": "Probabilidade e Estatística",
+   "alternativas": {
+    "A": "6,8.",
+    "B": "7.",
+    "C": "7,4.",
+    "D": "18,5.",
+    "E": "24,67."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Trocou os pesos de lugar.",
+    "B": "Fez a média simples (21 ÷ 3).",
+    "C": "Certa: Média ponderada = (7 × 2 + 5 × 3 + 9 × 5) ÷ (2 + 3 + 5) = (14 + 15 + 45) ÷ 10 = 74 ÷ 10 = 7,4.",
+    "D": "Dividiu por 4.",
+    "E": "Dividiu pela quantidade de notas (3), e não pela soma dos pesos."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Pela LGPD (art. 5º), o encarregado é",
+   "resolucao": "LGPD, art. 5º: titular (a quem os dados se referem), controlador (decide), operador (trata em nome do controlador), encarregado (canal de comunicação com titulares e a autoridade).",
+   "topico": "LGPD: agentes de tratamento",
+   "conceito": "Titular, controlador (decide), operador (executa), encarregado (canal).",
+   "materia": "Informática e Comportamentos Digitais",
+   "alternativas": {
+    "A": "a pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a autoridade nacional.",
+    "B": "o órgão federal que fiscaliza a lei.",
+    "C": "a pessoa a quem competem as decisões sobre o tratamento.",
+    "D": "a empresa que realiza o tratamento em nome do controlador.",
+    "E": "a pessoa natural a quem se referem os dados."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa.",
+    "B": "Essa é a Agência Nacional de Proteção de Dados.",
+    "C": "Esse é o controlador.",
+    "D": "Esse é o operador.",
+    "E": "Esse é o titular."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Uma pessoa gastou 1/4 do salário com aluguel e 2/3 do restante com contas, sobrando R$ 500,00. O salário é",
+   "resolucao": "Aluguel 1/4 → restam 3/4. Contas: 2/3 de 3/4 = 1/2 do salário. Sobra: 3/4 − 1/2 = 1/4 = R$ 500 → salário = R$ 2.000,00.",
+   "topico": "Frações: \"do restante\"",
+   "conceito": "Fração do restante: multiplique pela fração que sobrou.",
+   "materia": "Matemática e Raciocínio Lógico",
+   "alternativas": {
+    "A": "R$ 1.000,00.",
+    "B": "R$ 1.500,00.",
+    "C": "R$ 2.000,00.",
+    "D": "R$ 3.000,00.",
+    "E": "R$ 6.000,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Considerou R$ 500 como metade.",
+    "B": "Considerou R$ 500 como 1/3 do salário.",
+    "C": "Certa: Aluguel 1/4 → restam 3/4. Contas: 2/3 de 3/4 = 1/2 do salário. Sobra: 3/4 − 1/2 = 1/4 = R$ 500 → salário = R$ 2.000,00.",
+    "D": "Considerou R$ 500 como 1/6.",
+    "E": "Tirou 2/3 do salário inteiro."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Está corretamente pontuada a frase:",
+   "resolucao": "Sujeito longo (\"Os clientes que atualizaram o cadastro no aplicativo\") continua sendo sujeito: sem vírgula antes do verbo. Vírgulas para intercalar vêm sempre em par.",
+   "topico": "Pontuação",
+   "conceito": "Sem vírgula entre sujeito e verbo, por maior que seja o sujeito.",
+   "materia": "Português",
+   "alternativas": {
+    "A": "O banco, enviou um aviso aos clientes.",
+    "B": "Os clientes que atualizaram o cadastro no aplicativo, receberam um aviso.",
+    "C": "O gerente enviou, aos clientes um aviso.",
+    "D": "Os clientes, que atualizaram o cadastro no aplicativo receberam um aviso.",
+    "E": "Os clientes que atualizaram o cadastro no aplicativo receberam um aviso."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Vírgula entre sujeito e verbo.",
+    "B": "A vírgula separa o sujeito do verbo.",
+    "C": "Vírgula entre o verbo e o complemento.",
+    "D": "A vírgula aberta não foi fechada.",
+    "E": "Certa: sujeito longo sem vírgula antes do verbo."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Transpondo-se para a voz passiva analítica a frase \"A gerente aprovou o limite do cliente\", a forma verbal obtida é:",
+   "resolucao": "Passiva analítica: objeto vira sujeito (\"o limite do cliente\"); ser no mesmo tempo do verbo original (\"aprovou\" → \"foi\") + particípio concordando (\"aprovado\"); agente \"pela gerente\".",
+   "topico": "Vozes do verbo",
+   "conceito": "Passiva analítica: ser (mesmo tempo) + particípio; sintética: verbo + se.",
+   "materia": "Português",
+   "alternativas": {
+    "A": "era aprovado",
+    "B": "foi aprovado",
+    "C": "foram aprovados",
+    "D": "tinha aprovado",
+    "E": "aprovou-se"
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Mudou o tempo (imperfeito).",
+    "B": "Certa: \"O limite do cliente foi aprovado pela gerente\".",
+    "C": "O novo sujeito (\"o limite\") é singular.",
+    "D": "Isso é tempo composto da voz ativa.",
+    "E": "Essa é a passiva sintética."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "O sinal indicativo de crase está empregado corretamente em:",
+   "resolucao": "Crase = \"a\" + \"a\". O paralelismo resolve os intervalos: \"das 8h às 18h\" (com artigo nos dois) ou \"de 8h a 18h\" (sem artigo nos dois). Nunca antes de verbo ou de pronome pessoal.",
+   "topico": "Crase",
+   "conceito": "Intervalos: \"das... às\" ou \"de... a\"; nunca \"de... à\".",
+   "materia": "Português",
+   "alternativas": {
+    "A": "O atendimento funciona das 8h às 18h, de segunda a sexta.",
+    "B": "O gerente entregou o cartão à ele.",
+    "C": "O cliente começou à reclamar da tarifa.",
+    "D": "O atendimento funciona de 8h às 18h.",
+    "E": "O atendimento funciona de segunda à sexta."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: \"das... às\" (com artigo) tem crase; \"de... a\" (sem artigo) não.",
+    "B": "Não há crase antes de pronome pessoal.",
+    "C": "Não há crase antes de verbo.",
+    "D": "Com \"de\" sem artigo, o par é \"a\": \"de 8h a 18h\".",
+    "E": "\"De segunda a sexta\", sem crase."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Um cliente quer transferir um empréstimo pessoal para outra instituição, convertendo-o em outra modalidade de crédito. Pela Resolução CMN nº 5.057/2022,",
+   "resolucao": "Res. 5.057: valor e prazo ≤ saldo devedor e prazo remanescente (art. 6º); exceção: portabilidade para modalidade diferente pode ter prazo maior (§ 3º), mantido o limite do valor. Prestação maior exige concordância formal do devedor (§ 1º).",
+   "topico": "Portabilidade de crédito",
+   "conceito": "Portabilidade: valor ≤ saldo; prazo ≤ remanescente, salvo mudança de modalidade.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "a portabilidade é proibida quando muda a modalidade.",
+    "B": "a instituição original pode recusar o pedido.",
+    "C": "o prazo e o valor podem ser livremente aumentados, por se tratar de crédito novo.",
+    "D": "o valor pode ser o dobro do saldo devedor.",
+    "E": "o valor não pode superar o saldo devedor, mas o prazo pode ser maior que o remanescente, por se tratar de modalidade diferente."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "É admitida (art. 6º, § 3º).",
+    "B": "Ela deve garantir a portabilidade a pedido do devedor (art. 3º).",
+    "C": "O valor continua limitado ao saldo devedor.",
+    "D": "O valor é limitado ao saldo devedor.",
+    "E": "Certa: art. 6º, caput e § 3º."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Os saldos de uma carteira seguem distribuição aproximadamente normal, com média de R$ 50 mil e desvio padrão de R$ 5 mil. A proporção aproximada de saldos entre R$ 40 mil e R$ 60 mil é de",
+   "resolucao": "Média 50, desvio 5: 40 = 50 − 2×5 e 60 = 50 + 2×5. Regra empírica: ≈ 68% a 1σ, ≈ 95% a 2σ, ≈ 99,7% a 3σ (conferido pela função de erro: 95,45%).",
+   "topico": "Distribuição normal",
+   "conceito": "Normal: ±1σ ≈ 68%, ±2σ ≈ 95%, ±3σ ≈ 99,7%.",
+   "materia": "Probabilidade e Estatística",
+   "alternativas": {
+    "A": "95%.",
+    "B": "99,7%.",
+    "C": "100%.",
+    "D": "50%.",
+    "E": "68%."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: 40 a 60 mil = média ± 2 desvios padrão ≈ 95%.",
+    "B": "99,7% é o intervalo de ±3 desvios (35 a 65 mil).",
+    "C": "A curva normal não tem limite fixo.",
+    "D": "50% é a metade da curva, de um lado da média.",
+    "E": "68% é o intervalo de ±1 desvio (45 a 55 mil)."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Dois ônibus passam pelo mesmo ponto: um a cada 12 minutos e outro a cada 18 minutos. Às 7h, passaram juntos. Eles voltarão a passar juntos, pela primeira vez, às",
+   "resolucao": "\"Voltar a coincidir\" = MMC(12, 18) = 36 minutos → 7h36. (O MDC, 6, responderia outra pergunta.)",
+   "topico": "Múltiplos e divisores: leitura do comando",
+   "conceito": "Coincidir de novo = MMC; maior divisor comum = MDC.",
+   "materia": "Matemática e Raciocínio Lógico",
+   "alternativas": {
+    "A": "7h06.",
+    "B": "7h12.",
+    "C": "7h18.",
+    "D": "7h36.",
+    "E": "8h12."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Usou o MDC (6); a pergunta é quando voltam a coincidir: MMC.",
+    "B": "Só o primeiro ônibus.",
+    "C": "Só o segundo ônibus.",
+    "D": "Certa: \"Voltar a coincidir\" = MMC(12, 18) = 36 minutos → 7h36. (O MDC, 6, responderia outra pergunta.)",
+    "E": "Pegou o segundo encontro."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Pela Lei nº 15.040/2024 (Marco Legal dos Seguros), o capital pago pela morte do segurado no seguro de vida",
+   "resolucao": "Lei 15.040/2024: capital do seguro de vida livremente estipulado (art. 112); o capital por morte não é herança (art. 116) e é impenhorável (art. 122); suicídio nos 2 primeiros anos → só a reserva matemática (art. 120).",
+   "topico": "Seguro de vida",
+   "conceito": "Seguro de vida: capital livre, não é herança, impenhorável; suicídio nos 2 primeiros anos → só reserva.",
+   "materia": "Conhecimentos Bancários",
+   "alternativas": {
+    "A": "só pode ser pago aos herdeiros legais, nunca a outro beneficiário.",
+    "B": "é sempre pago, inclusive no suicídio no primeiro ano de vigência.",
+    "C": "integra a herança e responde pelas dívidas do falecido.",
+    "D": "é limitado ao valor dos bens do segurado.",
+    "E": "não é considerado herança e é impenhorável."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "É pago ao beneficiário indicado.",
+    "B": "Suicídio nos 2 primeiros anos: só a reserva matemática (art. 120).",
+    "C": "Não é herança (art. 116) e é impenhorável (art. 122).",
+    "D": "No seguro de vida, o capital é livremente estipulado (art. 112).",
+    "E": "Certa: arts. 116 e 122."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "Em certo ano, o dia 1º de março caiu numa segunda-feira. Nesse ano, o dia 15 de maio caiu num(a)",
+   "resolucao": "De 1º/3 a 1º/4: 31 dias; de 1º/4 a 1º/5: 30; de 1º/5 a 15/5: 14. Total: 75 dias = 10 semanas + 5. Segunda + 5 = sábado. (Conferido no calendário de 2027.)",
+   "topico": "Orientação temporal",
+   "conceito": "Conte mês a mês, divida por 7 e ande o resto.",
+   "materia": "Matemática e Raciocínio Lógico",
+   "alternativas": {
+    "A": "quarta-feira.",
+    "B": "sábado.",
+    "C": "segunda-feira.",
+    "D": "domingo.",
+    "E": "sexta-feira."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Andou 2 dias.",
+    "B": "Certa: são 75 dias; 75 = 10 semanas + 5 dias; segunda + 5 = sábado.",
+    "C": "Só se a distância fosse múltipla de 7.",
+    "D": "Andou 6 dias: conferir a contagem (março 31, abril 30).",
+    "E": "Contou 74 dias."
+   },
+   "habilidade": "aplicar regra"
+  },
+  {
+   "enunciado": "A frase de acordo com a norma-padrão é:",
+   "resolucao": "Haver (= existir) e fazer (tempo) são impessoais: singular, inclusive no auxiliar (\"deve haver\", \"vai fazer\"). Existir, ocorrer e acontecer concordam com o sujeito.",
+   "topico": "Concordância: verbos impessoais",
+   "conceito": "Haver (existir) e fazer (tempo): sempre singular, inclusive com auxiliar.",
+   "materia": "Português",
+   "alternativas": {
+    "A": "Houve muitas reclamações sobre o novo aplicativo.",
+    "B": "Devem haver muitas reclamações sobre o aplicativo.",
+    "C": "Fazem dois anos que o aplicativo foi lançado.",
+    "D": "Houveram muitas reclamações sobre o novo aplicativo.",
+    "E": "Existe muitas reclamações sobre o aplicativo."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: \"haver\" = existir é impessoal (singular).",
+    "B": "O auxiliar de \"haver\" impessoal também fica no singular: \"deve haver\".",
+    "C": "\"Fazer\" (tempo) é impessoal: \"faz dois anos\".",
+    "D": "\"Haver\" (existir) não vai para o plural.",
+    "E": "\"Existir\" concorda: \"existem\"."
+   },
+   "habilidade": "aplicar regra"
+  }
+ ],
+ "fontes": [
+  "Lacunas da Prova modelo 2 do dono (17 erradas + 12 certas marcadas p/ revisar), lidas da nuvem em 12/12/2026, e itens do edital que nenhuma prova modelo mediu (desconto simples, média ponderada)",
+  "Contas conferidas em Python (Fraction, math.comb/lcm, datetime para o calendário de 2027)",
+  "Lei 15.040/2024, arts. 112, 116, 120 e 122; Lei 11.795/2008, arts. 2º, 6º e 22; Decreto 13.135/2026 (SAC), arts. 20 e 21; Lei 13.709/2018 (LGPD), art. 5º e art. 55-A (redação da Lei 15.352/2026) — planalto.gov.br",
+  "Res. CMN 4.860/2020, arts. 3º e 6º; 4.966/2021, arts. 3º, 4º, 37 e 80; 4.968/2021, arts. 3º e 4º; 5.057/2022, arts. 3º e 6º — bcb.gov.br",
+  "Guia de Conduta Ética do Sistema Financeiro Banestes: itens 5.2.2, 5.4 e 8.9.1",
+  "Program on Negotiation, Harvard Law School: \"How to Find the ZOPA in Business Negotiations\" e \"Translate Your BATNA to the Current Deal\" (pon.harvard.edu), lidos em 12/12/2026",
+  "Português: regras da norma-padrão (crase, verbos impessoais, regência, pontuação, vozes verbais)",
+  "Ficou de fora: bancassurance (sem norma ou glossário oficial que desse para ler; as páginas da Susep carregam por script)"
+ ]
+}
