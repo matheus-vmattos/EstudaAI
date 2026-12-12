@@ -999,7 +999,7 @@
    "materia": "Conhecimentos Bancários",
    "alternativas": {
     "A": "a instituição credora original pode recusar a portabilidade se não quiser perder o cliente.",
-    "B": "o valor e o prazo da operação na instituição proponente não podem ser superiores ao saldo devedor e ao prazo remanescente da operação original.",
+    "B": "o valor da operação na instituição proponente não pode superar o saldo devedor, e o prazo não pode superar o remanescente, salvo, quanto ao prazo, se a portabilidade for para modalidade de crédito diferente.",
     "C": "a instituição proponente pode emprestar valor maior que o saldo devedor, como crédito novo.",
     "D": "não se aplica ao saldo devedor da fatura de cartão de crédito em nenhuma hipótese.",
     "E": "a portabilidade depende de pedido da instituição credora original."
@@ -1007,7 +1007,7 @@
    "gabarito": "B",
    "comentarios": {
     "A": "Ela deve garantir a portabilidade a pedido do devedor (art. 3º).",
-    "B": "Certa: art. 6º.",
+    "B": "Certa: art. 6º, caput e § 3º.",
     "C": "O valor é limitado ao saldo devedor.",
     "D": "Desde a Res. 5.112/2023, aplica-se ao saldo devedor da fatura e ao cheque especial.",
     "E": "É a pedido do devedor (art. 2º, I)."

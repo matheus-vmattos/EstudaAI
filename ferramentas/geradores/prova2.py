@@ -380,7 +380,7 @@ QT(BANC, 'Consórcio', 'Sobre o consórcio, regulado pela Lei nº 11.795/2008, �
     ('O consórcio é uma modalidade de seguro de bens.', 'É autofinanciamento de grupo.')],
    'Lei 11.795/2008: consórcio = grupo com prazo e número de cotas definidos, promovido por administradora, para aquisição de bens ou serviços por autofinanciamento (art. 2º). Contemplação por sorteio ou lance (art. 22, § 1º). Fiscalização: Banco Central (art. 6º). Custo: taxa de administração.', 'Consórcio: autofinanciamento; sorteio ou lance; taxa de administração; fiscaliza o BC.')
 QT(BANC, 'Portabilidade de crédito', 'Na portabilidade de operação de crédito, nos termos da Resolução CMN nº 5.057/2022,',
-   [('o valor e o prazo da operação na instituição proponente não podem ser superiores ao saldo devedor e ao prazo remanescente da operação original.', 'Certa: art. 6º.'),
+   [('o valor da operação na instituição proponente não pode superar o saldo devedor, e o prazo não pode superar o remanescente, salvo, quanto ao prazo, se a portabilidade for para modalidade de crédito diferente.', 'Certa: art. 6º, caput e § 3º.'),
     ('a instituição credora original pode recusar a portabilidade se não quiser perder o cliente.', 'Ela deve garantir a portabilidade a pedido do devedor (art. 3º).'),
     ('a instituição proponente pode emprestar valor maior que o saldo devedor, como crédito novo.', 'O valor é limitado ao saldo devedor.'),
     ('a portabilidade depende de pedido da instituição credora original.', 'É a pedido do devedor (art. 2º, I).'),
