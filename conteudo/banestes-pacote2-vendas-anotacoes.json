@@ -1,0 +1,22 @@
+{
+ "materia": "Vendas, Negociação e Atendimento",
+ "notas": [
+  {
+   "lugar": [
+    "Lacunas da prova modelo 2",
+    "As trocas que a banca faz"
+   ],
+   "texto": "## Vendas: as três trocas que derrubaram você\n\n### 1. As 4 características do serviço\n| Característica | Quer dizer | Palavra-chave no enunciado |\n|---|---|---|\n| **Intangibilidade** | não se vê nem se toca | \"não pode ser experimentado antes\" |\n| **Inseparabilidade** | produzido e consumido **ao mesmo tempo**; quem presta faz parte | \"ao mesmo tempo\", \"o atendente faz parte\" |\n| **Variabilidade** | depende de **quem, onde e quando** | \"cada atendimento é diferente\" |\n| **Perecibilidade** | **não se estoca** | \"não pode ser guardado\" |\n\nVocê marcou a definição de variabilidade numa pergunta de inseparabilidade. Ache a palavra-chave antes de ler as alternativas.\n\n### 2. SAC × ouvidoria\n| | **SAC** (Decreto 13.135/2026) | **Ouvidoria** (Res. CMN 4.860/2020) |\n|---|---|---|\n| Quando | primeiro atendimento | **última instância**, depois do SAC e da agência |\n| Prazo de resposta | **7 dias corridos** | **10 dias úteis**, prorrogáveis uma vez |\n| Cancelamento | **efeito imediato** | — |\n\n### 3. BATNA × ZOPA (Program on Negotiation, Harvard)\n- **BATNA** (*best alternative to a negotiated agreement*): **o que você fará se não houver acordo**. É o seu plano B, a medida para julgar qualquer proposta.\n- **Ponto de reserva** (*walk-away point*): o limite a partir do qual você prefere sair da mesa. Ele vem da sua BATNA.\n- **ZOPA** (*zone of possible agreement*): a **faixa em que os pontos de reserva das partes se sobrepõem**. Sem sobreposição, não há ZOPA, e cada um fica com sua BATNA.\n\n**Exemplo:** o candidato aceita entre 70 e 80 mil; a empresa paga entre 65 e 75 mil → ZOPA de 70 a 75 mil."
+  }
+ ],
+ "fontes": [
+  "Lacunas da Prova modelo 2 do dono (17 erradas + 12 certas marcadas p/ revisar), lidas da nuvem em 12/12/2026, e itens do edital que nenhuma prova modelo mediu (desconto simples, média ponderada)",
+  "Contas conferidas em Python (Fraction, math.comb/lcm, datetime para o calendário de 2027)",
+  "Lei 15.040/2024, arts. 112, 116, 120 e 122; Lei 11.795/2008, arts. 2º, 6º e 22; Decreto 13.135/2026 (SAC), arts. 20 e 21; Lei 13.709/2018 (LGPD), art. 5º e art. 55-A (redação da Lei 15.352/2026) — planalto.gov.br",
+  "Res. CMN 4.860/2020, arts. 3º e 6º; 4.966/2021, arts. 3º, 4º, 37 e 80; 4.968/2021, arts. 3º e 4º; 5.057/2022, arts. 3º e 6º — bcb.gov.br",
+  "Guia de Conduta Ética do Sistema Financeiro Banestes: itens 5.2.2, 5.4 e 8.9.1",
+  "Program on Negotiation, Harvard Law School: \"How to Find the ZOPA in Business Negotiations\" e \"Translate Your BATNA to the Current Deal\" (pon.harvard.edu), lidos em 12/12/2026",
+  "Português: regras da norma-padrão (crase, verbos impessoais, regência, pontuação, vozes verbais)",
+  "Ficou de fora: bancassurance (sem norma ou glossário oficial que desse para ler; as páginas da Susep carregam por script)"
+ ]
+}
