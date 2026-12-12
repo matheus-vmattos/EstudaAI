@@ -68,6 +68,9 @@ Todo conteúdo que o Claude cria (questões, cartões, missões, resumos) segue:
    não sabe, pegadinha de leitura (exceção, valor líquido × desconto,
    condição invertida), conta, base que falta (ex.: potência, fração) ou
    pressa. Entregar o conceito de cada raiz e o que trabalhar, só do edital.
+   Questão marcada "p/ revisar" = ele não sabia: conta como lacuna mesmo
+   quando acertou. Antes do check, ler os dados da nuvem de novo: eles podem
+   estar atrás do que ele vê no app.
 
 ## Como trabalhar
 

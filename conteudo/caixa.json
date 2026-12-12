@@ -679,6 +679,14 @@
       "descricao": "Uma questão por item do edital, nas proporções da prova real. Faça de uma vez, sem conferir na hora: o resultado por matéria e por tópico mostra o que estudar primeiro.",
       "arquivo": "banestes-prova2.json",
       "data": "2026-12-12"
+    },
+    {
+      "id": "banestes-prova3-v1",
+      "tipo": "simulado",
+      "titulo": "Prova modelo 3: 70 questões com o resto do edital (4 h) · diagnóstico",
+      "descricao": "Os itens do edital que a modelo 2 não mediu, uma questão por item, nas proporções da prova real. Com as duas, o edital inteiro fica medido.",
+      "arquivo": "banestes-prova3.json",
+      "data": "2026-12-12"
     }
   ]
 }
