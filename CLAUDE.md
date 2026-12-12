@@ -62,6 +62,12 @@ Todo conteúdo que o Claude cria (questões, cartões, missões, resumos) segue:
 7. `test/conteudo.test.ts` é o portão: todo item da caixa lê no app, toda
    fórmula renderiza no KaTeX estrito, toda tarefa de missão aponta para um
    item que existe. Contas de questão conferidas em Python antes.
+8. **Toda prova e simulado que ele fizer (pedido dele, 12/12/2026):** conferir
+   cada resposta marcada — as erradas, as em branco, as marcadas "p/ revisar"
+   e as certas rápidas demais (chute) — e achar a RAIZ do erro: conceito que
+   não sabe, pegadinha de leitura (exceção, valor líquido × desconto,
+   condição invertida), conta, base que falta (ex.: potência, fração) ou
+   pressa. Entregar o conceito de cada raiz e o que trabalhar, só do edital.
 
 ## Como trabalhar
 
