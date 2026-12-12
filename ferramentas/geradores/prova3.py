@@ -588,8 +588,8 @@ with open(CONTEUDO + ARQ, 'w') as f:
 cx = json.load(open(CONTEUDO + 'caixa.json'))
 iid = 'banestes-prova3-v1'
 if iid not in {i['id'] for i in cx['itens']}:
-    cx['itens'].append({'id': iid, 'tipo': 'simulado', 'titulo': 'Prova modelo 3: 70 questões com o resto do edital (4 h) · diagnóstico',
-        'descricao': 'Os itens do edital que a modelo 2 não mediu, uma questão por item, nas proporções da prova real. Com as duas, o edital inteiro fica medido.',
+    cx['itens'].append({'id': iid, 'tipo': 'simulado', 'titulo': 'Prova modelo 3: 70 questões com itens do edital fora da modelo 2 (4 h) · diagnóstico',
+        'descricao': 'Itens do edital que a modelo 2 não mediu, uma questão por item, nas proporções da prova real. As duas juntas cobrem a maior parte do edital, não tudo: ficam de fora, por exemplo, desconto simples, média ponderada, bancassurance, Gmail, IA em geral e cenário econômico.',
         'arquivo': ARQ, 'data': HOJE})
 with open(CONTEUDO + 'caixa.json', 'w') as f:
     f.write(json.dumps(cx, ensure_ascii=False, indent=2))
