@@ -1,0 +1,1361 @@
+{
+ "tema": "Treino: juros simples (50 questões)",
+ "banca": "FCC",
+ "materia": "Matemática Financeira",
+ "questoes": [
+  {
+   "enunciado": "No regime de juros simples, a taxa ao ano proporcional a 1,5% ao mês é",
+   "resolucao": "Taxas proporcionais (juros simples): multiplique pela quantidade de meses do período. 1,5% × 12 = 18% ao ano.",
+   "topico": "Juros simples: taxas proporcionais",
+   "conceito": "Juros simples: taxa proporcional = taxa × número de períodos (sem potência).",
+   "alternativas": {
+    "A": "1,5%.",
+    "B": "6%.",
+    "C": "9%.",
+    "D": "16,5%.",
+    "E": "18%."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Essa é a própria taxa mensal.",
+    "B": "Dividiu por 3 o resultado.",
+    "C": "Multiplicou pela metade dos meses.",
+    "D": "Multiplicou por 11.",
+    "E": "Certa: Taxas proporcionais (juros simples): multiplique pela quantidade de meses do período. 1,5% × 12 = 18% ao ano."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um comerciante aplicou R$ 9.600,00 a juros simples de 3% ao mês, durante 4 meses. Os juros obtidos foram de",
+   "resolucao": "J = C · i · n = R$ 9.600,00 × 3% × 4 = R$ 1.152,00.",
+   "topico": "Juros simples: calcular os juros",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "R$ 864,00.",
+    "B": "R$ 1.152,00.",
+    "C": "R$ 1.204,88.",
+    "D": "R$ 1.440,00.",
+    "E": "R$ 1.728,00."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Contou 3 meses.",
+    "B": "Certa: J = C · i · n = R$ 9.600,00 × 3% × 4 = R$ 1.152,00.",
+    "C": "Usou juros compostos.",
+    "D": "Contou 5 meses.",
+    "E": "Contou 6 meses."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "A juros simples de 2% ao mês, o tempo necessário para que um capital triplique de valor é de",
+   "resolucao": "Para tripliquer, o montante é 3C, então os juros são 2C: 2C = C · 2% · n → n = 2 ÷ 0,02 = 100 meses.",
+   "topico": "Juros simples: capital que dobra ou triplica",
+   "conceito": "Dobrar: juros = C (i · n = 1). Triplicar: juros = 2C (i · n = 2).",
+   "alternativas": {
+    "A": "33,33 meses.",
+    "B": "50 meses.",
+    "C": "100 meses.",
+    "D": "150 meses.",
+    "E": "200 meses."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Usou o triplo da taxa.",
+    "B": "Usou o dobro da taxa.",
+    "C": "Certa: Para tripliquer, o montante é 3C, então os juros são 2C: 2C = C · 2% · n → n = 2 ÷ 0,02 = 100 meses.",
+    "D": "Tratou 3C como juros; para tripliquer, os juros são 2C.",
+    "E": "Esse é o prazo para multiplicar o capital por 5."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Uma empresa resgatou R$ 8.960,00 de uma aplicação a juros simples de 1,5% ao mês, feita 8 meses antes. O capital aplicado foi de",
+   "resolucao": "M = C · (1 + i · n) → C = M ÷ (1 + i · n) = R$ 8.960,00 ÷ (1 + 1,5% × 8) = R$ 8.960,00 ÷ 1,12 = R$ 8.000,00.",
+   "topico": "Juros simples: capital a partir do montante",
+   "conceito": "Capital a partir do montante: C = M ÷ (1 + i · n). Não calcule juros sobre o montante.",
+   "alternativas": {
+    "A": "R$ 7.953,89.",
+    "B": "R$ 8.000,00.",
+    "C": "R$ 8.108,60.",
+    "D": "R$ 8.220,18.",
+    "E": "R$ 8.840,00."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Usou juros compostos.",
+    "B": "Certa: M = C · (1 + i · n) → C = M ÷ (1 + i · n) = R$ 8.960,00 ÷ (1 + 1,5% × 8) = R$ 8.960,00 ÷ 1,12 = R$ 8.000,00.",
+    "C": "Usou 7 meses.",
+    "D": "Usou 6 meses.",
+    "E": "Tirou os juros de um mês só."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 10.000,00, aplicado a juros simples durante 9 meses, rendeu R$ 1.800,00 de juros. A taxa mensal da aplicação foi de",
+   "resolucao": "i = J ÷ (C · n) = R$ 1.800,00 ÷ (R$ 10.000,00 × 9) = 2% ao mês.",
+   "topico": "Juros simples: achar a taxa",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "1%.",
+    "B": "1,64%.",
+    "C": "1,69%.",
+    "D": "1,8%.",
+    "E": "2%."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Dividiu o resultado por 2.",
+    "B": "Dividiu por 11 meses.",
+    "C": "Dividiu pelo montante em vez do capital.",
+    "D": "Dividiu por 10 meses.",
+    "E": "Certa: i = J ÷ (C · n) = R$ 1.800,00 ÷ (R$ 10.000,00 × 9) = 2% ao mês."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 73.000,00 foi aplicado a juros simples de 18% ao ano, por 90 dias. Os juros COMERCIAIS (ano de 360 dias) foram de",
+   "resolucao": "Comercial: J = R$ 73.000,00 × 18% × 90/360 = R$ 3.285,00. (Exato, com 365 dias, daria R$ 3.240,00: o comercial é sempre maior.)",
+   "topico": "Juros simples: comercial × exato",
+   "conceito": "Juro comercial: ano de 360 dias; juro exato: ano civil de 365. O comercial dá juros maiores.",
+   "alternativas": {
+    "A": "R$ 1.642,50.",
+    "B": "R$ 2.190,00.",
+    "C": "R$ 3.240,00.",
+    "D": "R$ 3.285,00.",
+    "E": "R$ 4.380,00."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Usou metade do prazo.",
+    "B": "Contou 30 dias a menos.",
+    "C": "Esses são os juros EXATOS (ano de 365 dias).",
+    "D": "Certa: Comercial: J = R$ 73.000,00 × 18% × 90/360 = R$ 3.285,00. (Exato, com 365 dias, daria R$ 3.240,00: o comercial é sempre maior.)",
+    "E": "Contou 30 dias a mais."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 2.500,00, aplicado a juros simples durante 8 meses, rendeu R$ 300,00 de juros. A taxa mensal da aplicação foi de",
+   "resolucao": "i = J ÷ (C · n) = R$ 300,00 ÷ (R$ 2.500,00 × 8) = 1,5% ao mês.",
+   "topico": "Juros simples: achar a taxa",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "1,5%.",
+    "B": "1,71%.",
+    "C": "2%.",
+    "D": "12%.",
+    "E": "18%."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: i = J ÷ (C · n) = R$ 300,00 ÷ (R$ 2.500,00 × 8) = 1,5% ao mês.",
+    "B": "Dividiu por 7 meses.",
+    "C": "Dividiu por 6 meses.",
+    "D": "Essa é a taxa do período inteiro, não a mensal.",
+    "E": "Converteu para ao ano."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital, aplicado a juros simples, gerou o montante de R$ 5.300,00 em 3 meses e de R$ 5.800,00 em 8 meses. O capital aplicado foi de",
+   "resolucao": "Juros por mês = (R$ 5.800,00 − R$ 5.300,00) ÷ (8 − 3) = R$ 100,00. Em 3 meses: R$ 300,00. Capital = R$ 5.300,00 − R$ 300,00 = R$ 5.000,00.",
+   "topico": "Juros simples: dois montantes",
+   "conceito": "Juros simples crescem em linha reta: a diferença entre dois montantes ÷ a diferença de prazo = juros de um mês.",
+   "alternativas": {
+    "A": "R$ 500,00.",
+    "B": "R$ 4.800,00.",
+    "C": "R$ 4.900,00.",
+    "D": "R$ 5.000,00.",
+    "E": "R$ 5.200,00."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Essa é a diferença de juros entre os meses 3 e 8.",
+    "B": "Tirou do primeiro montante os juros de todo o intervalo.",
+    "C": "Tirou mais um mês de juros do capital.",
+    "D": "Certa: Juros por mês = (R$ 5.800,00 − R$ 5.300,00) ÷ (8 − 3) = R$ 100,00. Em 3 meses: R$ 300,00. Capital = R$ 5.300,00 − R$ 300,00 = R$ 5.000,00.",
+    "E": "Tirou os juros de um mês só do primeiro montante."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um título de R$ 12.000,00 rendeu juros simples à taxa de 2,4% ao mês, por 75 dias. Considerando o mês comercial de 30 dias, os juros foram de",
+   "resolucao": "Prazo em meses comerciais: 75 ÷ 30 = 2,5 mês(es). J = R$ 12.000,00 × 2,4% × 2,5 = R$ 720,00.",
+   "topico": "Juros simples: prazo em dias (ano comercial)",
+   "conceito": "Ano comercial = 360 dias; mês comercial = 30 dias. Converta o prazo para a unidade da taxa.",
+   "alternativas": {
+    "A": "R$ 720,00.",
+    "B": "R$ 816,00.",
+    "C": "R$ 1.440,00.",
+    "D": "R$ 12.720,00.",
+    "E": "R$ 21.600,00."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Prazo em meses comerciais: 75 ÷ 30 = 2,5 mês(es). J = R$ 12.000,00 × 2,4% × 2,5 = R$ 720,00.",
+    "B": "Contou 10 dias a mais.",
+    "C": "Dobrou o prazo.",
+    "D": "Esse é o montante.",
+    "E": "Usou a taxa MENSAL com o prazo em DIAS, sem converter."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 5.000,00 foi aplicado a juros simples de 2% ao mês. Após 7 meses, o montante será de",
+   "resolucao": "J = R$ 5.000,00 × 2% × 7 = R$ 700,00; M = C + J = R$ 5.700,00.",
+   "topico": "Juros simples: montante",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "R$ 5.500,00.",
+    "B": "R$ 5.600,00.",
+    "C": "R$ 5.700,00.",
+    "D": "R$ 5.743,43.",
+    "E": "R$ 5.800,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Contou 5 meses.",
+    "B": "Contou 6 meses.",
+    "C": "Certa: J = R$ 5.000,00 × 2% × 7 = R$ 700,00; M = C + J = R$ 5.700,00.",
+    "D": "Usou juros compostos.",
+    "E": "Contou 8 meses."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 10.000,00 foi aplicado a juros simples de 36% ao ano, durante 7 meses. Os juros obtidos foram de",
+   "resolucao": "Converta: 36% ao ano ÷ 12 = 3% ao mês. J = R$ 10.000,00 × 3% × 7 = R$ 2.100,00.",
+   "topico": "Juros simples: taxa anual e prazo em meses",
+   "conceito": "Taxa e prazo na mesma unidade: taxa anual ÷ 12 = taxa mensal (juros simples).",
+   "alternativas": {
+    "A": "R$ 1.800,00.",
+    "B": "R$ 2.100,00.",
+    "C": "R$ 2.400,00.",
+    "D": "R$ 3.600,00.",
+    "E": "R$ 12.100,00."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Contou 6 meses.",
+    "B": "Certa: Converta: 36% ao ano ÷ 12 = 3% ao mês. J = R$ 10.000,00 × 3% × 7 = R$ 2.100,00.",
+    "C": "Contou 8 meses.",
+    "D": "Calculou os juros de um ano inteiro.",
+    "E": "Esse é o montante."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Uma cooperativa aplicou R$ 8.000,00 a juros simples de 2% ao mês, durante 5 meses. Os juros obtidos foram de",
+   "resolucao": "J = C · i · n = R$ 8.000,00 × 2% × 5 = R$ 800,00.",
+   "topico": "Juros simples: calcular os juros",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "R$ 800,00.",
+    "B": "R$ 832,65.",
+    "C": "R$ 960,00.",
+    "D": "R$ 1.120,00.",
+    "E": "R$ 8.800,00."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: J = C · i · n = R$ 8.000,00 × 2% × 5 = R$ 800,00.",
+    "B": "Usou juros compostos.",
+    "C": "Contou 6 meses.",
+    "D": "Contou 7 meses.",
+    "E": "Esse é o MONTANTE (capital + juros), não os juros."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um cliente resgatou R$ 5.750,00 de uma aplicação a juros simples de 2,5% ao mês, feita 6 meses antes. O capital aplicado foi de",
+   "resolucao": "M = C · (1 + i · n) → C = M ÷ (1 + i · n) = R$ 5.750,00 ÷ (1 + 2,5% × 6) = R$ 5.750,00 ÷ 1,15 = R$ 5.000,00.",
+   "topico": "Juros simples: capital a partir do montante",
+   "conceito": "Capital a partir do montante: C = M ÷ (1 + i · n). Não calcule juros sobre o montante.",
+   "alternativas": {
+    "A": "R$ 862,50.",
+    "B": "R$ 4.887,50.",
+    "C": "R$ 4.893,62.",
+    "D": "R$ 4.958,21.",
+    "E": "R$ 5.000,00."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Esse é um valor de juros calculado sobre o montante.",
+    "B": "Calculou os juros sobre o MONTANTE e subtraiu (só se faz isso com desconto comercial).",
+    "C": "Usou 7 meses.",
+    "D": "Usou juros compostos.",
+    "E": "Certa: M = C · (1 + i · n) → C = M ÷ (1 + i · n) = R$ 5.750,00 ÷ (1 + 2,5% × 6) = R$ 5.750,00 ÷ 1,15 = R$ 5.000,00."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 8.000,00 foi aplicado a juros simples de 3% ao mês, durante 1 mês e 20 dias (mês comercial). Os juros obtidos foram de",
+   "resolucao": "Prazo: 1 + 20/30 = 1,67 mês(es). J = R$ 8.000,00 × 3% × 1,67 = R$ 400,00.",
+   "topico": "Juros simples: prazo em meses e dias",
+   "conceito": "Meses e dias: converta os dias em fração de mês (÷ 30) antes de multiplicar.",
+   "alternativas": {
+    "A": "R$ 288,00.",
+    "B": "R$ 320,00.",
+    "C": "R$ 400,00.",
+    "D": "R$ 480,00.",
+    "E": "R$ 640,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Tratou 20 dias como 0,20 mês.",
+    "B": "Dividiu os dias por 60.",
+    "C": "Certa: Prazo: 1 + 20/30 = 1,67 mês(es). J = R$ 8.000,00 × 3% × 1,67 = R$ 400,00.",
+    "D": "Arredondou para meses inteiros.",
+    "E": "Somou um mês a mais."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 15.000,00 foi aplicado a juros simples de 2% ao mês, durante 2 meses e 12 dias (mês comercial). Os juros obtidos foram de",
+   "resolucao": "Prazo: 2 + 12/30 = 2,4 mês(es). J = R$ 15.000,00 × 2% × 2,4 = R$ 720,00.",
+   "topico": "Juros simples: prazo em meses e dias",
+   "conceito": "Meses e dias: converta os dias em fração de mês (÷ 30) antes de multiplicar.",
+   "alternativas": {
+    "A": "R$ 609,86.",
+    "B": "R$ 636,00.",
+    "C": "R$ 660,00.",
+    "D": "R$ 720,00.",
+    "E": "R$ 900,00."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Converteu os dias com 365.",
+    "B": "Tratou 12 dias como 0,12 mês.",
+    "C": "Dividiu os dias por 60.",
+    "D": "Certa: Prazo: 2 + 12/30 = 2,4 mês(es). J = R$ 15.000,00 × 2% × 2,4 = R$ 720,00.",
+    "E": "Arredondou para meses inteiros."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um título de R$ 4.500,00 rendeu juros simples à taxa de 1,8% ao mês, por 50 dias. Considerando o mês comercial de 30 dias, os juros foram de",
+   "resolucao": "Prazo em meses comerciais: 50 ÷ 30 = 1,67 mês(es). J = R$ 4.500,00 × 1,8% × 1,67 = R$ 135,00.",
+   "topico": "Juros simples: prazo em dias (ano comercial)",
+   "conceito": "Ano comercial = 360 dias; mês comercial = 30 dias. Converta o prazo para a unidade da taxa.",
+   "alternativas": {
+    "A": "R$ 135,00.",
+    "B": "R$ 162,00.",
+    "C": "R$ 270,00.",
+    "D": "R$ 4.050,00.",
+    "E": "R$ 4.635,00."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Prazo em meses comerciais: 50 ÷ 30 = 1,67 mês(es). J = R$ 4.500,00 × 1,8% × 1,67 = R$ 135,00.",
+    "B": "Contou 10 dias a mais.",
+    "C": "Dobrou o prazo.",
+    "D": "Usou a taxa MENSAL com o prazo em DIAS, sem converter.",
+    "E": "Esse é o montante."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 20.000,00 foi aplicado a juros simples de 0,8% ao mês. Após 15 meses, o montante será de",
+   "resolucao": "J = R$ 20.000,00 × 0,8% × 15 = R$ 2.400,00; M = C + J = R$ 22.400,00.",
+   "topico": "Juros simples: montante",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "R$ 22.240,00.",
+    "B": "R$ 22.400,00.",
+    "C": "R$ 22.539,17.",
+    "D": "R$ 22.560,00.",
+    "E": "R$ 22.720,00."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Contou 14 meses.",
+    "B": "Certa: J = R$ 20.000,00 × 0,8% × 15 = R$ 2.400,00; M = C + J = R$ 22.400,00.",
+    "C": "Usou juros compostos.",
+    "D": "Contou 16 meses.",
+    "E": "Contou 17 meses."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um comerciante resgatou R$ 17.700,00 de uma aplicação a juros simples de 1,2% ao mês, feita 15 meses antes. O capital aplicado foi de",
+   "resolucao": "M = C · (1 + i · n) → C = M ÷ (1 + i · n) = R$ 17.700,00 ÷ (1 + 1,2% × 15) = R$ 17.700,00 ÷ 1,18 = R$ 15.000,00.",
+   "topico": "Juros simples: capital a partir do montante",
+   "conceito": "Capital a partir do montante: C = M ÷ (1 + i · n). Não calcule juros sobre o montante.",
+   "alternativas": {
+    "A": "R$ 14.514,00.",
+    "B": "R$ 14.800,13.",
+    "C": "R$ 14.848,99.",
+    "D": "R$ 15.000,00.",
+    "E": "R$ 15.154,11."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Calculou os juros sobre o MONTANTE e subtraiu (só se faz isso com desconto comercial).",
+    "B": "Usou juros compostos.",
+    "C": "Usou 16 meses.",
+    "D": "Certa: M = C · (1 + i · n) → C = M ÷ (1 + i · n) = R$ 17.700,00 ÷ (1 + 1,2% × 15) = R$ 17.700,00 ÷ 1,18 = R$ 15.000,00.",
+    "E": "Usou 14 meses."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 18.000,00 foi aplicado a juros simples de 24% ao ano, durante 5 meses. Os juros obtidos foram de",
+   "resolucao": "Converta: 24% ao ano ÷ 12 = 2% ao mês. J = R$ 18.000,00 × 2% × 5 = R$ 1.800,00.",
+   "topico": "Juros simples: taxa anual e prazo em meses",
+   "conceito": "Taxa e prazo na mesma unidade: taxa anual ÷ 12 = taxa mensal (juros simples).",
+   "alternativas": {
+    "A": "R$ 1.080,00.",
+    "B": "R$ 1.440,00.",
+    "C": "R$ 1.800,00.",
+    "D": "R$ 2.160,00.",
+    "E": "R$ 4.320,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Contou 3 meses.",
+    "B": "Contou 4 meses.",
+    "C": "Certa: Converta: 24% ao ano ÷ 12 = 2% ao mês. J = R$ 18.000,00 × 2% × 5 = R$ 1.800,00.",
+    "D": "Contou 6 meses.",
+    "E": "Calculou os juros de um ano inteiro."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 7.200,00 foi aplicado a juros simples de 2,5% ao mês. Após 4 meses, o montante será de",
+   "resolucao": "J = R$ 7.200,00 × 2,5% × 4 = R$ 720,00; M = C + J = R$ 7.920,00.",
+   "topico": "Juros simples: montante",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "R$ 720,00.",
+    "B": "R$ 7.380,00.",
+    "C": "R$ 7.560,00.",
+    "D": "R$ 7.740,00.",
+    "E": "R$ 7.920,00."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Esse é só o valor dos juros.",
+    "B": "Somou os juros de um mês só.",
+    "C": "Contou 2 meses.",
+    "D": "Contou 3 meses.",
+    "E": "Certa: J = R$ 7.200,00 × 2,5% × 4 = R$ 720,00; M = C + J = R$ 7.920,00."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Uma cooperativa resgatou R$ 13.200,00 de uma aplicação a juros simples de 2% ao mês, feita 5 meses antes. O capital aplicado foi de",
+   "resolucao": "M = C · (1 + i · n) → C = M ÷ (1 + i · n) = R$ 13.200,00 ÷ (1 + 2% × 5) = R$ 13.200,00 ÷ 1,1 = R$ 12.000,00.",
+   "topico": "Juros simples: capital a partir do montante",
+   "conceito": "Capital a partir do montante: C = M ÷ (1 + i · n). Não calcule juros sobre o montante.",
+   "alternativas": {
+    "A": "R$ 11.785,71.",
+    "B": "R$ 11.880,00.",
+    "C": "R$ 11.955,65.",
+    "D": "R$ 12.000,00.",
+    "E": "R$ 12.222,22."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Usou 6 meses.",
+    "B": "Calculou os juros sobre o MONTANTE e subtraiu (só se faz isso com desconto comercial).",
+    "C": "Usou juros compostos.",
+    "D": "Certa: M = C · (1 + i · n) → C = M ÷ (1 + i · n) = R$ 13.200,00 ÷ (1 + 2% × 5) = R$ 13.200,00 ÷ 1,1 = R$ 12.000,00.",
+    "E": "Usou 4 meses."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Uma empresa aplicou R$ 15.000,00 a juros simples de 1,2% ao mês, durante 10 meses. Os juros obtidos foram de",
+   "resolucao": "J = C · i · n = R$ 15.000,00 × 1,2% × 10 = R$ 1.800,00.",
+   "topico": "Juros simples: calcular os juros",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "R$ 1.440,00.",
+    "B": "R$ 1.620,00.",
+    "C": "R$ 1.800,00.",
+    "D": "R$ 1.900,38.",
+    "E": "R$ 1.980,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Contou 8 meses.",
+    "B": "Contou 9 meses.",
+    "C": "Certa: J = C · i · n = R$ 15.000,00 × 1,2% × 10 = R$ 1.800,00.",
+    "D": "Usou juros compostos.",
+    "E": "Contou 11 meses."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 18.250,00 foi aplicado a juros simples de 24% ao ano, por 30 dias. Os juros COMERCIAIS (ano de 360 dias) foram de",
+   "resolucao": "Comercial: J = R$ 18.250,00 × 24% × 30/360 = R$ 365,00. (Exato, com 365 dias, daria R$ 360,00: o comercial é sempre maior.)",
+   "topico": "Juros simples: comercial × exato",
+   "conceito": "Juro comercial: ano de 360 dias; juro exato: ano civil de 365. O comercial dá juros maiores.",
+   "alternativas": {
+    "A": "R$ 360,00.",
+    "B": "R$ 365,00.",
+    "C": "R$ 730,00.",
+    "D": "R$ 4.380,00.",
+    "E": "R$ 18.615,00."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Esses são os juros EXATOS (ano de 365 dias).",
+    "B": "Certa: Comercial: J = R$ 18.250,00 × 24% × 30/360 = R$ 365,00. (Exato, com 365 dias, daria R$ 360,00: o comercial é sempre maior.)",
+    "C": "Contou 30 dias a mais.",
+    "D": "Juros de um ano inteiro.",
+    "E": "Esse é o montante."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "No regime de juros simples, a taxa ao semestre proporcional a 1,8% ao mês é",
+   "resolucao": "Taxas proporcionais (juros simples): multiplique pela quantidade de meses do período. 1,8% × 6 = 10,8% ao semestre.",
+   "topico": "Juros simples: taxas proporcionais",
+   "conceito": "Juros simples: taxa proporcional = taxa × número de períodos (sem potência).",
+   "alternativas": {
+    "A": "9%.",
+    "B": "10,8%.",
+    "C": "11,3%.",
+    "D": "12,6%.",
+    "E": "21,6%."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Multiplicou por 5.",
+    "B": "Certa: Taxas proporcionais (juros simples): multiplique pela quantidade de meses do período. 1,8% × 6 = 10,8% ao semestre.",
+    "C": "Calculou a taxa equivalente composta.",
+    "D": "Multiplicou por 7.",
+    "E": "Multiplicou pelo dobro dos meses."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "A juros simples de 4% ao mês, o tempo necessário para que um capital triplique de valor é de",
+   "resolucao": "Para tripliquer, o montante é 3C, então os juros são 2C: 2C = C · 4% · n → n = 2 ÷ 0,04 = 50 meses.",
+   "topico": "Juros simples: capital que dobra ou triplica",
+   "conceito": "Dobrar: juros = C (i · n = 1). Triplicar: juros = 2C (i · n = 2).",
+   "alternativas": {
+    "A": "16,67 meses.",
+    "B": "25 meses.",
+    "C": "50 meses.",
+    "D": "75 meses.",
+    "E": "100 meses."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Usou o triplo da taxa.",
+    "B": "Usou o dobro da taxa.",
+    "C": "Certa: Para tripliquer, o montante é 3C, então os juros são 2C: 2C = C · 4% · n → n = 2 ÷ 0,04 = 50 meses.",
+    "D": "Tratou 3C como juros; para tripliquer, os juros são 2C.",
+    "E": "Esse é o prazo para multiplicar o capital por 5."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 24.000,00 foi aplicado a juros simples de 15% ao ano, durante 4 meses. Os juros obtidos foram de",
+   "resolucao": "Converta: 15% ao ano ÷ 12 = 1,25% ao mês. J = R$ 24.000,00 × 1,25% × 4 = R$ 1.200,00.",
+   "topico": "Juros simples: taxa anual e prazo em meses",
+   "conceito": "Taxa e prazo na mesma unidade: taxa anual ÷ 12 = taxa mensal (juros simples).",
+   "alternativas": {
+    "A": "R$ 1.200,00.",
+    "B": "R$ 1.500,00.",
+    "C": "R$ 3.600,00.",
+    "D": "R$ 14.400,00.",
+    "E": "R$ 25.200,00."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Converta: 15% ao ano ÷ 12 = 1,25% ao mês. J = R$ 24.000,00 × 1,25% × 4 = R$ 1.200,00.",
+    "B": "Contou 5 meses.",
+    "C": "Calculou os juros de um ano inteiro.",
+    "D": "Não converteu: usou taxa ANUAL com prazo em MESES.",
+    "E": "Esse é o montante."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 11.000,00 foi aplicado a juros simples de 1,5% ao mês. Após 12 meses, o montante será de",
+   "resolucao": "J = R$ 11.000,00 × 1,5% × 12 = R$ 1.980,00; M = C + J = R$ 12.980,00.",
+   "topico": "Juros simples: montante",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "R$ 1.980,00.",
+    "B": "R$ 11.165,00.",
+    "C": "R$ 12.650,00.",
+    "D": "R$ 12.815,00.",
+    "E": "R$ 12.980,00."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Esse é só o valor dos juros.",
+    "B": "Somou os juros de um mês só.",
+    "C": "Contou 10 meses.",
+    "D": "Contou 11 meses.",
+    "E": "Certa: J = R$ 11.000,00 × 1,5% × 12 = R$ 1.980,00; M = C + J = R$ 12.980,00."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um comerciante aplicou R$ 12.500,00 a juros simples de 1,5% ao mês, durante 8 meses. Os juros obtidos foram de",
+   "resolucao": "J = C · i · n = R$ 12.500,00 × 1,5% × 8 = R$ 1.500,00.",
+   "topico": "Juros simples: calcular os juros",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "R$ 1.500,00.",
+    "B": "R$ 1.581,16.",
+    "C": "R$ 1.687,50.",
+    "D": "R$ 1.875,00.",
+    "E": "R$ 14.000,00."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: J = C · i · n = R$ 12.500,00 × 1,5% × 8 = R$ 1.500,00.",
+    "B": "Usou juros compostos.",
+    "C": "Contou 9 meses.",
+    "D": "Contou 10 meses.",
+    "E": "Esse é o MONTANTE (capital + juros), não os juros."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 4.000,00, aplicado a juros simples durante 6 meses, rendeu R$ 480,00 de juros. A taxa mensal da aplicação foi de",
+   "resolucao": "i = J ÷ (C · n) = R$ 480,00 ÷ (R$ 4.000,00 × 6) = 2% ao mês.",
+   "topico": "Juros simples: achar a taxa",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "2%.",
+    "B": "2,4%.",
+    "C": "3%.",
+    "D": "12%.",
+    "E": "24%."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: i = J ÷ (C · n) = R$ 480,00 ÷ (R$ 4.000,00 × 6) = 2% ao mês.",
+    "B": "Dividiu por 5 meses.",
+    "C": "Dividiu por 4 meses.",
+    "D": "Essa é a taxa do período inteiro, não a mensal.",
+    "E": "Converteu para ao ano."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Uma empresa aplicou R$ 6.400,00 a juros simples de 2,5% ao mês, durante 6 meses. Os juros obtidos foram de",
+   "resolucao": "J = C · i · n = R$ 6.400,00 × 2,5% × 6 = R$ 960,00.",
+   "topico": "Juros simples: calcular os juros",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "R$ 160,00.",
+    "B": "R$ 480,00.",
+    "C": "R$ 640,00.",
+    "D": "R$ 800,00.",
+    "E": "R$ 960,00."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Calculou os juros de um mês só.",
+    "B": "Usou metade do prazo.",
+    "C": "Contou 4 meses.",
+    "D": "Contou 5 meses.",
+    "E": "Certa: J = C · i · n = R$ 6.400,00 × 2,5% × 6 = R$ 960,00."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 7.500,00, aplicado a juros simples durante 6 meses, rendeu R$ 1.350,00 de juros. A taxa mensal da aplicação foi de",
+   "resolucao": "i = J ÷ (C · n) = R$ 1.350,00 ÷ (R$ 7.500,00 × 6) = 3% ao mês.",
+   "topico": "Juros simples: achar a taxa",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "2,25%.",
+    "B": "2,54%.",
+    "C": "2,57%.",
+    "D": "3%.",
+    "E": "3,6%."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Dividiu por 8 meses.",
+    "B": "Dividiu pelo montante em vez do capital.",
+    "C": "Dividiu por 7 meses.",
+    "D": "Certa: i = J ÷ (C · n) = R$ 1.350,00 ÷ (R$ 7.500,00 × 6) = 3% ao mês.",
+    "E": "Dividiu por 5 meses."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 20.000,00 foi dividido em duas partes: uma aplicada a juros simples de 2% ao mês e a outra a 3% ao mês, ambas por 5 meses. Os juros totais foram de R$ 2.400,00. A parte aplicada a 2% ao mês foi de",
+   "resolucao": "Seja x a parte a 2%: x · 2% · 5 + (R$ 20.000,00 − x) · 3% · 5 = R$ 2.400,00. Resolvendo: x = R$ 12.000,00 (a outra parte é R$ 8.000,00).",
+   "topico": "Juros simples: duas aplicações",
+   "conceito": "Duas aplicações: chame uma parte de x, a outra de (total − x), e some os juros das duas.",
+   "alternativas": {
+    "A": "R$ 11.200,00.",
+    "B": "R$ 12.000,00.",
+    "C": "R$ 16.000,00.",
+    "D": "R$ 19.200,00.",
+    "E": "R$ 24.000,00."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Errou a conta ao isolar x.",
+    "B": "Certa: Seja x a parte a 2%: x · 2% · 5 + (R$ 20.000,00 − x) · 3% · 5 = R$ 2.400,00. Resolvendo: x = R$ 12.000,00 (a outra parte é R$ 8.000,00).",
+    "C": "Atribuiu todos os juros à segunda taxa.",
+    "D": "Usou a média das duas taxas para o capital inteiro.",
+    "E": "Atribuiu todos os juros à primeira taxa."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Em quanto tempo um capital de R$ 12.000,00, aplicado a juros simples de 1,5% ao mês, rende R$ 1.440,00 de juros?",
+   "resolucao": "n = J ÷ (C · i) = R$ 1.440,00 ÷ (R$ 12.000,00 × 1,5%) = R$ 1.440,00 ÷ R$ 180,00 = 8 meses.",
+   "topico": "Juros simples: achar o prazo",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "5 meses.",
+    "B": "6 meses.",
+    "C": "7 meses.",
+    "D": "8 meses.",
+    "E": "9 meses."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Contou três meses a menos.",
+    "B": "Contou dois meses a menos.",
+    "C": "Contou um mês a menos.",
+    "D": "Certa: n = J ÷ (C · i) = R$ 1.440,00 ÷ (R$ 12.000,00 × 1,5%) = R$ 1.440,00 ÷ R$ 180,00 = 8 meses.",
+    "E": "Contou um mês a mais."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Em quanto tempo um capital de R$ 9.000,00, aplicado a juros simples de 4% ao mês, rende R$ 2.160,00 de juros?",
+   "resolucao": "n = J ÷ (C · i) = R$ 2.160,00 ÷ (R$ 9.000,00 × 4%) = R$ 2.160,00 ÷ R$ 360,00 = 6 meses.",
+   "topico": "Juros simples: achar o prazo",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "3 meses.",
+    "B": "4 meses.",
+    "C": "5 meses.",
+    "D": "6 meses.",
+    "E": "7 meses."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Usou o dobro da taxa.",
+    "B": "Contou dois meses a menos.",
+    "C": "Contou um mês a menos.",
+    "D": "Certa: n = J ÷ (C · i) = R$ 2.160,00 ÷ (R$ 9.000,00 × 4%) = R$ 2.160,00 ÷ R$ 360,00 = 6 meses.",
+    "E": "Contou um mês a mais."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um título de R$ 9.000,00 rendeu juros simples à taxa de 3% ao mês, por 40 dias. Considerando o mês comercial de 30 dias, os juros foram de",
+   "resolucao": "Prazo em meses comerciais: 40 ÷ 30 = 1,33 mês(es). J = R$ 9.000,00 × 3% × 1,33 = R$ 360,00.",
+   "topico": "Juros simples: prazo em dias (ano comercial)",
+   "conceito": "Ano comercial = 360 dias; mês comercial = 30 dias. Converta o prazo para a unidade da taxa.",
+   "alternativas": {
+    "A": "R$ 180,00.",
+    "B": "R$ 270,00.",
+    "C": "R$ 348,39.",
+    "D": "R$ 355,07.",
+    "E": "R$ 360,00."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Dividiu os dias por 60.",
+    "B": "Calculou um mês só.",
+    "C": "Usou mês de 31 dias.",
+    "D": "Usou ano civil de 365 dias.",
+    "E": "Certa: Prazo em meses comerciais: 40 ÷ 30 = 1,33 mês(es). J = R$ 9.000,00 × 3% × 1,33 = R$ 360,00."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "A juros simples de 5% ao mês, o tempo necessário para que um capital dobre de valor é de",
+   "resolucao": "Para dobrer, o montante é 2C, então os juros são 1C: 1C = C · 5% · n → n = 1 ÷ 0,05 = 20 meses.",
+   "topico": "Juros simples: capital que dobra ou triplica",
+   "conceito": "Dobrar: juros = C (i · n = 1). Triplicar: juros = 2C (i · n = 2).",
+   "alternativas": {
+    "A": "6,67 meses.",
+    "B": "10 meses.",
+    "C": "20 meses.",
+    "D": "40 meses.",
+    "E": "60 meses."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Usou o triplo da taxa.",
+    "B": "Usou o dobro da taxa.",
+    "C": "Certa: Para dobrer, o montante é 2C, então os juros são 1C: 1C = C · 5% · n → n = 1 ÷ 0,05 = 20 meses.",
+    "D": "Tratou 2C como juros; para dobrer, os juros são 1C.",
+    "E": "Esse é o prazo para multiplicar o capital por 4."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 30.000,00 foi dividido em duas partes: uma aplicada a juros simples de 2% ao mês e a outra a 4% ao mês, ambas por 4 meses. Os juros totais foram de R$ 4.000,00. A parte aplicada a 2% ao mês foi de",
+   "resolucao": "Seja x a parte a 2%: x · 2% · 4 + (R$ 30.000,00 − x) · 4% · 4 = R$ 4.000,00. Resolvendo: x = R$ 10.000,00 (a outra parte é R$ 20.000,00).",
+   "topico": "Juros simples: duas aplicações",
+   "conceito": "Duas aplicações: chame uma parte de x, a outra de (total − x), e some os juros das duas.",
+   "alternativas": {
+    "A": "R$ 8.000,00.",
+    "B": "R$ 10.000,00.",
+    "C": "R$ 15.000,00.",
+    "D": "R$ 20.000,00.",
+    "E": "R$ 25.000,00."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Errou a conta ao isolar x.",
+    "B": "Certa: Seja x a parte a 2%: x · 2% · 4 + (R$ 30.000,00 − x) · 4% · 4 = R$ 4.000,00. Resolvendo: x = R$ 10.000,00 (a outra parte é R$ 20.000,00).",
+    "C": "Supôs partes iguais.",
+    "D": "Essa é a parte aplicada a 4%.",
+    "E": "Atribuiu todos os juros à segunda taxa."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "No regime de juros simples, a taxa ao trimestre proporcional a 2,5% ao mês é",
+   "resolucao": "Taxas proporcionais (juros simples): multiplique pela quantidade de meses do período. 2,5% × 3 = 7,5% ao trimestre.",
+   "topico": "Juros simples: taxas proporcionais",
+   "conceito": "Juros simples: taxa proporcional = taxa × número de períodos (sem potência).",
+   "alternativas": {
+    "A": "5%.",
+    "B": "7,5%.",
+    "C": "7,69%.",
+    "D": "10%.",
+    "E": "15%."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Multiplicou por 2.",
+    "B": "Certa: Taxas proporcionais (juros simples): multiplique pela quantidade de meses do período. 2,5% × 3 = 7,5% ao trimestre.",
+    "C": "Calculou a taxa equivalente composta.",
+    "D": "Multiplicou por 4.",
+    "E": "Multiplicou pelo dobro dos meses."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital, aplicado a juros simples, gerou o montante de R$ 12.720,00 em 4 meses e de R$ 13.800,00 em 10 meses. O capital aplicado foi de",
+   "resolucao": "Juros por mês = (R$ 13.800,00 − R$ 12.720,00) ÷ (10 − 4) = R$ 180,00. Em 4 meses: R$ 720,00. Capital = R$ 12.720,00 − R$ 720,00 = R$ 12.000,00.",
+   "topico": "Juros simples: dois montantes",
+   "conceito": "Juros simples crescem em linha reta: a diferença entre dois montantes ÷ a diferença de prazo = juros de um mês.",
+   "alternativas": {
+    "A": "R$ 11.640,00.",
+    "B": "R$ 11.820,00.",
+    "C": "R$ 12.000,00.",
+    "D": "R$ 12.540,00.",
+    "E": "R$ 12.720,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Tirou do primeiro montante os juros de todo o intervalo.",
+    "B": "Tirou mais um mês de juros do capital.",
+    "C": "Certa: Juros por mês = (R$ 13.800,00 − R$ 12.720,00) ÷ (10 − 4) = R$ 180,00. Em 4 meses: R$ 720,00. Capital = R$ 12.720,00 − R$ 720,00 = R$ 12.000,00.",
+    "D": "Tirou os juros de um mês só do primeiro montante.",
+    "E": "Esse é o montante de 4 meses."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um investidor resgatou R$ 23.400,00 de uma aplicação a juros simples de 3% ao mês, feita 10 meses antes. O capital aplicado foi de",
+   "resolucao": "M = C · (1 + i · n) → C = M ÷ (1 + i · n) = R$ 23.400,00 ÷ (1 + 3% × 10) = R$ 23.400,00 ÷ 1,3 = R$ 18.000,00.",
+   "topico": "Juros simples: capital a partir do montante",
+   "conceito": "Capital a partir do montante: C = M ÷ (1 + i · n). Não calcule juros sobre o montante.",
+   "alternativas": {
+    "A": "R$ 7.020,00.",
+    "B": "R$ 16.380,00.",
+    "C": "R$ 17.411,80.",
+    "D": "R$ 17.593,98.",
+    "E": "R$ 18.000,00."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Esse é um valor de juros calculado sobre o montante.",
+    "B": "Calculou os juros sobre o MONTANTE e subtraiu (só se faz isso com desconto comercial).",
+    "C": "Usou juros compostos.",
+    "D": "Usou 11 meses.",
+    "E": "Certa: M = C · (1 + i · n) → C = M ÷ (1 + i · n) = R$ 23.400,00 ÷ (1 + 3% × 10) = R$ 23.400,00 ÷ 1,3 = R$ 18.000,00."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 50.000,00 foi dividido em duas partes: uma aplicada a juros simples de 1% ao mês e a outra a 1,5% ao mês, ambas por 6 meses. Os juros totais foram de R$ 3.600,00. A parte aplicada a 1% ao mês foi de",
+   "resolucao": "Seja x a parte a 1%: x · 1% · 6 + (R$ 50.000,00 − x) · 1,5% · 6 = R$ 3.600,00. Resolvendo: x = R$ 30.000,00 (a outra parte é R$ 20.000,00).",
+   "topico": "Juros simples: duas aplicações",
+   "conceito": "Duas aplicações: chame uma parte de x, a outra de (total − x), e some os juros das duas.",
+   "alternativas": {
+    "A": "R$ 20.000,00.",
+    "B": "R$ 25.000,00.",
+    "C": "R$ 28.000,00.",
+    "D": "R$ 30.000,00.",
+    "E": "R$ 40.000,00."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Essa é a parte aplicada a 1,5%.",
+    "B": "Supôs partes iguais.",
+    "C": "Errou a conta ao isolar x.",
+    "D": "Certa: Seja x a parte a 1%: x · 1% · 6 + (R$ 50.000,00 − x) · 1,5% · 6 = R$ 3.600,00. Resolvendo: x = R$ 30.000,00 (a outra parte é R$ 20.000,00).",
+    "E": "Atribuiu todos os juros à segunda taxa."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 16.000,00, aplicado a juros simples durante 12 meses, rendeu R$ 2.880,00 de juros. A taxa mensal da aplicação foi de",
+   "resolucao": "i = J ÷ (C · n) = R$ 2.880,00 ÷ (R$ 16.000,00 × 12) = 1,5% ao mês.",
+   "topico": "Juros simples: achar a taxa",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "1,29%.",
+    "B": "1,38%.",
+    "C": "1,5%.",
+    "D": "1,64%.",
+    "E": "1,8%."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Dividiu por 14 meses.",
+    "B": "Dividiu por 13 meses.",
+    "C": "Certa: i = J ÷ (C · n) = R$ 2.880,00 ÷ (R$ 16.000,00 × 12) = 1,5% ao mês.",
+    "D": "Dividiu por 11 meses.",
+    "E": "Dividiu por 10 meses."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 7.500,00 foi aplicado a juros simples de 18% ao ano, durante 8 meses. Os juros obtidos foram de",
+   "resolucao": "Converta: 18% ao ano ÷ 12 = 1,5% ao mês. J = R$ 7.500,00 × 1,5% × 8 = R$ 900,00.",
+   "topico": "Juros simples: taxa anual e prazo em meses",
+   "conceito": "Taxa e prazo na mesma unidade: taxa anual ÷ 12 = taxa mensal (juros simples).",
+   "alternativas": {
+    "A": "R$ 900,00.",
+    "B": "R$ 1.012,50.",
+    "C": "R$ 1.350,00.",
+    "D": "R$ 8.400,00.",
+    "E": "R$ 10.800,00."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Converta: 18% ao ano ÷ 12 = 1,5% ao mês. J = R$ 7.500,00 × 1,5% × 8 = R$ 900,00.",
+    "B": "Contou 9 meses.",
+    "C": "Calculou os juros de um ano inteiro.",
+    "D": "Esse é o montante.",
+    "E": "Não converteu: usou taxa ANUAL com prazo em MESES."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Em quanto tempo um capital de R$ 6.000,00, aplicado a juros simples de 2% ao mês, rende R$ 1.080,00 de juros?",
+   "resolucao": "n = J ÷ (C · i) = R$ 1.080,00 ÷ (R$ 6.000,00 × 2%) = R$ 1.080,00 ÷ R$ 120,00 = 9 meses.",
+   "topico": "Juros simples: achar o prazo",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "9 meses.",
+    "B": "10 meses.",
+    "C": "11 meses.",
+    "D": "12 meses.",
+    "E": "18 meses."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: n = J ÷ (C · i) = R$ 1.080,00 ÷ (R$ 6.000,00 × 2%) = R$ 1.080,00 ÷ R$ 120,00 = 9 meses.",
+    "B": "Contou um mês a mais.",
+    "C": "Contou dois meses a mais.",
+    "D": "Contou três meses a mais.",
+    "E": "Usou metade da taxa."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 36.500,00 foi aplicado a juros simples de 12% ao ano, por 60 dias. Os juros COMERCIAIS (ano de 360 dias) foram de",
+   "resolucao": "Comercial: J = R$ 36.500,00 × 12% × 60/360 = R$ 730,00. (Exato, com 365 dias, daria R$ 720,00: o comercial é sempre maior.)",
+   "topico": "Juros simples: comercial × exato",
+   "conceito": "Juro comercial: ano de 360 dias; juro exato: ano civil de 365. O comercial dá juros maiores.",
+   "alternativas": {
+    "A": "R$ 720,00.",
+    "B": "R$ 730,00.",
+    "C": "R$ 1.095,00.",
+    "D": "R$ 4.380,00.",
+    "E": "R$ 8.760,00."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Esses são os juros EXATOS (ano de 365 dias).",
+    "B": "Certa: Comercial: J = R$ 36.500,00 × 12% × 60/360 = R$ 730,00. (Exato, com 365 dias, daria R$ 720,00: o comercial é sempre maior.)",
+    "C": "Contou 30 dias a mais.",
+    "D": "Juros de um ano inteiro.",
+    "E": "Dividiu os dias por 30 e usou a taxa anual."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Em quanto tempo um capital de R$ 8.000,00, aplicado a juros simples de 0,5% ao mês, rende R$ 480,00 de juros?",
+   "resolucao": "n = J ÷ (C · i) = R$ 480,00 ÷ (R$ 8.000,00 × 0,5%) = R$ 480,00 ÷ R$ 40,00 = 12 meses.",
+   "topico": "Juros simples: achar o prazo",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "6 meses.",
+    "B": "9 meses.",
+    "C": "10 meses.",
+    "D": "11 meses.",
+    "E": "12 meses."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Usou o dobro da taxa.",
+    "B": "Contou três meses a menos.",
+    "C": "Contou dois meses a menos.",
+    "D": "Contou um mês a menos.",
+    "E": "Certa: n = J ÷ (C · i) = R$ 480,00 ÷ (R$ 8.000,00 × 0,5%) = R$ 480,00 ÷ R$ 40,00 = 12 meses."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um título de R$ 30.000,00 rendeu juros simples à taxa de 1,5% ao mês, por 96 dias. Considerando o mês comercial de 30 dias, os juros foram de",
+   "resolucao": "Prazo em meses comerciais: 96 ÷ 30 = 3,2 mês(es). J = R$ 30.000,00 × 1,5% × 3,2 = R$ 1.440,00.",
+   "topico": "Juros simples: prazo em dias (ano comercial)",
+   "conceito": "Ano comercial = 360 dias; mês comercial = 30 dias. Converta o prazo para a unidade da taxa.",
+   "alternativas": {
+    "A": "R$ 720,00.",
+    "B": "R$ 1.290,00.",
+    "C": "R$ 1.393,55.",
+    "D": "R$ 1.420,27.",
+    "E": "R$ 1.440,00."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Dividiu os dias por 60.",
+    "B": "Contou 10 dias a menos.",
+    "C": "Usou mês de 31 dias.",
+    "D": "Usou ano civil de 365 dias.",
+    "E": "Certa: Prazo em meses comerciais: 96 ÷ 30 = 3,2 mês(es). J = R$ 30.000,00 × 1,5% × 3,2 = R$ 1.440,00."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Em quanto tempo um capital de R$ 5.000,00, aplicado a juros simples de 2,5% ao mês, rende R$ 1.000,00 de juros?",
+   "resolucao": "n = J ÷ (C · i) = R$ 1.000,00 ÷ (R$ 5.000,00 × 2,5%) = R$ 1.000,00 ÷ R$ 125,00 = 8 meses.",
+   "topico": "Juros simples: achar o prazo",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "8 meses.",
+    "B": "9 meses.",
+    "C": "10 meses.",
+    "D": "11 meses.",
+    "E": "16 meses."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: n = J ÷ (C · i) = R$ 1.000,00 ÷ (R$ 5.000,00 × 2,5%) = R$ 1.000,00 ÷ R$ 125,00 = 8 meses.",
+    "B": "Contou um mês a mais.",
+    "C": "Contou dois meses a mais.",
+    "D": "Contou três meses a mais.",
+    "E": "Usou metade da taxa."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 3.600,00 foi aplicado a juros simples de 4% ao mês. Após 5 meses, o montante será de",
+   "resolucao": "J = R$ 3.600,00 × 4% × 5 = R$ 720,00; M = C + J = R$ 4.320,00.",
+   "topico": "Juros simples: montante",
+   "conceito": "Juros simples: J = C · i · n (taxa e prazo na MESMA unidade); montante M = C + J = C · (1 + i · n).",
+   "alternativas": {
+    "A": "R$ 3.744,00.",
+    "B": "R$ 4.032,00.",
+    "C": "R$ 4.176,00.",
+    "D": "R$ 4.320,00.",
+    "E": "R$ 4.379,95."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Somou os juros de um mês só.",
+    "B": "Contou 3 meses.",
+    "C": "Contou 4 meses.",
+    "D": "Certa: J = R$ 3.600,00 × 4% × 5 = R$ 720,00; M = C + J = R$ 4.320,00.",
+    "E": "Usou juros compostos."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "A juros simples de 2,5% ao mês, o tempo necessário para que um capital dobre de valor é de",
+   "resolucao": "Para dobrer, o montante é 2C, então os juros são 1C: 1C = C · 2,5% · n → n = 1 ÷ 0,03 = 40 meses.",
+   "topico": "Juros simples: capital que dobra ou triplica",
+   "conceito": "Dobrar: juros = C (i · n = 1). Triplicar: juros = 2C (i · n = 2).",
+   "alternativas": {
+    "A": "13,33 meses.",
+    "B": "20 meses.",
+    "C": "40 meses.",
+    "D": "80 meses.",
+    "E": "120 meses."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Usou o triplo da taxa.",
+    "B": "Usou o dobro da taxa.",
+    "C": "Certa: Para dobrer, o montante é 2C, então os juros são 1C: 1C = C · 2,5% · n → n = 1 ÷ 0,03 = 40 meses.",
+    "D": "Tratou 2C como juros; para dobrer, os juros são 1C.",
+    "E": "Esse é o prazo para multiplicar o capital por 4."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "calcular",
+   "videoaula": {
+    "busca": "juros simples questões FCC concurso",
+    "canais": []
+   }
+  }
+ ],
+ "fontes": [
+  "Estilo das questões de juros simples da FCC (ano comercial de 360 dias, prazo em dias, capital a partir do montante) observado em listas públicas de questões (estudegratis.com.br, banca FCC); as 50 questões são novas",
+  "Contas conferidas em Python com frações exatas (fractions.Fraction); cada alternativa errada corresponde a um engano de cálculo descrito no comentário"
+ ]
+}

@@ -840,6 +840,14 @@
       "arquivo": "banestes-missao7.json",
       "data": "2026-12-12",
       "versaoMinima": "0.1.27"
+    },
+    {
+      "id": "banestes-juros-simples-50-v1",
+      "tipo": "simulado",
+      "titulo": "Treino: juros simples (50 questões)",
+      "descricao": "50 questões novas no estilo FCC: juros, montante, taxa, prazo, capital, ano comercial (360) × exato (365), prazo em dias, capital que dobra, duas aplicações. Cada alternativa errada mostra o engano que leva a ela.",
+      "arquivo": "banestes-juros-simples-50.json",
+      "data": "2026-12-15"
     }
   ]
 }
