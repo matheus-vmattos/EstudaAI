@@ -1,0 +1,187 @@
+{
+ "materia": "Vendas, Negociação e Atendimento",
+ "regra": "Só letras erradas; rótulo de até 8 palavras; o mesmo engano sempre com o mesmo texto (o app compara sem acento, caixa e pontuação). Letra errada sem engano claro fica de fora. Base: os comentarios de cada alternativa.",
+ "vocabulario": {
+  "Adequação dos produtos (Res. CMN 4.949)": [
+   "achou que a concordância do cliente legitima",
+   "ignorou a adequação ao perfil do cliente",
+   "pôs a meta do banco acima do cliente"
+  ],
+  "Atendimento presencial e canais": [
+   "aceitou restrição ao atendimento no caixa",
+   "achou que a regra exclui não clientes"
+  ],
+  "Atendimento prioritário": [
+   "errou quem tem atendimento prioritário"
+  ],
+  "Crédito responsável (CDC)": [
+   "errou as vedações na oferta de crédito"
+  ],
+  "Oferta de crédito (CDC)": [
+   "achou que a proteção vale só para idosos",
+   "errou a validade mínima da oferta de crédito",
+   "errou as vedações na oferta de crédito"
+  ],
+  "Práticas abusivas (CDC)": [
+   "errou o que é prática abusiva (CDC)"
+  ],
+  "Reclamações e ouvidoria (Res. CMN 4.860)": [
+   "errou as regras da ouvidoria (Res. 4.860)"
+  ],
+  "Relacionamento com o cliente (Res. CMN 4.949)": [
+   "achou dispensável informar custos ou riscos",
+   "achou que a proteção vale só para idosos",
+   "errou o tratamento justo e equitativo",
+   "errou um dever da Res. 4.949",
+   "ignorou a adequação ao perfil do cliente",
+   "pôs a meta do banco acima do cliente",
+   "trocou os princípios da Res. 4.949"
+  ],
+  "Ética na oferta (CDC)": [
+   "achou que a concordância do cliente legitima",
+   "achou que a proteção vale só para idosos",
+   "errou o direito de arrependimento (7 dias)",
+   "errou o que é prática abusiva (CDC)"
+  ]
+ },
+ "questoes": {
+  "banestes-missao5-vendas#1": {
+   "A": "trocou os princípios da Res. 4.949",
+   "B": "trocou os princípios da Res. 4.949",
+   "D": "trocou os princípios da Res. 4.949",
+   "E": "trocou os princípios da Res. 4.949"
+  },
+  "banestes-missao5-vendas#2": {
+   "B": "errou um dever da Res. 4.949",
+   "C": "errou um dever da Res. 4.949",
+   "D": "errou um dever da Res. 4.949",
+   "E": "errou um dever da Res. 4.949"
+  },
+  "banestes-missao5-vendas#3": {
+   "A": "pôs a meta do banco acima do cliente",
+   "B": "ignorou a adequação ao perfil do cliente",
+   "C": "pôs a meta do banco acima do cliente",
+   "D": "achou dispensável informar custos ou riscos"
+  },
+  "banestes-missao5-vendas#4": {
+   "A": "achou dispensável informar custos ou riscos",
+   "C": "achou dispensável informar custos ou riscos",
+   "E": "achou dispensável informar custos ou riscos"
+  },
+  "banestes-missao5-vendas#5": {
+   "A": "errou um dever da Res. 4.949",
+   "B": "errou um dever da Res. 4.949",
+   "C": "errou um dever da Res. 4.949",
+   "E": "achou que a proteção vale só para idosos"
+  },
+  "banestes-missao5-vendas#6": {
+   "B": "errou um dever da Res. 4.949",
+   "C": "errou um dever da Res. 4.949",
+   "D": "errou um dever da Res. 4.949",
+   "E": "errou um dever da Res. 4.949"
+  },
+  "banestes-missao5-vendas#7": {
+   "A": "aceitou restrição ao atendimento no caixa",
+   "B": "aceitou restrição ao atendimento no caixa",
+   "D": "achou que a regra exclui não clientes",
+   "E": "aceitou restrição ao atendimento no caixa"
+  },
+  "banestes-missao5-vendas#8": {
+   "A": "aceitou restrição ao atendimento no caixa",
+   "B": "achou que a regra exclui não clientes",
+   "C": "aceitou restrição ao atendimento no caixa",
+   "D": "aceitou restrição ao atendimento no caixa"
+  },
+  "banestes-missao5-vendas#9": {
+   "A": "errou o tratamento justo e equitativo",
+   "C": "errou o tratamento justo e equitativo",
+   "D": "errou o tratamento justo e equitativo",
+   "E": "errou o tratamento justo e equitativo"
+  },
+  "banestes-missao5-vendas#10": {
+   "A": "errou as regras da ouvidoria (Res. 4.860)",
+   "B": "errou as regras da ouvidoria (Res. 4.860)",
+   "E": "errou as regras da ouvidoria (Res. 4.860)"
+  },
+  "banestes-missao5-vendas#11": {
+   "A": "errou as regras da ouvidoria (Res. 4.860)",
+   "C": "errou as regras da ouvidoria (Res. 4.860)",
+   "D": "errou as regras da ouvidoria (Res. 4.860)",
+   "E": "errou as regras da ouvidoria (Res. 4.860)"
+  },
+  "banestes-missao5-vendas#12": {
+   "B": "errou as regras da ouvidoria (Res. 4.860)",
+   "C": "errou as regras da ouvidoria (Res. 4.860)",
+   "D": "errou as regras da ouvidoria (Res. 4.860)",
+   "E": "errou as regras da ouvidoria (Res. 4.860)"
+  },
+  "banestes-missao5-vendas#13": {
+   "A": "errou as regras da ouvidoria (Res. 4.860)",
+   "B": "errou as regras da ouvidoria (Res. 4.860)",
+   "C": "errou as regras da ouvidoria (Res. 4.860)",
+   "D": "errou as regras da ouvidoria (Res. 4.860)"
+  },
+  "banestes-missao5-vendas#14": {
+   "A": "errou o que é prática abusiva (CDC)",
+   "B": "errou o que é prática abusiva (CDC)",
+   "D": "achou que a concordância do cliente legitima",
+   "E": "achou que a proteção vale só para idosos"
+  },
+  "banestes-missao5-vendas#15": {
+   "A": "errou o direito de arrependimento (7 dias)",
+   "B": "errou o direito de arrependimento (7 dias)",
+   "C": "errou o direito de arrependimento (7 dias)",
+   "E": "errou o direito de arrependimento (7 dias)"
+  },
+  "banestes-prova1#61": {
+   "A": "trocou os princípios da Res. 4.949",
+   "B": "trocou os princípios da Res. 4.949",
+   "C": "trocou os princípios da Res. 4.949",
+   "E": "trocou os princípios da Res. 4.949"
+  },
+  "banestes-prova1#62": {
+   "B": "pôs a meta do banco acima do cliente",
+   "C": "errou o tratamento justo e equitativo",
+   "D": "errou o tratamento justo e equitativo",
+   "E": "errou o tratamento justo e equitativo"
+  },
+  "banestes-prova1#63": {
+   "A": "ignorou a adequação ao perfil do cliente",
+   "C": "achou que a concordância do cliente legitima",
+   "E": "pôs a meta do banco acima do cliente"
+  },
+  "banestes-prova1#64": {
+   "A": "errou a validade mínima da oferta de crédito",
+   "C": "errou a validade mínima da oferta de crédito",
+   "D": "errou a validade mínima da oferta de crédito",
+   "E": "errou a validade mínima da oferta de crédito"
+  },
+  "banestes-prova1#66": {
+   "A": "errou as vedações na oferta de crédito",
+   "B": "errou as vedações na oferta de crédito",
+   "C": "achou que a proteção vale só para idosos",
+   "D": "errou as vedações na oferta de crédito"
+  },
+  "banestes-prova1#67": {
+   "A": "errou as vedações na oferta de crédito",
+   "B": "errou as vedações na oferta de crédito",
+   "D": "errou as vedações na oferta de crédito",
+   "E": "errou as vedações na oferta de crédito"
+  },
+  "banestes-prova1#68": {
+   "A": "errou o que é prática abusiva (CDC)",
+   "B": "errou o que é prática abusiva (CDC)",
+   "D": "errou o que é prática abusiva (CDC)",
+   "E": "errou o que é prática abusiva (CDC)"
+  },
+  "banestes-prova1#69": {
+   "B": "errou quem tem atendimento prioritário",
+   "C": "errou quem tem atendimento prioritário",
+   "D": "errou quem tem atendimento prioritário",
+   "E": "errou quem tem atendimento prioritário"
+  },
+  "banestes-prova1#70": {
+   "D": "errou as vedações na oferta de crédito"
+  }
+ }
+}

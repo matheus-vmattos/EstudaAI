@@ -20,6 +20,10 @@
     "D": "Não está entre os objetivos do art. 1º.",
     "E": "É objetivo \"sem prejuízo\" do fundamental (parágrafo único), não o fundamental."
    },
+   "enganos": {
+    "A": "confundiu objetivo fundamental do BC com secundário",
+    "E": "confundiu objetivo fundamental do BC com secundário"
+   },
    "topico": "Banco Central: objetivos e competências",
    "conceito": "Objetivo fundamental do BCB: estabilidade de preços. Os demais (sistema financeiro, atividade econômica, emprego) vêm \"sem prejuízo\" dele.",
    "explicar": "Qual é o objetivo fundamental do Banco Central e quais são os objetivos \"sem prejuízo\" dele? Explique o que significa o Banco Central ser autônomo.",
@@ -41,6 +45,11 @@
     "C": "Estabilidade de preços é o objetivo FUNDAMENTAL; arrecadação de tributos não é objetivo do BCB.",
     "D": "Não está entre os objetivos do art. 1º.",
     "E": "Não está entre os objetivos do art. 1º."
+   },
+   "enganos": {
+    "C": "confundiu objetivo fundamental do BC com secundário",
+    "D": "confundiu as atribuições dos órgãos do SFN",
+    "E": "confundiu as atribuições dos órgãos do SFN"
    },
    "topico": "Banco Central: objetivos e competências",
    "conceito": "Três objetivos \"sem prejuízo\": sistema financeiro (estabilidade e eficiência), atividade econômica (suavizar flutuações) e pleno emprego.",
@@ -64,6 +73,12 @@
     "D": "O mandato é fixo (4 anos) e o BCB não é vinculado a Ministério.",
     "E": "O início é no TERCEIRO ano do mandato presidencial."
    },
+   "enganos": {
+    "A": "errou as regras da autonomia do BC",
+    "C": "errou as regras da autonomia do BC",
+    "D": "errou as regras da autonomia do BC",
+    "E": "errou as regras da autonomia do BC"
+   },
    "topico": "Banco Central: objetivos e competências",
    "conceito": "Mandato do Presidente do BCB: 4 anos, começando no 3º ano do governo, para não coincidir com o mandato presidencial.",
    "explicar": "Qual é o objetivo fundamental do Banco Central e quais são os objetivos \"sem prejuízo\" dele? Explique o que significa o Banco Central ser autônomo.",
@@ -85,6 +100,11 @@
     "B": "Quem indica e nomeia é o Presidente da República; quem aprova é o Senado.",
     "C": "Não há essa regra no art. 4º.",
     "E": "Quem INDICA é o Presidente da República; o Senado aprova."
+   },
+   "enganos": {
+    "A": "errou as regras da autonomia do BC",
+    "B": "errou as regras da autonomia do BC",
+    "E": "errou as regras da autonomia do BC"
    },
    "topico": "Banco Central: objetivos e competências",
    "conceito": "Indicação e nomeação: Presidente da República. Aprovação: Senado Federal.",
@@ -108,6 +128,12 @@
     "C": "Não é sociedade de economia mista.",
     "D": "É de natureza ESPECIAL e sem vinculação a Ministério."
    },
+   "enganos": {
+    "A": "errou as regras da autonomia do BC",
+    "B": "errou as regras da autonomia do BC",
+    "C": "errou as regras da autonomia do BC",
+    "D": "errou as regras da autonomia do BC"
+   },
    "topico": "Banco Central: objetivos e competências",
    "conceito": "Autonomia do BCB: autarquia especial, sem vínculo a Ministério, com mandatos fixos e autonomia técnica, operacional, administrativa e financeira.",
    "explicar": "Qual é o objetivo fundamental do Banco Central e quais são os objetivos \"sem prejuízo\" dele? Explique o que significa o Banco Central ser autônomo.",
@@ -129,6 +155,12 @@
     "C": "Os limites da emissão são autorizados pelo CMN, não pela CVM.",
     "D": "Não é o que diz o art. 10, I.",
     "E": "Seguradoras estão no Sistema Nacional de Seguros Privados (CNSP/Susep)."
+   },
+   "enganos": {
+    "A": "confundiu as atribuições dos órgãos do SFN",
+    "C": "confundiu as atribuições dos órgãos do SFN",
+    "D": "confundiu as atribuições dos órgãos do SFN",
+    "E": "confundiu as atribuições dos órgãos do SFN"
    },
    "topico": "Banco Central: objetivos e competências",
    "conceito": "BCB emite a moeda; o CMN autoriza as condições e os limites. O BCB também faz o redesconto (empréstimo de última instância aos bancos).",
@@ -152,6 +184,12 @@
     "D": "Isso descreve título de capitalização, não consórcio.",
     "E": "Consignado é empréstimo; o consórcio é autofinanciamento."
    },
+   "enganos": {
+    "B": "confundiu o produto bancário com outro",
+    "C": "confundiu o produto bancário com outro",
+    "D": "confundiu o produto bancário com outro",
+    "E": "confundiu o produto bancário com outro"
+   },
    "topico": "Consórcio",
    "conceito": "Consórcio = autofinanciamento: as parcelas do grupo pagam os bens de quem é contemplado.",
    "explicar": "Explique como funciona um consórcio: o que é autofinanciamento, como se é contemplado e como a administradora é remunerada.",
@@ -173,6 +211,12 @@
     "B": "Também há sorteio; e a forma do lance segue o contrato.",
     "C": "Não há contemplação por ordem de chegada na lei.",
     "E": "O BCB fiscaliza o sistema; não escolhe contemplados."
+   },
+   "enganos": {
+    "A": "errou as regras do consórcio (Lei 11.795)",
+    "B": "errou as regras do consórcio (Lei 11.795)",
+    "C": "errou as regras do consórcio (Lei 11.795)",
+    "E": "errou as regras do consórcio (Lei 11.795)"
    },
    "topico": "Consórcio",
    "conceito": "Contemplação: sorteio ou lance.",
@@ -196,6 +240,12 @@
     "D": "O Procon protege o consumidor, mas a lei põe o sistema de consórcios sob o Banco Central.",
     "E": "A administradora é fiscalizada; quem fiscaliza é o Banco Central."
    },
+   "enganos": {
+    "A": "confundiu as atribuições dos órgãos do SFN",
+    "B": "confundiu as atribuições dos órgãos do SFN",
+    "D": "confundiu as atribuições dos órgãos do SFN",
+    "E": "confundiu as atribuições dos órgãos do SFN"
+   },
    "topico": "Consórcio",
    "conceito": "Consórcio: Banco Central (não Susep, não CVM).",
    "explicar": "Explique como funciona um consórcio: o que é autofinanciamento, como se é contemplado e como a administradora é remunerada.",
@@ -217,6 +267,12 @@
     "B": "A lei prevê a taxa de administração como remuneração.",
     "C": "Quem paga a taxa é o consorciado, conforme o contrato.",
     "D": "Não é a forma de remuneração prevista."
+   },
+   "enganos": {
+    "A": "confundiu o produto bancário com outro",
+    "B": "errou as regras do consórcio (Lei 11.795)",
+    "C": "errou as regras do consórcio (Lei 11.795)",
+    "D": "errou as regras do consórcio (Lei 11.795)"
    },
    "topico": "Consórcio",
    "conceito": "A administradora ganha com a taxa de administração, não com juros.",
@@ -240,6 +296,12 @@
     "D": "A forma é UNICAMENTE sociedade anônima, e os planos são para pessoas físicas.",
     "E": "Sem fins lucrativos é característica das fechadas; as abertas são sociedades anônimas."
    },
+   "enganos": {
+    "A": "trocou entidade aberta com fechada",
+    "C": "errou a forma jurídica da previdência complementar",
+    "D": "errou a forma jurídica da previdência complementar",
+    "E": "trocou entidade aberta com fechada"
+   },
    "topico": "Previdência complementar",
    "conceito": "Aberta = sociedade anônima, qualquer pessoa física pode entrar. Fechada = fundo de pensão de empresa, ente público ou categoria, sem fins lucrativos.",
    "explicar": "Qual a diferença entre entidade aberta e fechada de previdência complementar: quem pode entrar, qual a forma jurídica e se tem fim lucrativo?",
@@ -261,6 +323,12 @@
     "C": "Também atendem empregados de empresas e associados de instituidores; e são fundação ou sociedade civil.",
     "D": "São SEM fins lucrativos (art. 31, § 1º).",
     "E": "O acesso é exclusivo a empregados/servidores (patrocinadores) e associados (instituidores)."
+   },
+   "enganos": {
+    "B": "trocou entidade aberta com fechada",
+    "C": "errou a forma jurídica da previdência complementar",
+    "D": "trocou entidade aberta com fechada",
+    "E": "trocou entidade aberta com fechada"
    },
    "topico": "Previdência complementar",
    "conceito": "Fechada = fundo de pensão: patrocinador (empresa/ente público) ou instituidor (associação de classe), sem fins lucrativos.",
@@ -284,6 +352,12 @@
     "C": "Consórcio é do Banco Central; não integra o SNSP.",
     "E": "CVM e bolsas não integram o SNSP."
    },
+   "enganos": {
+    "A": "confundiu as atribuições dos órgãos do SFN",
+    "B": "confundiu as atribuições dos órgãos do SFN",
+    "C": "confundiu as atribuições dos órgãos do SFN",
+    "E": "confundiu as atribuições dos órgãos do SFN"
+   },
    "topico": "Seguros: Sistema Nacional de Seguros Privados",
    "conceito": "SNSP: CNSP (normativo), Susep (supervisor), resseguradores e as instituições autorizadas a operar seguros.",
    "explicar": "Quem compõe o Sistema Nacional de Seguros Privados e qual o papel do CNSP e da Susep?",
@@ -306,6 +380,12 @@
     "D": "Não está entre as hipóteses do § 3º.",
     "E": "Não está entre as hipóteses do § 3º."
    },
+   "enganos": {
+    "A": "inventou exceção ao sigilo bancário",
+    "B": "inventou exceção ao sigilo bancário",
+    "D": "inventou exceção ao sigilo bancário",
+    "E": "inventou exceção ao sigilo bancário"
+   },
    "topico": "Sigilo bancário",
    "conceito": "Sigilo: operações ativas, passivas e serviços. Exceções do § 3º: cadastro entre bancos, proteção ao crédito, comunicação de ilícitos e consentimento expresso.",
    "explicar": "O que é o sigilo bancário e em que situações a lei diz que NÃO há violação dele? Dê dois exemplos.",
@@ -327,6 +407,12 @@
     "B": "A lei não exige autorização do BCB quando há consentimento expresso.",
     "C": "Parentesco não é hipótese de exceção.",
     "D": "O consentimento tem de ser EXPRESSO, não tácito."
+   },
+   "enganos": {
+    "A": "errou o consentimento que afasta o sigilo",
+    "B": "errou o consentimento que afasta o sigilo",
+    "C": "inventou exceção ao sigilo bancário",
+    "D": "errou o consentimento que afasta o sigilo"
    },
    "topico": "Sigilo bancário",
    "conceito": "Consentimento tem de ser expresso: silêncio não autoriza.",

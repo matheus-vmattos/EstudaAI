@@ -23,6 +23,12 @@
     "D": "Seria resto 7 (7ª letra).",
     "E": "Contou só até a 3ª letra (resto 3)."
    },
+   "enganos": {
+    "A": "errou a posição pelo resto da divisão",
+    "C": "errou a posição pelo resto da divisão",
+    "D": "errou a posição pelo resto da divisão",
+    "E": "errou a posição pelo resto da divisão"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -45,6 +51,12 @@
     "C": "Certa: 2.026 ÷ 4 = 506, resto 2 → 2ª cor do ciclo.",
     "D": "O ciclo é fixo: o resto da divisão decide.",
     "E": "Seria resto 0 (última do ciclo)."
+   },
+   "enganos": {
+    "A": "errou a posição pelo resto da divisão",
+    "B": "errou a posição pelo resto da divisão",
+    "D": "errou a posição pelo resto da divisão",
+    "E": "errou a posição pelo resto da divisão"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -69,6 +81,12 @@
     "D": "Pegou o último do bloco: seria resto 0.",
     "E": "Seria resto 4."
    },
+   "enganos": {
+    "B": "errou a posição pelo resto da divisão",
+    "C": "errou a posição pelo resto da divisão",
+    "D": "errou a posição pelo resto da divisão",
+    "E": "errou a posição pelo resto da divisão"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -91,6 +109,11 @@
     "C": "Seria resto 3.",
     "D": "Seria resto 1.",
     "E": "Certa: Últimos algarismos das potências de 7: 7, 9, 3, 1, 7, 9… (ciclo de 4). 2.026 = 4 × 506 + 2 → resto 2 → 9."
+   },
+   "enganos": {
+    "A": "errou a posição pelo resto da divisão",
+    "C": "errou a posição pelo resto da divisão",
+    "D": "errou a posição pelo resto da divisão"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -115,6 +138,11 @@
     "D": "Certa: 1.000 ÷ 24 = 41, resto 16; 8h + 16h = 24h = 0h.",
     "E": "Esse é o resto; falta somar às 8h."
    },
+   "enganos": {
+    "B": "errou a posição pelo resto da divisão",
+    "C": "errou a posição pelo resto da divisão",
+    "E": "errou a posição pelo resto da divisão"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -137,6 +165,11 @@
     "C": "Certa: Pior caso: uma de cada cor (3 canetas, nenhuma repetida). A próxima repete com certeza: 3 + 1 = 4.",
     "D": "Somou 7 + 1: o pedido é qualquer cor repetida.",
     "E": "Não sai da conta."
+   },
+   "enganos": {
+    "A": "não montou o pior caso",
+    "B": "não montou o pior caso",
+    "D": "não montou o pior caso"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -161,6 +194,12 @@
     "D": "Certa: Pior caso: todas as que NÃO são pretas (5 + 9 = 14) e depois 3 pretas: 14 + 3 = 17.",
     "E": "Pegou todas as canetas: não precisa."
    },
+   "enganos": {
+    "A": "não montou o pior caso",
+    "B": "não montou o pior caso",
+    "C": "não montou o pior caso",
+    "E": "não montou o pior caso"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -183,6 +222,11 @@
     "C": "Usou 5 + 7 + 1: o pior caso esgota as duas cores com MAIS canetas.",
     "D": "Esse é o pior caso sem o \"+1\".",
     "E": "Certa: Pior caso: esgotar as duas cores mais numerosas (9 vermelhas + 7 pretas = 16) sem pegar azul. A próxima é azul: 16 + 1 = 17."
+   },
+   "enganos": {
+    "A": "não montou o pior caso",
+    "C": "não montou o pior caso",
+    "D": "esqueceu o +1 do pior caso"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -207,6 +251,10 @@
     "D": "Não sai da conta.",
     "E": "Seria para 3 no mesmo mês (2 × 12 + 1)."
    },
+   "enganos": {
+    "A": "não montou o pior caso",
+    "B": "esqueceu o +1 do pior caso"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -229,6 +277,10 @@
     "C": "Pior caso: 2 de cada naipe = 8, ainda sem 3 iguais; falta mais uma.",
     "D": "Certa: Pior caso: 2 cartas de cada um dos 4 naipes = 8 (nenhum com 3). A próxima completa 3 de algum: 8 + 1 = 9.",
     "E": "Fez 3 × 4."
+   },
+   "enganos": {
+    "A": "não montou o pior caso",
+    "C": "esqueceu o +1 do pior caso"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -253,6 +305,12 @@
     "D": "Sobra 3: contou um dia a mais.",
     "E": "Voltou em vez de avançar."
    },
+   "enganos": {
+    "B": "errou a sobra da divisão por 7",
+    "C": "errou o número de dias do mês",
+    "D": "errou a sobra da divisão por 7",
+    "E": "voltou dias em vez de avançar"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -275,6 +333,12 @@
     "C": "Voltou 2 dias em vez de avançar.",
     "D": "Sobra 1: 7 × 14 = 98, então sobram 2.",
     "E": "Sobra 3: contou um dia a mais."
+   },
+   "enganos": {
+    "A": "errou a sobra da divisão por 7",
+    "C": "voltou dias em vez de avançar",
+    "D": "errou a sobra da divisão por 7",
+    "E": "errou a sobra da divisão por 7"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -299,6 +363,10 @@
     "D": "Avançou 2: isso vale para ano bissexto.",
     "E": "Esse é o dia 31 de dezembro, o último do ano."
    },
+   "enganos": {
+    "B": "voltou dias em vez de avançar",
+    "D": "errou o avanço de ano comum ou bissexto"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -321,6 +389,10 @@
     "C": "Voltou em vez de avançar.",
     "D": "Avançou 1: isso vale para ano comum.",
     "E": "Avançou 3."
+   },
+   "enganos": {
+    "C": "voltou dias em vez de avançar",
+    "D": "errou o avanço de ano comum ou bissexto"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -345,6 +417,9 @@
     "D": "Não cabem 6 sábados em 31 dias.",
     "E": "Não sai da conta."
    },
+   "enganos": {
+    "B": "errou a sobra da divisão por 7"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -367,6 +442,12 @@
     "C": "Se fosse Davi, Beto e Caio diriam a verdade (dois).",
     "D": "Se fosse Beto, Ana, Caio e Davi diriam a verdade (três).",
     "E": "Se fosse Ana, Caio e Davi diriam a verdade (dois)."
+   },
+   "enganos": {
+    "B": "não testou cada hipótese contra a regra",
+    "C": "não testou cada hipótese contra a regra",
+    "D": "não testou cada hipótese contra a regra",
+    "E": "não testou cada hipótese contra a regra"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -391,6 +472,12 @@
     "D": "O par que se contradiz (Lia × Rui) resolve.",
     "E": "Se fosse Teo, mentiriam Lia, Sol e Teo (três)."
    },
+   "enganos": {
+    "A": "não testou cada hipótese contra a regra",
+    "C": "não testou cada hipótese contra a regra",
+    "D": "não testou cada hipótese contra a regra",
+    "E": "não testou cada hipótese contra a regra"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -413,6 +500,12 @@
     "C": "Se fosse Ugo, Sid e Tânia diriam a verdade (duas).",
     "D": "Se fosse Vera, Sid e Ugo diriam a verdade (duas).",
     "E": "Certa: se foi Tânia, só Ugo (\"eu não fui\") diz a verdade."
+   },
+   "enganos": {
+    "A": "não testou cada hipótese contra a regra",
+    "B": "não testou cada hipótese contra a regra",
+    "C": "não testou cada hipótese contra a regra",
+    "D": "não testou cada hipótese contra a regra"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -437,6 +530,10 @@
     "D": "Fez 50²: isso é a soma de ímpares.",
     "E": "Esqueceu de dividir por 2."
    },
+   "enganos": {
+    "D": "errou a fórmula da soma 1 a n",
+    "E": "esqueceu de dividir por 2"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -459,6 +556,11 @@
     "C": "Fez 200 × 200 ÷ 2.",
     "D": "Certa: 200 × 201 ÷ 2 = 20.100 (o 1º + o último = 201, e há 100 pares assim).",
     "E": "Esqueceu de dividir por 2."
+   },
+   "enganos": {
+    "B": "errou a fórmula da soma 1 a n",
+    "C": "errou a fórmula da soma 1 a n",
+    "E": "esqueceu de dividir por 2"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -483,6 +585,9 @@
     "D": "Copiou o total.",
     "E": "Dobrou o total."
    },
+   "enganos": {
+    "A": "errou a fórmula da soma 1 a n"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -506,6 +611,10 @@
     "D": "Certa: Soma dos n primeiros ímpares = n² → 30² = 900.",
     "E": "Fez 30 × 31."
    },
+   "enganos": {
+    "A": "respondeu outra grandeza, não a pedida",
+    "B": "errou a fórmula da soma 1 a n"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -528,6 +637,11 @@
     "C": "Certa: 1 + 2 + … + 20 = 20 × 21 ÷ 2 = 210.",
     "D": "Fez 20².",
     "E": "Esqueceu de dividir por 2."
+   },
+   "enganos": {
+    "A": "errou a fórmula da soma 1 a n",
+    "B": "errou a fórmula da soma 1 a n",
+    "E": "esqueceu de dividir por 2"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"

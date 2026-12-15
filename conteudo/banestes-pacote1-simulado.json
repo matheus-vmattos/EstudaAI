@@ -27,6 +27,12 @@
     "D": "A Selic é a taxa média das compromissadas de um dia com títulos públicos federais, não dos CDBs.",
     "E": "A meta de inflação é do CMN, e quem opera para a Selic é o Banco Central."
    },
+   "enganos": {
+    "B": "trocou o papel do Copom e do CMN",
+    "C": "trocou quem decide e quem opera a Selic",
+    "D": "confundiu a Selic com taxa de CDB",
+    "E": "trocou o papel do Copom e do CMN"
+   },
    "habilidade": "aplicar regra"
   },
   {
@@ -53,6 +59,12 @@
     "C": "Esse é o desconto COMERCIAL simples (sobre o nominal).",
     "D": "Esse é o valor atual pelo comercial, não o desconto.",
     "E": "Esse é o valor atual (R$ 6.000), não o desconto."
+   },
+   "enganos": {
+    "A": "usou só 1 período do prazo",
+    "C": "confundiu desconto comercial com racional",
+    "D": "deu o valor atual em vez do desconto",
+    "E": "deu o valor atual em vez do desconto"
    },
    "habilidade": "aplicar regra"
   },
@@ -81,6 +93,12 @@
     "D": "Certa: a taxa está acima da meta e precisa cair. Comprando títulos, o BC paga os bancos e põe dinheiro no mercado: com mais dinheiro sobrando, o juro do dia cai até a meta.",
     "E": "Vender tira dinheiro do mercado e faz a taxa SUBIR: o contrário do que se precisa."
    },
+   "enganos": {
+    "A": "trocou o papel do Copom e do CMN",
+    "B": "confundiu ajuste diário com mudança da meta",
+    "C": "achou que o Tesouro opera a Selic",
+    "E": "inverteu o efeito de comprar e vender títulos"
+   },
    "habilidade": "aplicar regra"
   },
   {
@@ -107,6 +125,12 @@
     "C": "Esse é o juro da PRIMEIRA prestação.",
     "D": "Essa é a SEGUNDA prestação.",
     "E": "Essa é a PRIMEIRA prestação."
+   },
+   "enganos": {
+    "A": "deu só a amortização, sem os juros",
+    "C": "calculou juros sobre a dívida inteira",
+    "D": "errou a posição da parcela pedida",
+    "E": "calculou juros sobre a dívida inteira"
    },
    "habilidade": "aplicar regra"
   },
@@ -137,6 +161,12 @@
     "D": "Finalidade é o objetivo (para que…); ninguém pagou a tarifa com esse objetivo.",
     "E": "Concessão é um obstáculo que não impede o fato (embora…)."
    },
+   "enganos": {
+    "B": "errou a relação de sentido do conectivo",
+    "C": "inverteu causa e consequência",
+    "D": "errou a relação de sentido do conectivo",
+    "E": "errou a relação de sentido do conectivo"
+   },
    "habilidade": "aplicar regra"
   },
   {
@@ -164,6 +194,12 @@
     "D": "Esse é o racional simples (por dentro); o enunciado pede o comercial.",
     "E": "Contou só 1 mês."
    },
+   "enganos": {
+    "A": "deu o desconto em vez do valor atual",
+    "B": "usou a taxa sem converter o período",
+    "D": "confundiu desconto comercial com racional",
+    "E": "usou só 1 período do prazo"
+   },
    "habilidade": "aplicar regra"
   },
   {
@@ -190,6 +226,12 @@
     "C": "Certa: Amortização = 24.000 ÷ 8 = 3.000. Saldo ANTES da 4ª = 24.000 − 3 × 3.000 = 15.000. Juros = 3% × 15.000 = 450. 4ª prestação = 3.000 + 450 = R$ 3.450,00.",
     "D": "Usou o saldo antes da 3ª (é a 3ª prestação).",
     "E": "Juros sobre a dívida inteira: isso só vale para a 1ª."
+   },
+   "enganos": {
+    "A": "deu só a amortização, sem os juros",
+    "B": "usou o saldo depois da parcela",
+    "D": "errou a posição da parcela pedida",
+    "E": "calculou juros sobre a dívida inteira"
    },
    "habilidade": "aplicar regra"
   },
@@ -220,6 +262,12 @@
     "D": "Condição seria \"se…\".",
     "E": "Certa: \"imediato\" diz com mais exatidão o que \"rápido\" já começava a dizer."
    },
+   "enganos": {
+    "A": "errou a relação de sentido do conectivo",
+    "B": "errou a relação de sentido do conectivo",
+    "C": "errou a relação de sentido do conectivo",
+    "D": "errou a relação de sentido do conectivo"
+   },
    "habilidade": "aplicar regra"
   },
   {
@@ -246,6 +294,11 @@
     "C": "O CDI não entra na conta da poupança.",
     "D": "Certa: art. 12, II, \"a\".",
     "E": "É 0,5% ao MÊS, não ao ano."
+   },
+   "enganos": {
+    "A": "trocou as duas regras da poupança",
+    "B": "errou o cálculo do rendimento da poupança",
+    "E": "trocou taxa ao mês por ao ano"
    },
    "habilidade": "aplicar regra"
   },
@@ -274,6 +327,12 @@
     "D": "Capitalizou o valor atual em vez de achar o nominal pelo comercial.",
     "E": "Esse é o valor nominal; falta aplicar o desconto racional."
    },
+   "enganos": {
+    "A": "não voltou primeiro ao valor nominal",
+    "C": "usou desconto simples no lugar do composto",
+    "D": "não voltou primeiro ao valor nominal",
+    "E": "parou no valor nominal, sem descontar"
+   },
    "habilidade": "aplicar regra"
   },
   {
@@ -300,6 +359,12 @@
     "C": "Há limite de R$ 15.000 em saldo devedor por credor e devedor na mesma SEP, salvo investidor qualificado (art. 24).",
     "D": "É vedado transferir aos devedores antes da disponibilização pelos credores (art. 22, V).",
     "E": "Certa: arts. 16 e 22, I."
+   },
+   "enganos": {
+    "A": "achou que fintech de crédito não é IF",
+    "B": "errou as regras de SCD ou SEP",
+    "C": "errou as regras de SCD ou SEP",
+    "D": "errou as regras de SCD ou SEP"
    },
    "habilidade": "aplicar regra"
   },
@@ -328,6 +393,12 @@
     "D": "Captar do público é vedado, salvo por emissão de ações (art. 10, I).",
     "E": "Essa é a SEP. A SCD empresta justamente com capital próprio."
    },
+   "enganos": {
+    "B": "achou que fintech de crédito não é IF",
+    "C": "errou as regras de SCD ou SEP",
+    "D": "errou as regras de SCD ou SEP",
+    "E": "errou as regras de SCD ou SEP"
+   },
    "habilidade": "aplicar regra"
   },
   {
@@ -354,6 +425,12 @@
     "C": "Certa: Comercial composto: A = N · (1 − d)ⁿ = 5.000 × 0,9 × 0,9 = 5.000 × 0,81 = R$ 4.050,00. Lembre: \"valor descontado\" = valor atual (o que se recebe), não o desconto.",
     "D": "Esse é o racional composto (dividiu por 1,1²).",
     "E": "Esse é o racional simples."
+   },
+   "enganos": {
+    "A": "deu o desconto em vez do valor atual",
+    "B": "usou desconto simples no lugar do composto",
+    "D": "confundiu desconto comercial com racional",
+    "E": "confundiu desconto comercial com racional"
    },
    "habilidade": "aplicar regra"
   },
@@ -384,6 +461,12 @@
     "D": "\"Portanto\" é de conclusão: mesmo erro de sentido da causa.",
     "E": "Certa: a concessão (embora + subjuntivo) vira oposição (mas + indicativo), e o sentido de contraste se mantém."
    },
+   "enganos": {
+    "A": "errou o modo verbal exigido pelo conectivo",
+    "B": "errou a relação de sentido do conectivo",
+    "C": "errou a relação de sentido do conectivo",
+    "D": "errou a relação de sentido do conectivo"
+   },
    "habilidade": "aplicar regra"
   },
   {
@@ -413,6 +496,12 @@
     "D": "\"Porquanto\" é de causa (= porque): mudaria o sentido.",
     "E": "\"Portanto\" é de conclusão: diria que o crescimento é consequência da alta dos juros."
    },
+   "enganos": {
+    "B": "errou a relação de sentido do conectivo",
+    "C": "errou o modo verbal exigido pelo conectivo",
+    "D": "errou a relação de sentido do conectivo",
+    "E": "errou a relação de sentido do conectivo"
+   },
    "habilidade": "aplicar regra"
   },
   {
@@ -439,6 +528,12 @@
     "C": "Esse é o efeito da COMPRA de títulos, não da venda.",
     "D": "Certa: ao vender, o BC recebe dinheiro dos bancos; sobra menos dinheiro e o juro do dia sobe.",
     "E": "A primeira parte está certa, a segunda não: com menos dinheiro, o juro sobe."
+   },
+   "enganos": {
+    "A": "confundiu ajuste diário com mudança da meta",
+    "B": "inverteu o efeito de comprar e vender títulos",
+    "C": "inverteu o efeito de comprar e vender títulos",
+    "E": "inverteu o efeito de comprar e vender títulos"
    },
    "habilidade": "aplicar regra"
   }

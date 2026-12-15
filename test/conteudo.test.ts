@@ -78,3 +78,43 @@ describe('conteúdo publicado na caixa', () => {
     })
   }
 })
+
+/** `enganos` (o propósito de cada letra errada) alimenta o cartão "Padrão nos
+ *  seus erros" do app mobile, que junta erros com o MESMO texto (sem acento,
+ *  caixa e pontuação). Aqui: só letras erradas, até 8 palavras e cada engano
+ *  com uma grafia só em toda a caixa. */
+const chaveDoEngano = (t: string): string =>
+  t
+    .normalize('NFD')
+    .replace(/\p{Mn}/gu, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9%]+/g, ' ')
+    .trim()
+
+describe('enganos das questões', () => {
+  const grafias = new Map<string, string>()
+  for (const item of caixa.itens.filter((i) => i.tipo === 'simulado')) {
+    it(`${item.id}: enganos só nas letras erradas, curtos e com grafia única`, () => {
+      const dados = JSON.parse(ler(item.arquivo)) as {
+        questoes: { gabarito: string; alternativas: Record<string, string>; enganos?: unknown }[]
+      }
+      dados.questoes.forEach((q, n) => {
+        if (q.enganos === undefined) return
+        const onde = `${item.arquivo}#${n + 1}`
+        expect(typeof q.enganos === 'object' && !Array.isArray(q.enganos), onde).toBe(true)
+        for (const [letra, texto] of Object.entries(q.enganos as Record<string, unknown>)) {
+          expect(Object.keys(q.alternativas), `${onde} ${letra}`).toContain(letra)
+          expect(letra, `${onde}: engano no gabarito`).not.toBe(q.gabarito)
+          expect(typeof texto, `${onde} ${letra}`).toBe('string')
+          const t = (texto as string).trim()
+          expect(t.length, `${onde} ${letra}`).toBeGreaterThan(0)
+          expect(t.split(/\s+/).length, `${onde} ${letra}: ${t}`).toBeLessThanOrEqual(8)
+          const k = chaveDoEngano(t)
+          const antes = grafias.get(k) ?? t
+          grafias.set(k, antes)
+          expect(t, `${onde} ${letra}: mesma chave que "${antes}"`).toBe(antes)
+        }
+      })
+    })
+  }
+})
