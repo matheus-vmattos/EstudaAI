@@ -19,6 +19,14 @@ def num(x):
     x = F(x)
     if x.denominator == 1: return f'{x.numerator:,}'.replace(',', '.')
     return f'{float(x):,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.').rstrip('0').rstrip(',')
+def dec(x):
+    """valor exato para os passos da resolução: decimal se terminar em até 6 casas, senão fração"""
+    x = F(x)
+    for casas in range(7):
+        if (x * 10 ** casas).denominator == 1:
+            t = f'{float(x):,.{casas}f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
+            return t
+    return f'{x.numerator}/{x.denominator}'
 def brl(x): return 'R$ ' + f'{float(F(x)):,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
 def pct(x): return num(F(x) * 100) + '%'
 def meses(x): return num(x) + (' mês' if F(x) == 1 else ' meses')
@@ -74,7 +82,7 @@ for M, i, n in [(13200, 2, 5), (8960, 1.5, 8), (23400, 3, 10), (5750, 2.5, 6), (
       C, [(M - M * i * n, 'Calculou os juros sobre o MONTANTE e subtraiu (só se faz isso com desconto comercial).'), (M / (1 + i) ** n, 'Usou juros compostos.'),
           (M * i * n, 'Esse é um valor de juros calculado sobre o montante.'), (M - C * i, 'Tirou os juros de um mês só.'), (M / (1 + i * (n - 1)), f'Usou {n - 1} meses.'),
           (M, 'Esse é o montante.'), (M / (1 + i * (n + 1)), f'Usou {n + 1} meses.'), (M / (1 + i * (n - 2)), f'Usou {n - 2} meses.')],
-      f'M = C · (1 + i · n) → C = M ÷ (1 + i · n) = {brl(M)} ÷ (1 + {pct(i)} × {n}) = {brl(M)} ÷ {num(1 + i * n)} = {brl(C)}.',
+      f'M = C · (1 + i · n) → C = M ÷ (1 + i · n) = {brl(M)} ÷ (1 + {pct(i)} × {n}) = {brl(M)} ÷ {dec(1 + i * n)} = {brl(C)}.',
       'Capital a partir do montante: C = M ÷ (1 + i · n). Não calcule juros sobre o montante.', brl)
 # ---------- F) taxa anual, prazo em meses (4)
 for C, ia, n in [(18000, 24, 5), (7500, 18, 8), (24000, 15, 4), (10000, 36, 7)]:
@@ -89,7 +97,7 @@ for C, im, d in [(9000, 3, 40), (12000, 2.4, 75), (4500, 1.8, 50), (30000, 1.5, 
     Q('Juros simples: prazo em dias (ano comercial)', f'Um título de {brl(C)} rendeu juros simples à taxa de {pct(im)} ao mês, por {dias(d)}. Considerando o mês comercial de 30 dias, os juros foram de',
       J, [(C * im * d, 'Usou a taxa MENSAL com o prazo em DIAS, sem converter.'), (C * im, 'Calculou um mês só.'), (C * im * F(d, 365) * 12, 'Usou ano civil de 365 dias.'),
           (C * im * F(d, 31), 'Usou mês de 31 dias.'), (C + C * im * F(d, 30), 'Esse é o montante.'), (C * im * F(d, 30) * 2, 'Dobrou o prazo.'), (C * im * F(d - 10, 30), 'Contou 10 dias a menos.'), (C * im * F(d + 10, 30), 'Contou 10 dias a mais.'), (C * im * F(d, 60), 'Dividiu os dias por 60.')],
-      f'Prazo em meses comerciais: {d} ÷ 30 = {num(F(d, 30))} mês(es). J = {brl(C)} × {pct(im)} × {num(F(d, 30))} = {brl(J)}.', 'Ano comercial = 360 dias; mês comercial = 30 dias. Converta o prazo para a unidade da taxa.', brl)
+      f'Prazo em meses comerciais: {d}/30 de mês. J = {brl(C)} × {pct(im)} × {d}/30 = {brl(C * im)} × {d} ÷ 30 = {brl(J)}.', 'Ano comercial = 360 dias; mês comercial = 30 dias. Converta o prazo para a unidade da taxa.', brl)
 # ---------- H) juro comercial × exato (3)
 for C, ia, d in [(36500, 12, 60), (73000, 18, 90), (18250, 24, 30)]:
     C = F(C); ia = F(ia, 100); Jc = C * ia * F(d, 360); Je = C * ia * F(d, 365)
@@ -101,10 +109,12 @@ for C, ia, d in [(36500, 12, 60), (73000, 18, 90), (18250, 24, 30)]:
 for i, vezes in [(F(25, 1000), 2), (F(4, 100), 3), (F(5, 100), 2), (F(2, 100), 3)]:
     n = (vezes - 1) / i
     pal = {2: 'dobre', 3: 'triplique'}[vezes]
+    inf = {2: 'dobrar', 3: 'triplicar'}[vezes]
+    jur = {2: 'C', 3: '2C'}[vezes]
     Q('Juros simples: capital que dobra ou triplica', f'A juros simples de {pct(i)} ao mês, o tempo necessário para que um capital {pal} de valor é de',
-      n, [(vezes / i, f'Tratou {vezes}C como juros; para {pal}r, os juros são {vezes - 1}C.'), (n / 2, 'Usou o dobro da taxa.'), (n / 12, 'Dividiu por 12, como se a taxa fosse anual.'),
+      n, [(vezes / i, f'Tratou {vezes}C como juros; para {inf}, os juros são {jur}.'), (n / 2, 'Usou o dobro da taxa.'), (n / 12, 'Dividiu por 12, como se a taxa fosse anual.'),
           ((vezes + 1) / i, f'Esse é o prazo para multiplicar o capital por {vezes + 2}.'), (n * 2, 'Usou metade da taxa.'), (n / 3, 'Usou o triplo da taxa.'), (n * 3, 'Usou um terço da taxa.')],
-      f'Para {pal}r, o montante é {vezes}C, então os juros são {vezes - 1}C: {vezes - 1}C = C · {pct(i)} · n → n = {vezes - 1} ÷ {num(i)} = {meses(n)}.',
+      f'Para {inf}, o montante é {vezes}C, então os juros são {jur}: {jur} = C · {pct(i)} · n → n = {vezes - 1} ÷ {dec(i)} = {meses(n)}.',
       'Dobrar: juros = C (i · n = 1). Triplicar: juros = 2C (i · n = 2).', meses)
 # ---------- J) duas aplicações (3)
 for tot, i1, i2, n, Jtot in [(20000, F(2, 100), F(3, 100), 5, 2400), (50000, F(1, 100), F(15, 1000), 6, 3600), (30000, F(2, 100), F(4, 100), 4, 4000)]:
@@ -126,7 +136,7 @@ for C, im, m, d in [(15000, F(2, 100), 2, 12), (8000, F(3, 100), 1, 20)]:
     C = F(C); n = m + F(d, 30); J = C * im * n
     Q('Juros simples: prazo em meses e dias', f'Um capital de {brl(C)} foi aplicado a juros simples de {pct(im)} ao mês, durante {m} {"mês" if m == 1 else "meses"} e {d} dias (mês comercial). Os juros obtidos foram de',
       J, [(C * im * m, 'Ignorou os dias.'), (C * im * (m + 1), 'Arredondou para meses inteiros.'), (C * im * (m + F(d, 100)), f'Tratou {d} dias como 0,{d} mês.'), (C + J, 'Esse é o montante.'), (C * im * (m + F(d, 365)), 'Converteu os dias com 365.'), (C * im * (m + F(d, 30) + 1), 'Somou um mês a mais.'), (C * im * (m + F(d, 60)), 'Dividiu os dias por 60.')],
-      f'Prazo: {m} + {d}/30 = {num(n)} mês(es). J = {brl(C)} × {pct(im)} × {num(n)} = {brl(J)}.', 'Meses e dias: converta os dias em fração de mês (÷ 30) antes de multiplicar.', brl)
+      f'Prazo: {m} + {d}/30 = {n.numerator}/{n.denominator} de mês. J = {brl(C)} × {pct(im)} × {n.numerator}/{n.denominator} = {brl(C * im)} × {n.numerator} ÷ {n.denominator} = {brl(J)}.', 'Meses e dias: converta os dias em fração de mês (÷ 30) antes de multiplicar.', brl)
 # ---------- M) dois montantes (2)
 for C, i, n1, n2 in [(F(5000), F(2, 100), 3, 8), (F(12000), F(15, 1000), 4, 10)]:
     M1, M2 = C * (1 + i * n1), C * (1 + i * n2)

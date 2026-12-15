@@ -59,7 +59,7 @@
   },
   {
    "enunciado": "A juros simples de 2% ao mês, o tempo necessário para que um capital triplique de valor é de",
-   "resolucao": "Para tripliquer, o montante é 3C, então os juros são 2C: 2C = C · 2% · n → n = 2 ÷ 0,02 = 100 meses.",
+   "resolucao": "Para triplicar, o montante é 3C, então os juros são 2C: 2C = C · 2% · n → n = 2 ÷ 0,02 = 100 meses.",
    "topico": "Juros simples: capital que dobra ou triplica",
    "conceito": "Dobrar: juros = C (i · n = 1). Triplicar: juros = 2C (i · n = 2).",
    "alternativas": {
@@ -73,8 +73,8 @@
    "comentarios": {
     "A": "Usou o triplo da taxa.",
     "B": "Usou o dobro da taxa.",
-    "C": "Certa: Para tripliquer, o montante é 3C, então os juros são 2C: 2C = C · 2% · n → n = 2 ÷ 0,02 = 100 meses.",
-    "D": "Tratou 3C como juros; para tripliquer, os juros são 2C.",
+    "C": "Certa: Para triplicar, o montante é 3C, então os juros são 2C: 2C = C · 2% · n → n = 2 ÷ 0,02 = 100 meses.",
+    "D": "Tratou 3C como juros; para triplicar, os juros são 2C.",
     "E": "Esse é o prazo para multiplicar o capital por 5."
    },
    "materia": "Matemática Financeira",
@@ -221,7 +221,7 @@
   },
   {
    "enunciado": "Um título de R$ 12.000,00 rendeu juros simples à taxa de 2,4% ao mês, por 75 dias. Considerando o mês comercial de 30 dias, os juros foram de",
-   "resolucao": "Prazo em meses comerciais: 75 ÷ 30 = 2,5 mês(es). J = R$ 12.000,00 × 2,4% × 2,5 = R$ 720,00.",
+   "resolucao": "Prazo em meses comerciais: 75/30 de mês. J = R$ 12.000,00 × 2,4% × 75/30 = R$ 288,00 × 75 ÷ 30 = R$ 720,00.",
    "topico": "Juros simples: prazo em dias (ano comercial)",
    "conceito": "Ano comercial = 360 dias; mês comercial = 30 dias. Converta o prazo para a unidade da taxa.",
    "alternativas": {
@@ -233,7 +233,7 @@
    },
    "gabarito": "A",
    "comentarios": {
-    "A": "Certa: Prazo em meses comerciais: 75 ÷ 30 = 2,5 mês(es). J = R$ 12.000,00 × 2,4% × 2,5 = R$ 720,00.",
+    "A": "Certa: Prazo em meses comerciais: 75/30 de mês. J = R$ 12.000,00 × 2,4% × 75/30 = R$ 288,00 × 75 ÷ 30 = R$ 720,00.",
     "B": "Contou 10 dias a mais.",
     "C": "Dobrou o prazo.",
     "D": "Esse é o montante.",
@@ -356,7 +356,7 @@
   },
   {
    "enunciado": "Um capital de R$ 8.000,00 foi aplicado a juros simples de 3% ao mês, durante 1 mês e 20 dias (mês comercial). Os juros obtidos foram de",
-   "resolucao": "Prazo: 1 + 20/30 = 1,67 mês(es). J = R$ 8.000,00 × 3% × 1,67 = R$ 400,00.",
+   "resolucao": "Prazo: 1 + 20/30 = 5/3 de mês. J = R$ 8.000,00 × 3% × 5/3 = R$ 240,00 × 5 ÷ 3 = R$ 400,00.",
    "topico": "Juros simples: prazo em meses e dias",
    "conceito": "Meses e dias: converta os dias em fração de mês (÷ 30) antes de multiplicar.",
    "alternativas": {
@@ -370,7 +370,7 @@
    "comentarios": {
     "A": "Tratou 20 dias como 0,20 mês.",
     "B": "Dividiu os dias por 60.",
-    "C": "Certa: Prazo: 1 + 20/30 = 1,67 mês(es). J = R$ 8.000,00 × 3% × 1,67 = R$ 400,00.",
+    "C": "Certa: Prazo: 1 + 20/30 = 5/3 de mês. J = R$ 8.000,00 × 3% × 5/3 = R$ 240,00 × 5 ÷ 3 = R$ 400,00.",
     "D": "Arredondou para meses inteiros.",
     "E": "Somou um mês a mais."
    },
@@ -383,7 +383,7 @@
   },
   {
    "enunciado": "Um capital de R$ 15.000,00 foi aplicado a juros simples de 2% ao mês, durante 2 meses e 12 dias (mês comercial). Os juros obtidos foram de",
-   "resolucao": "Prazo: 2 + 12/30 = 2,4 mês(es). J = R$ 15.000,00 × 2% × 2,4 = R$ 720,00.",
+   "resolucao": "Prazo: 2 + 12/30 = 12/5 de mês. J = R$ 15.000,00 × 2% × 12/5 = R$ 300,00 × 12 ÷ 5 = R$ 720,00.",
    "topico": "Juros simples: prazo em meses e dias",
    "conceito": "Meses e dias: converta os dias em fração de mês (÷ 30) antes de multiplicar.",
    "alternativas": {
@@ -398,7 +398,7 @@
     "A": "Converteu os dias com 365.",
     "B": "Tratou 12 dias como 0,12 mês.",
     "C": "Dividiu os dias por 60.",
-    "D": "Certa: Prazo: 2 + 12/30 = 2,4 mês(es). J = R$ 15.000,00 × 2% × 2,4 = R$ 720,00.",
+    "D": "Certa: Prazo: 2 + 12/30 = 12/5 de mês. J = R$ 15.000,00 × 2% × 12/5 = R$ 300,00 × 12 ÷ 5 = R$ 720,00.",
     "E": "Arredondou para meses inteiros."
    },
    "materia": "Matemática Financeira",
@@ -410,7 +410,7 @@
   },
   {
    "enunciado": "Um título de R$ 4.500,00 rendeu juros simples à taxa de 1,8% ao mês, por 50 dias. Considerando o mês comercial de 30 dias, os juros foram de",
-   "resolucao": "Prazo em meses comerciais: 50 ÷ 30 = 1,67 mês(es). J = R$ 4.500,00 × 1,8% × 1,67 = R$ 135,00.",
+   "resolucao": "Prazo em meses comerciais: 50/30 de mês. J = R$ 4.500,00 × 1,8% × 50/30 = R$ 81,00 × 50 ÷ 30 = R$ 135,00.",
    "topico": "Juros simples: prazo em dias (ano comercial)",
    "conceito": "Ano comercial = 360 dias; mês comercial = 30 dias. Converta o prazo para a unidade da taxa.",
    "alternativas": {
@@ -422,7 +422,7 @@
    },
    "gabarito": "A",
    "comentarios": {
-    "A": "Certa: Prazo em meses comerciais: 50 ÷ 30 = 1,67 mês(es). J = R$ 4.500,00 × 1,8% × 1,67 = R$ 135,00.",
+    "A": "Certa: Prazo em meses comerciais: 50/30 de mês. J = R$ 4.500,00 × 1,8% × 50/30 = R$ 81,00 × 50 ÷ 30 = R$ 135,00.",
     "B": "Contou 10 dias a mais.",
     "C": "Dobrou o prazo.",
     "D": "Usou a taxa MENSAL com o prazo em DIAS, sem converter.",
@@ -653,7 +653,7 @@
   },
   {
    "enunciado": "A juros simples de 4% ao mês, o tempo necessário para que um capital triplique de valor é de",
-   "resolucao": "Para tripliquer, o montante é 3C, então os juros são 2C: 2C = C · 4% · n → n = 2 ÷ 0,04 = 50 meses.",
+   "resolucao": "Para triplicar, o montante é 3C, então os juros são 2C: 2C = C · 4% · n → n = 2 ÷ 0,04 = 50 meses.",
    "topico": "Juros simples: capital que dobra ou triplica",
    "conceito": "Dobrar: juros = C (i · n = 1). Triplicar: juros = 2C (i · n = 2).",
    "alternativas": {
@@ -667,8 +667,8 @@
    "comentarios": {
     "A": "Usou o triplo da taxa.",
     "B": "Usou o dobro da taxa.",
-    "C": "Certa: Para tripliquer, o montante é 3C, então os juros são 2C: 2C = C · 4% · n → n = 2 ÷ 0,04 = 50 meses.",
-    "D": "Tratou 3C como juros; para tripliquer, os juros são 2C.",
+    "C": "Certa: Para triplicar, o montante é 3C, então os juros são 2C: 2C = C · 4% · n → n = 2 ÷ 0,04 = 50 meses.",
+    "D": "Tratou 3C como juros; para triplicar, os juros são 2C.",
     "E": "Esse é o prazo para multiplicar o capital por 5."
    },
    "materia": "Matemática Financeira",
@@ -923,7 +923,7 @@
   },
   {
    "enunciado": "Um título de R$ 9.000,00 rendeu juros simples à taxa de 3% ao mês, por 40 dias. Considerando o mês comercial de 30 dias, os juros foram de",
-   "resolucao": "Prazo em meses comerciais: 40 ÷ 30 = 1,33 mês(es). J = R$ 9.000,00 × 3% × 1,33 = R$ 360,00.",
+   "resolucao": "Prazo em meses comerciais: 40/30 de mês. J = R$ 9.000,00 × 3% × 40/30 = R$ 270,00 × 40 ÷ 30 = R$ 360,00.",
    "topico": "Juros simples: prazo em dias (ano comercial)",
    "conceito": "Ano comercial = 360 dias; mês comercial = 30 dias. Converta o prazo para a unidade da taxa.",
    "alternativas": {
@@ -939,7 +939,7 @@
     "B": "Calculou um mês só.",
     "C": "Usou mês de 31 dias.",
     "D": "Usou ano civil de 365 dias.",
-    "E": "Certa: Prazo em meses comerciais: 40 ÷ 30 = 1,33 mês(es). J = R$ 9.000,00 × 3% × 1,33 = R$ 360,00."
+    "E": "Certa: Prazo em meses comerciais: 40/30 de mês. J = R$ 9.000,00 × 3% × 40/30 = R$ 270,00 × 40 ÷ 30 = R$ 360,00."
    },
    "materia": "Matemática Financeira",
    "habilidade": "calcular",
@@ -950,7 +950,7 @@
   },
   {
    "enunciado": "A juros simples de 5% ao mês, o tempo necessário para que um capital dobre de valor é de",
-   "resolucao": "Para dobrer, o montante é 2C, então os juros são 1C: 1C = C · 5% · n → n = 1 ÷ 0,05 = 20 meses.",
+   "resolucao": "Para dobrar, o montante é 2C, então os juros são C: C = C · 5% · n → n = 1 ÷ 0,05 = 20 meses.",
    "topico": "Juros simples: capital que dobra ou triplica",
    "conceito": "Dobrar: juros = C (i · n = 1). Triplicar: juros = 2C (i · n = 2).",
    "alternativas": {
@@ -964,8 +964,8 @@
    "comentarios": {
     "A": "Usou o triplo da taxa.",
     "B": "Usou o dobro da taxa.",
-    "C": "Certa: Para dobrer, o montante é 2C, então os juros são 1C: 1C = C · 5% · n → n = 1 ÷ 0,05 = 20 meses.",
-    "D": "Tratou 2C como juros; para dobrer, os juros são 1C.",
+    "C": "Certa: Para dobrar, o montante é 2C, então os juros são C: C = C · 5% · n → n = 1 ÷ 0,05 = 20 meses.",
+    "D": "Tratou 2C como juros; para dobrar, os juros são C.",
     "E": "Esse é o prazo para multiplicar o capital por 4."
    },
    "materia": "Matemática Financeira",
@@ -1247,7 +1247,7 @@
   },
   {
    "enunciado": "Um título de R$ 30.000,00 rendeu juros simples à taxa de 1,5% ao mês, por 96 dias. Considerando o mês comercial de 30 dias, os juros foram de",
-   "resolucao": "Prazo em meses comerciais: 96 ÷ 30 = 3,2 mês(es). J = R$ 30.000,00 × 1,5% × 3,2 = R$ 1.440,00.",
+   "resolucao": "Prazo em meses comerciais: 96/30 de mês. J = R$ 30.000,00 × 1,5% × 96/30 = R$ 450,00 × 96 ÷ 30 = R$ 1.440,00.",
    "topico": "Juros simples: prazo em dias (ano comercial)",
    "conceito": "Ano comercial = 360 dias; mês comercial = 30 dias. Converta o prazo para a unidade da taxa.",
    "alternativas": {
@@ -1263,7 +1263,7 @@
     "B": "Contou 10 dias a menos.",
     "C": "Usou mês de 31 dias.",
     "D": "Usou ano civil de 365 dias.",
-    "E": "Certa: Prazo em meses comerciais: 96 ÷ 30 = 3,2 mês(es). J = R$ 30.000,00 × 1,5% × 3,2 = R$ 1.440,00."
+    "E": "Certa: Prazo em meses comerciais: 96/30 de mês. J = R$ 30.000,00 × 1,5% × 96/30 = R$ 450,00 × 96 ÷ 30 = R$ 1.440,00."
    },
    "materia": "Matemática Financeira",
    "habilidade": "calcular",
@@ -1328,7 +1328,7 @@
   },
   {
    "enunciado": "A juros simples de 2,5% ao mês, o tempo necessário para que um capital dobre de valor é de",
-   "resolucao": "Para dobrer, o montante é 2C, então os juros são 1C: 1C = C · 2,5% · n → n = 1 ÷ 0,03 = 40 meses.",
+   "resolucao": "Para dobrar, o montante é 2C, então os juros são C: C = C · 2,5% · n → n = 1 ÷ 0,025 = 40 meses.",
    "topico": "Juros simples: capital que dobra ou triplica",
    "conceito": "Dobrar: juros = C (i · n = 1). Triplicar: juros = 2C (i · n = 2).",
    "alternativas": {
@@ -1342,8 +1342,8 @@
    "comentarios": {
     "A": "Usou o triplo da taxa.",
     "B": "Usou o dobro da taxa.",
-    "C": "Certa: Para dobrer, o montante é 2C, então os juros são 1C: 1C = C · 2,5% · n → n = 1 ÷ 0,03 = 40 meses.",
-    "D": "Tratou 2C como juros; para dobrer, os juros são 1C.",
+    "C": "Certa: Para dobrar, o montante é 2C, então os juros são C: C = C · 2,5% · n → n = 1 ÷ 0,025 = 40 meses.",
+    "D": "Tratou 2C como juros; para dobrar, os juros são C.",
     "E": "Esse é o prazo para multiplicar o capital por 4."
    },
    "materia": "Matemática Financeira",
