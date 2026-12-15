@@ -856,6 +856,14 @@
       "descricao": "20 questões de 3 a 5 etapas, no padrão das provas da FCC: entrada, dois capitais, capital e o dobro, montantes em duas datas, frações do capital, mistura com compostos, taxa nominal, pagamento parcial. Alternativas próximas.",
       "arquivo": "banestes-juros-simples-fcc.json",
       "data": "2026-12-15"
+    },
+    {
+      "id": "banestes-juros-simples-ponte-v1",
+      "tipo": "simulado",
+      "titulo": "Ponte para o nível FCC: juros simples (10 questões)",
+      "descricao": "Faça antes das 20 de nível FCC. Começa com uma etapa e cada questão soma uma ideia: taxa anual em meses, voltar do montante, triplicar, dois montantes, entrada, duas taxas, capital e o dobro, soma de capitais, reaplicação, montantes iguais.",
+      "arquivo": "banestes-juros-simples-ponte.json",
+      "data": "2026-12-15"
     }
   ]
 }

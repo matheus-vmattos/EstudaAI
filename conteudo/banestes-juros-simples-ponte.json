@@ -1,0 +1,281 @@
+{
+ "tema": "Ponte para o nível FCC: juros simples (10 questões)",
+ "banca": "FCC",
+ "materia": "Matemática Financeira",
+ "questoes": [
+  {
+   "enunciado": "Um capital de R$ 5.000,00 foi aplicado a juros simples de 18% ao ano, durante 4 meses. Os juros obtidos foram de",
+   "resolucao": "18% ao ano ÷ 12 = 1,5% ao mês. J = R$ 5.000,00 × 0,015 × 4 = R$ 300,00.",
+   "topico": "Taxa anual, prazo em meses",
+   "conceito": "Antes de qualquer conta, ponha taxa e prazo na mesma unidade.",
+   "alternativas": {
+    "A": "R$ 300,00.",
+    "B": "R$ 360,00.",
+    "C": "R$ 900,00.",
+    "D": "R$ 3.600,00.",
+    "E": "R$ 5.300,00."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: 18% ao ano ÷ 12 = 1,5% ao mês. J = R$ 5.000,00 × 0,015 × 4 = R$ 300,00.",
+    "B": "Converteu errado: 18% ao ano é 1,5% ao mês, não 1,8%.",
+    "C": "Calculou os juros de um ano inteiro.",
+    "D": "Não converteu: usou 18% ao ANO com 4 MESES.",
+    "E": "Esse é o montante; a pergunta é os juros."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "juros simples questões resolvidas concurso FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital aplicado a juros simples de 2% ao mês, durante 3 meses, gerou o montante de R$ 6.360,00. O capital aplicado foi de",
+   "resolucao": "M = C(1 + i·n) → R$ 6.360,00 = C × (1 + 0,02 × 3) = 1,06C → C = R$ 6.360,00 ÷ 1,06 = R$ 6.000,00.",
+   "topico": "Do montante ao capital",
+   "conceito": "Voltar do montante: divida por (1 + i·n). Nunca tire a taxa do montante.",
+   "alternativas": {
+    "A": "R$ 5.978,40.",
+    "B": "R$ 6.000,00.",
+    "C": "R$ 6.235,29.",
+    "D": "R$ 6.360,00.",
+    "E": "R$ 6.741,60."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Calculou 6% do MONTANTE e subtraiu; os juros são 6% do capital.",
+    "B": "Certa: M = C(1 + i·n) → R$ 6.360,00 = C × (1 + 0,02 × 3) = 1,06C → C = R$ 6.360,00 ÷ 1,06 = R$ 6.000,00.",
+    "C": "Usou só 1 mês.",
+    "D": "Esse é o próprio montante.",
+    "E": "Aplicou os juros sobre o montante, em vez de voltar."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "juros simples questões resolvidas concurso FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "A juros simples de 30% ao ano, um capital triplica de valor em",
+   "resolucao": "Triplicar: M = 3C → juros = 2C. 30% ao ano = 2,5% ao mês. 2C = C × 0,025 × n → n = 2 ÷ 0,025 = 80 meses (6 anos e 8 meses).",
+   "topico": "Capital que triplica",
+   "conceito": "Multiplicar o capital por k: juros = (k − 1)·C → n = (k − 1) ÷ i. Converta a taxa para meses e evite a fração de ano.",
+   "alternativas": {
+    "A": "40 meses.",
+    "B": "72 meses.",
+    "C": "79 meses.",
+    "D": "80 meses.",
+    "E": "120 meses."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Esse é o prazo para DOBRAR (juros = C).",
+    "B": "Ficou só com a parte inteira (6 anos).",
+    "C": "Leu 6,67 anos como 6 anos e 7 meses; 0,67 ano são 8 meses.",
+    "D": "Certa: Triplicar: M = 3C → juros = 2C. 30% ao ano = 2,5% ao mês. 2C = C × 0,025 × n → n = 2 ÷ 0,025 = 80 meses (6 anos e 8 meses).",
+    "E": "Tratou 3C como juros; para triplicar, os juros são 2C."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "juros simples questões resolvidas concurso FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital aplicado a juros simples, sempre à mesma taxa, gera o montante de R$ 11.200,00 em 4 meses e de R$ 11.800,00 em 6 meses. O capital aplicado foi de",
+   "resolucao": "Entre o 4º e o 6º mês o montante cresceu R$ 600,00: são 2 meses, então os juros de 1 mês = R$ 300,00. Capital = R$ 11.200,00 − 4 × R$ 300,00 = R$ 10.000,00 (taxa: R$ 300,00 ÷ R$ 10.000,00 = 3% ao mês).",
+   "topico": "Montantes em duas datas",
+   "conceito": "Dois montantes: a diferença ÷ a diferença de prazos = juros de 1 mês (C·i). Depois, tire os juros do prazo de qualquer um dos montantes.",
+   "alternativas": {
+    "A": "R$ 8.800,00.",
+    "B": "R$ 9.400,00.",
+    "C": "R$ 10.000,00.",
+    "D": "R$ 10.600,00.",
+    "E": "R$ 10.900,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Usou a diferença inteira dos montantes como juros de 1 mês; ela vale 2 meses.",
+    "B": "Tirou do 1º montante os juros do 2º prazo.",
+    "C": "Certa: Entre o 4º e o 6º mês o montante cresceu R$ 600,00: são 2 meses, então os juros de 1 mês = R$ 300,00. Capital = R$ 11.200,00 − 4 × R$ 300,00 = R$ 10.000,00 (taxa: R$ 300,00 ÷ R$ 10.000,00 = 3% ao mês).",
+    "D": "Tirou do 2º montante os juros do 1º prazo.",
+    "E": "Tirou só 1 mês de juros."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "juros simples questões resolvidas concurso FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um produto custa R$ 1.500,00 à vista. A prazo, paga-se R$ 300,00 de entrada e mais R$ 1.272,00 após 2 meses. A taxa mensal de juros simples cobrada é de",
+   "resolucao": "Financiado = R$ 1.500,00 − R$ 300,00 = R$ 1.200,00. Juros = R$ 1.272,00 − R$ 1.200,00 = R$ 72,00. i = R$ 72,00 ÷ (R$ 1.200,00 × 2) = 3% ao mês.",
+   "topico": "Venda a prazo com entrada",
+   "conceito": "Venda com entrada: financiado = à vista − entrada; os juros são o que se paga a mais sobre ele.",
+   "alternativas": {
+    "A": "2,4%.",
+    "B": "3%.",
+    "C": "4,8%.",
+    "D": "6%.",
+    "E": "12%."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Calculou os juros sobre o preço à vista inteiro; a entrada reduz o financiado.",
+    "B": "Certa: Financiado = R$ 1.500,00 − R$ 300,00 = R$ 1.200,00. Juros = R$ 1.272,00 − R$ 1.200,00 = R$ 72,00. i = R$ 72,00 ÷ (R$ 1.200,00 × 2) = 3% ao mês.",
+    "C": "Usou o preço à vista e não dividiu pelos 2 meses.",
+    "D": "Não dividiu pelos 2 meses.",
+    "E": "Dividiu os juros pela entrada."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "juros simples questões resolvidas concurso FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital foi dividido em duas partes: 60% foram aplicados a juros simples de 2% ao mês e o restante a 3% ao mês, ambos por 5 meses. Se os juros totais foram de R$ 1.440,00, o capital era de",
+   "resolucao": "Juros = 0,6C × 0,02 × 5 + 0,4C × 0,03 × 5 = 0,06C + 0,06C = 0,12C = R$ 1.440,00 → C = R$ 12.000,00.",
+   "topico": "Capital dividido em duas taxas",
+   "conceito": "Capital em partes: cada parte rende com a sua taxa; some os juros e resolva para C.",
+   "alternativas": {
+    "A": "R$ 9.600,00.",
+    "B": "R$ 11.076,92.",
+    "C": "R$ 11.520,00.",
+    "D": "R$ 12.000,00.",
+    "E": "R$ 14.400,00."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Aplicou 3% ao capital inteiro.",
+    "B": "Trocou as partes (40% a 2% e 60% a 3%).",
+    "C": "Fez a média simples das taxas (2,5%), sem pesar as partes.",
+    "D": "Certa: Juros = 0,6C × 0,02 × 5 + 0,4C × 0,03 × 5 = 0,06C + 0,06C = 0,12C = R$ 1.440,00 → C = R$ 12.000,00.",
+    "E": "Aplicou 2% ao capital inteiro."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "juros simples questões resolvidas concurso FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital C foi aplicado a juros simples de 2% ao mês por 6 meses, e outro capital, igual a 2C, à mesma taxa por 4 meses. Se a soma dos juros foi de R$ 2.100,00, o valor de C é",
+   "resolucao": "Juros = C × 0,02 × 6 + 2C × 0,02 × 4 = 0,12C + 0,16C = 0,28C = R$ 2.100,00 → C = R$ 7.500,00.",
+   "topico": "Capital e o seu dobro",
+   "conceito": "Capital e o dobro: escreva os juros de cada um (o 2º com 2C) e some antes de resolver.",
+   "alternativas": {
+    "A": "R$ 3.500,00.",
+    "B": "R$ 6.562,50.",
+    "C": "R$ 7.500,00.",
+    "D": "R$ 10.500,00.",
+    "E": "R$ 15.000,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Somou os capitais (3C) e os prazos (10 meses), como se fosse uma aplicação só.",
+    "B": "Dobrou o capital errado (o de 6 meses).",
+    "C": "Certa: Juros = C × 0,02 × 6 + 2C × 0,02 × 4 = 0,12C + 0,16C = 0,28C = R$ 2.100,00 → C = R$ 7.500,00.",
+    "D": "Esqueceu o dobro: usou C nas duas aplicações.",
+    "E": "Esse é o 2º capital (2C)."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "juros simples questões resolvidas concurso FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Dois capitais que somam R$ 20.000,00 foram aplicados a juros simples por 6 meses: um a 1,5% ao mês e o outro a 2% ao mês. Os juros totais foram de R$ 2.040,00. O capital aplicado a 2% ao mês era de",
+   "resolucao": "Seja y o capital a 2%: (20.000 − y) × 0,015 × 6 + y × 0,02 × 6 = 2.040 → 1.800 − 0,09y + 0,12y = 2.040 → 0,03y = 240 → y = R$ 8.000,00.",
+   "topico": "Dois capitais com soma dada",
+   "conceito": "Dois capitais com soma: chame um de y, o outro de (total − y), e escreva uma equação só com os juros.",
+   "alternativas": {
+    "A": "R$ 8.000,00.",
+    "B": "R$ 8.960,00.",
+    "C": "R$ 10.000,00.",
+    "D": "R$ 12.000,00.",
+    "E": "R$ 17.000,00."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Seja y o capital a 2%: (20.000 − y) × 0,015 × 6 + y × 0,02 × 6 = 2.040 → 1.800 − 0,09y + 0,12y = 2.040 → 0,03y = 240 → y = R$ 8.000,00.",
+    "B": "Esse é o montante do capital a 2%, não o capital.",
+    "C": "Dividiu o total ao meio.",
+    "D": "Esse é o capital aplicado a 1,5%.",
+    "E": "Aplicou 2% ao total dos juros, como se tudo estivesse a 2%."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "juros simples questões resolvidas concurso FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um capital de R$ 10.000,00 foi aplicado a juros simples de 18% ao ano por 4 meses. O montante foi reaplicado a juros simples de 2% ao mês por mais 5 meses. O montante final foi de",
+   "resolucao": "1ª: 18% ao ano = 1,5% ao mês → M₁ = R$ 10.000,00 × (1 + 0,015 × 4) = R$ 10.600,00. 2ª, sobre M₁: M₂ = R$ 10.600,00 × (1 + 0,02 × 5) = R$ 11.660,00.",
+   "topico": "Reaplicação do montante",
+   "conceito": "Reaplicar: o montante da 1ª etapa vira o capital da 2ª.",
+   "alternativas": {
+    "A": "R$ 10.600,00.",
+    "B": "R$ 11.350,00.",
+    "C": "R$ 11.600,00.",
+    "D": "R$ 11.610,00.",
+    "E": "R$ 11.660,00."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Esse é o montante da 1ª etapa.",
+    "B": "Usou 1,5% ao mês nos 9 meses.",
+    "C": "Calculou os juros da 2ª etapa sobre o capital inicial, e não sobre o montante.",
+    "D": "Trocou os prazos das etapas (5 meses na 1ª, 4 na 2ª).",
+    "E": "Certa: 1ª: 18% ao ano = 1,5% ao mês → M₁ = R$ 10.000,00 × (1 + 0,015 × 4) = R$ 10.600,00. 2ª, sobre M₁: M₂ = R$ 10.600,00 × (1 + 0,02 × 5) = R$ 11.660,00."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "juros simples questões resolvidas concurso FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Na mesma data, R$ 6.000,00 foram aplicados a juros simples de 4% ao mês e R$ 9.000,00 a juros simples de 1% ao mês. No dia em que os dois montantes ficarem iguais, cada um valerá",
+   "resolucao": "6.000(1 + 0,04t) = 9.000(1 + 0,01t) → 6.000 + 240t = 9.000 + 90t → 150t = 3.000 → t = 20 meses. Montante: R$ 6.000,00 × (1 + 0,04 × 20) = R$ 10.800,00 (confira: R$ 9.000,00 × 1,2 = R$ 10.800,00).",
+   "topico": "Quando os montantes se igualam",
+   "conceito": "Montantes iguais: iguale C₁(1 + i₁t) = C₂(1 + i₂t), ache t e só então responda o que foi pedido.",
+   "alternativas": {
+    "A": "R$ 1.800,00.",
+    "B": "R$ 3.000,00.",
+    "C": "R$ 4.800,00.",
+    "D": "R$ 9.000,00.",
+    "E": "R$ 10.800,00."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Esses são os juros do 2º capital.",
+    "B": "Essa é a diferença dos capitais.",
+    "C": "Esses são os juros do 1º capital.",
+    "D": "Dividiu a diferença dos capitais só pelos juros mensais do menor (12,5 meses).",
+    "E": "Certa: 6.000(1 + 0,04t) = 9.000(1 + 0,01t) → 6.000 + 240t = 9.000 + 90t → 150t = 3.000 → t = 20 meses. Montante: R$ 6.000,00 × (1 + 0,04 × 20) = R$ 10.800,00 (confira: R$ 9.000,00 × 1,2 = R$ 10.800,00)."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "juros simples questões resolvidas concurso FCC",
+    "canais": []
+   }
+  }
+ ],
+ "fontes": [
+  "Escada montada entre o treino de 50 questões e as 20 de nível FCC (mesmos tipos de questão das provas da FCC); questões novas",
+  "Contas conferidas em Python com frações exatas (fractions.Fraction)"
+ ]
+}
