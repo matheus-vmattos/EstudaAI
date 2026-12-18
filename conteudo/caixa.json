@@ -864,6 +864,14 @@
       "descricao": "Faça antes das 20 de nível FCC. Começa com uma etapa e cada questão soma uma ideia: taxa anual em meses, voltar do montante, triplicar, dois montantes, entrada, duas taxas, capital e o dobro, soma de capitais, reaplicação, montantes iguais.",
       "arquivo": "banestes-juros-simples-ponte.json",
       "data": "2026-12-15"
+    },
+    {
+      "id": "banestes-estatistica-medidas-v1",
+      "tipo": "simulado",
+      "titulo": "Estatística: média, mediana, moda, variância e desvio padrão (20 questões)",
+      "descricao": "Média (inclusão e exclusão, grupos, tabela), média ponderada, mediana (n par, tabela, valor desconhecido), moda, variância populacional e amostral, desvio padrão e o efeito de somar ou multiplicar todos os dados.",
+      "arquivo": "banestes-estatistica-medidas.json",
+      "data": "2026-12-18"
     }
   ]
 }

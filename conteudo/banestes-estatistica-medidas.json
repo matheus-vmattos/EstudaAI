@@ -1,0 +1,551 @@
+{
+ "tema": "Estatística: média, mediana, moda, variância e desvio padrão (20 questões)",
+ "banca": "FCC",
+ "materia": "Probabilidade e Estatística",
+ "questoes": [
+  {
+   "enunciado": "Ao conjunto {3, 5, 6, 8, 10} acrescenta-se o valor 100. Em relação ao conjunto original,",
+   "resolucao": "Original: soma 32 → média 6,4; mediana 6. Com o 100: soma 132 ÷ 6 = 22; em ordem 3, 5, 6, 8, 10, 100 → mediana (6 + 8) ÷ 2 = 7.",
+   "topico": "Mediana e moda",
+   "conceito": "Valor extremo puxa muito a média e quase nada a mediana: por isso a mediana descreve melhor dados com valores muito fora da curva.",
+   "alternativas": {
+    "A": "a média passa de 6,4 para 22, e a mediana não se altera.",
+    "B": "a média e a mediana passam a ser 22.",
+    "C": "a média passa de 6,4 para 22, e a mediana passa de 6 para 8.",
+    "D": "a média passa de 6,4 para 18,6, e a mediana passa de 6 para 7.",
+    "E": "a média passa de 6,4 para 22, e a mediana passa de 6 para 7."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Com 6 valores, a mediana passa a ser a média dos dois centrais: (6 + 8) ÷ 2 = 7.",
+    "B": "A mediana quase não sente o valor extremo: vai para 7.",
+    "C": "Usou só o 4º valor; com n par, é a média do 3º e do 4º.",
+    "D": "Dividiu a nova soma por 7; são 6 valores (132 ÷ 6 = 22).",
+    "E": "Certa: Original: soma 32 → média 6,4; mediana 6. Com o 100: soma 132 ÷ 6 = 22; em ordem 3, 5, 6, 8, 10, 100 → mediana (6 + 8) ÷ 2 = 7."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Os salários dos funcionários de uma agência têm média de R$ 3.000,00 e desvio padrão de R$ 400,00. Todos os salários serão reajustados em 10% e, depois, acrescidos de R$ 200,00. O novo desvio padrão dos salários será",
+   "resolucao": "Multiplicar todos por 1,1 multiplica o desvio por 1,1: 400 × 1,1 = 440. Somar R$ 200 a todos desloca os dados, mas não muda a dispersão. Novo desvio = R$ 440,00 (a média vira 3.000 × 1,1 + 200 = R$ 3.500,00).",
+   "topico": "Propriedades da média e do desvio",
+   "conceito": "Somar k: a média soma k e o desvio não muda. Multiplicar por k: média e desvio × k; variância × k².",
+   "alternativas": {
+    "A": "R$ 40,00.",
+    "B": "R$ 400,00.",
+    "C": "R$ 440,00.",
+    "D": "R$ 484,00.",
+    "E": "R$ 600,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Calculou só os 10% do desvio.",
+    "B": "Achou que nada muda; multiplicar por 1,1 aumenta o desvio.",
+    "C": "Certa: Multiplicar todos por 1,1 multiplica o desvio por 1,1: 400 × 1,1 = 440. Somar R$ 200 a todos desloca os dados, mas não muda a dispersão. Novo desvio = R$ 440,00 (a média vira 3.000 × 1,1 + 200 = R$ 3.500,00).",
+    "D": "Multiplicou por 1,1² (isso vale para a variância).",
+    "E": "Somou R$ 200 e ignorou o reajuste."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Em um curso, a nota final é a média ponderada de três provas, com pesos 2, 3 e 5, respectivamente. Um aluno tirou 6,0 na primeira e 7,0 na segunda. Para que sua nota final seja 7,4, a nota na terceira prova deve ser",
+   "resolucao": "Média ponderada: (2 × 6 + 3 × 7 + 5x) ÷ (2 + 3 + 5) = 7,4 → 12 + 21 + 5x = 74 → 5x = 41 → x = 8,2.",
+   "topico": "Média e média ponderada",
+   "conceito": "Média ponderada = soma de (valor × peso) ÷ soma dos pesos.",
+   "alternativas": {
+    "A": "7,4.",
+    "B": "8,2.",
+    "C": "9,2.",
+    "D": "11.",
+    "E": "11,5."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Repetiu a nota final desejada.",
+    "B": "Certa: Média ponderada: (2 × 6 + 3 × 7 + 5x) ÷ (2 + 3 + 5) = 7,4 → 12 + 21 + 5x = 74 → 5x = 41 → x = 8,2.",
+    "C": "Usou média simples (sem os pesos).",
+    "D": "Esqueceu de multiplicar a nota 7,0 pelo peso 3.",
+    "E": "Trocou os pesos da primeira e da terceira prova."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Para o conjunto 2, 3, 4, 4, 4, 6, 8, 9, 13 e 17, já em ordem crescente, a soma da média aritmética, da mediana e da moda é",
+   "resolucao": "Média = 70 ÷ 10 = 7. Mediana = média do 5º e do 6º = (4 + 6) ÷ 2 = 5. Moda = 4 (aparece 3 vezes). Soma = 7 + 5 + 4 = 16.",
+   "topico": "Mediana e moda",
+   "conceito": "Moda é o VALOR que mais aparece, não quantas vezes ele aparece.",
+   "alternativas": {
+    "A": "9.",
+    "B": "12.",
+    "C": "15.",
+    "D": "16.",
+    "E": "17."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Esqueceu de somar a média.",
+    "B": "Esqueceu de somar a moda.",
+    "C": "Usou só o 5º valor como mediana (n é par).",
+    "D": "Certa: Média = 70 ÷ 10 = 7. Mediana = média do 5º e do 6º = (4 + 6) ÷ 2 = 5. Moda = 4 (aparece 3 vezes). Soma = 7 + 5 + 4 = 16.",
+    "E": "Usou só o 6º valor como mediana (n é par)."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Em um conjunto de 10 valores, a soma dos valores é 50 e a soma dos quadrados dos valores é 340. O desvio padrão populacional desse conjunto é",
+   "resolucao": "Média = 50 ÷ 10 = 5. Média dos quadrados = 340 ÷ 10 = 34. Variância = 34 − 5² = 9. Desvio padrão = √9 = 3.",
+   "topico": "Variância e desvio padrão",
+   "conceito": "Variância = (média dos quadrados) − (quadrado da média). Desvio padrão = raiz da variância.",
+   "alternativas": {
+    "A": "3.",
+    "B": "5.",
+    "C": "9.",
+    "D": "10.",
+    "E": "29."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Média = 50 ÷ 10 = 5. Média dos quadrados = 340 ÷ 10 = 34. Variância = 34 − 5² = 9. Desvio padrão = √9 = 3.",
+    "B": "Essa é a média.",
+    "C": "Essa é a variância; falta a raiz.",
+    "D": "Dividiu por n − 1 = 9 (variância amostral) e não tirou a raiz.",
+    "E": "Subtraiu a média (5), e não o quadrado da média (25)."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Os valores 4, 6, x, 9, 10 e 12 estão em ordem crescente, e a mediana desse conjunto é 8,5. O valor de x é",
+   "resolucao": "São 6 valores: a mediana é a média do 3º e do 4º, x e 9. (x + 9) ÷ 2 = 8,5 → x + 9 = 17 → x = 8.",
+   "topico": "Mediana e moda",
+   "conceito": "Mediana com valor desconhecido: veja quais posições são as centrais e monte a equação só com elas.",
+   "alternativas": {
+    "A": "7.",
+    "B": "8.",
+    "C": "8,5.",
+    "D": "10.",
+    "E": "17."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Errou os centrais: usou x e 10.",
+    "B": "Certa: São 6 valores: a mediana é a média do 3º e do 4º, x e 9. (x + 9) ÷ 2 = 8,5 → x + 9 = 17 → x = 8.",
+    "C": "Pôs x igual à mediana.",
+    "D": "Usou a regra da MÉDIA (6 × 8,5 − soma dos outros).",
+    "E": "Fez 2 × 8,5 e esqueceu de subtrair o 9."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Considere os conjuntos A = {10, 10, 10, 10} e B = {7, 9, 11, 13}. É correto afirmar:",
+   "resolucao": "As duas médias são 10. Em A não há desvio nenhum: variância e desvio padrão = 0. Em B: desvios −3, −1, 1, 3 → quadrados 9, 1, 1, 9 → variância 20 ÷ 4 = 5, desvio √5.",
+   "topico": "Variância e desvio padrão",
+   "conceito": "Média igual não quer dizer dispersão igual. Desvio padrão zero = todos os valores iguais.",
+   "alternativas": {
+    "A": "A e B têm o mesmo desvio padrão, porque têm a mesma média.",
+    "B": "O desvio padrão de B é maior que a sua variância.",
+    "C": "A variância de B é 20.",
+    "D": "A e B têm a mesma média, e o desvio padrão de A é zero.",
+    "E": "A mediana de B é 11."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Médias iguais não dizem nada da dispersão: em A os valores não variam; em B, sim.",
+    "B": "A variância de B é 5 e o desvio padrão é √5 ≈ 2,24, menor que 5.",
+    "C": "20 é a soma dos quadrados dos desvios (9 + 1 + 1 + 9); a variância é 20 ÷ 4 = 5.",
+    "D": "Certa: As duas médias são 10. Em A não há desvio nenhum: variância e desvio padrão = 0. Em B: desvios −3, −1, 1, 3 → quadrados 9, 1, 1, 9 → variância 20 ÷ 4 = 5, desvio √5.",
+    "E": "A mediana de B é a média dos centrais, (9 + 11) ÷ 2 = 10."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "A variância populacional do conjunto de dados 2, 4, 4, 6 e 9 é",
+   "resolucao": "Média = 25 ÷ 5 = 5. Desvios: −3, −1, −1, 1, 4. Quadrados: 9, 1, 1, 1, 16 → soma 28. Variância populacional = 28 ÷ 5 = 5,6.",
+   "topico": "Variância e desvio padrão",
+   "conceito": "Variância populacional = média dos quadrados dos desvios em relação à média (divide por n).",
+   "alternativas": {
+    "A": "2,4.",
+    "B": "5.",
+    "C": "5,6.",
+    "D": "7.",
+    "E": "28."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Fez a média dos desvios em módulo (desvio médio), sem elevar ao quadrado.",
+    "B": "Essa é a média.",
+    "C": "Certa: Média = 25 ÷ 5 = 5. Desvios: −3, −1, −1, 1, 4. Quadrados: 9, 1, 1, 1, 16 → soma 28. Variância populacional = 28 ÷ 5 = 5,6.",
+    "D": "Dividiu por n − 1 = 4 (essa é a variância amostral).",
+    "E": "Somou os quadrados dos desvios e não dividiu."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Uma agência registrou o número de produtos contratados por cliente: 14 clientes têm 1 produto; 8 têm 2; 10 têm 3; 5 têm 4; e 3 têm 5 produtos. A mediana do número de produtos por cliente é",
+   "resolucao": "São 40 clientes: a mediana é a média do 20º e do 21º valores, em ordem. Frequências acumuladas: 1 produto vai até o 14º cliente; 2 produtos, do 15º ao 22º. O 20º e o 21º têm 2 produtos → mediana = 2.",
+   "topico": "Mediana e moda",
+   "conceito": "Mediana em tabela: ache a posição (n par: n/2 e n/2 + 1) e use a frequência ACUMULADA para ver que valor ocupa essa posição.",
+   "alternativas": {
+    "A": "2.",
+    "B": "2,375.",
+    "C": "3.",
+    "D": "8.",
+    "E": "20."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: São 40 clientes: a mediana é a média do 20º e do 21º valores, em ordem. Frequências acumuladas: 1 produto vai até o 14º cliente; 2 produtos, do 15º ao 22º. O 20º e o 21º têm 2 produtos → mediana = 2.",
+    "B": "Essa é a média.",
+    "C": "Pegou o valor do meio da tabela (1 a 5), sem olhar as frequências.",
+    "D": "Achou a mediana das FREQUÊNCIAS (3, 5, 8, 10, 14).",
+    "E": "Respondeu a POSIÇÃO da mediana (20º cliente), e não o valor."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "A média aritmética de 8 números é 12. Ao incluir-se mais um número no conjunto, a média passa a ser 13. O número incluído é",
+   "resolucao": "Soma antiga = 8 × 12 = 96. Soma nova = 9 × 13 = 117. Número incluído = 117 − 96 = 21.",
+   "topico": "Média e média ponderada",
+   "conceito": "Incluiu um valor: soma nova (nova média × nova quantidade) − soma antiga.",
+   "alternativas": {
+    "A": "8.",
+    "B": "9.",
+    "C": "13.",
+    "D": "20.",
+    "E": "21."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Esse é o aumento da soma com 8 números, não o número incluído.",
+    "B": "Multiplicou o aumento da média (1) por 9 e esqueceu a média antiga.",
+    "C": "Achou que o número incluído é a nova média.",
+    "D": "Calculou a nova soma com 8 números; agora são 9.",
+    "E": "Certa: Soma antiga = 8 × 12 = 96. Soma nova = 9 × 13 = 117. Número incluído = 117 − 96 = 21."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "A média aritmética de 10 números é 18. Retirando-se 2 desses números, cuja soma é 40, a média aritmética dos números restantes passa a ser",
+   "resolucao": "Soma dos 10 = 10 × 18 = 180. Sem os dois: 180 − 40 = 140. Média dos 8 restantes = 140 ÷ 8 = 17,5.",
+   "topico": "Média e média ponderada",
+   "conceito": "Média com inclusão ou exclusão: volte à SOMA (média × quantidade), ajuste a soma e divida pela nova quantidade.",
+   "alternativas": {
+    "A": "14.",
+    "B": "16.",
+    "C": "17,5.",
+    "D": "18.",
+    "E": "20."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Tirou a soma, mas continuou dividindo por 10.",
+    "B": "Estimou \"a média cai 2\"; é preciso refazer soma ÷ quantidade.",
+    "C": "Certa: Soma dos 10 = 10 × 18 = 180. Sem os dois: 180 − 40 = 140. Média dos 8 restantes = 140 ÷ 8 = 17,5.",
+    "D": "Achou que a média não muda.",
+    "E": "Dividiu por 7: restam 8 números."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Os valores 4, 8, 6, 10 e 12 formam uma amostra. A variância amostral desses dados é",
+   "resolucao": "Média = 40 ÷ 5 = 8. Desvios: −4, 0, −2, 2, 4 → quadrados 16, 0, 4, 4, 16 → soma 40. Amostral: 40 ÷ (5 − 1) = 10.",
+   "topico": "Variância e desvio padrão",
+   "conceito": "Amostra: divida a soma dos quadrados dos desvios por n − 1. População: por n. A banca diz qual quer.",
+   "alternativas": {
+    "A": "2,4.",
+    "B": "8.",
+    "C": "10.",
+    "D": "36.",
+    "E": "40."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Calculou o desvio médio.",
+    "B": "Dividiu por n = 5 (essa é a populacional); na amostral divide-se por n − 1.",
+    "C": "Certa: Média = 40 ÷ 5 = 8. Desvios: −4, 0, −2, 2, 4 → quadrados 16, 0, 4, 4, 16 → soma 40. Amostral: 40 ÷ (5 − 1) = 10.",
+    "D": "Somou os desvios em módulo (12) e elevou a soma ao quadrado.",
+    "E": "Somou os quadrados dos desvios e não dividiu."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "O desvio padrão populacional dos valores 2, 4, 4, 4, 5, 5, 7 e 9 é",
+   "resolucao": "Média = 40 ÷ 8 = 5. Quadrados dos desvios: 9, 1, 1, 1, 0, 0, 4, 16 → soma 32. Variância = 32 ÷ 8 = 4. Desvio padrão = √4 = 2.",
+   "topico": "Variância e desvio padrão",
+   "conceito": "Desvio padrão = raiz quadrada da variância; fica na mesma unidade dos dados.",
+   "alternativas": {
+    "A": "2.",
+    "B": "4.",
+    "C": "5.",
+    "D": "7.",
+    "E": "32."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Média = 40 ÷ 8 = 5. Quadrados dos desvios: 9, 1, 1, 1, 0, 0, 4, 16 → soma 32. Variância = 32 ÷ 8 = 4. Desvio padrão = √4 = 2.",
+    "B": "Essa é a variância; o desvio padrão é a raiz dela.",
+    "C": "Essa é a média.",
+    "D": "Essa é a amplitude (9 − 2).",
+    "E": "Essa é a soma dos quadrados dos desvios."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "A mediana do conjunto 12, 7, 15, 9, 20, 7, 11 e 18 é",
+   "resolucao": "Em ordem: 7, 7, 9, 11, 12, 15, 18 e 20. São 8 valores: a mediana é a média do 4º e do 5º: (11 + 12) ÷ 2 = 11,5.",
+   "topico": "Mediana e moda",
+   "conceito": "Mediana: primeiro ORDENE. n ímpar: o valor do meio; n par: a média dos dois centrais.",
+   "alternativas": {
+    "A": "7.",
+    "B": "11.",
+    "C": "11,5.",
+    "D": "12.",
+    "E": "12,375."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Essa é a moda.",
+    "B": "Usou só o 4º valor; com n par, é a média dos dois centrais.",
+    "C": "Certa: Em ordem: 7, 7, 9, 11, 12, 15, 18 e 20. São 8 valores: a mediana é a média do 4º e do 5º: (11 + 12) ÷ 2 = 11,5.",
+    "D": "Usou só o 5º valor; com n par, é a média dos dois centrais.",
+    "E": "Essa é a média."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Em um concurso, a nota final é (G + 2E) ÷ 3, em que G é a nota de Conhecimentos Gerais e E a de Conhecimentos Específicos, ambas de 0 a 10. Para ser aprovado, a nota final deve ser no mínimo 6,0. Um candidato que tirou 4,8 em Gerais precisa tirar, no mínimo, em Específicos,",
+   "resolucao": "(4,8 + 2E) ÷ 3 ≥ 6 → 4,8 + 2E ≥ 18 → 2E ≥ 13,2 → E ≥ 6,6.",
+   "topico": "Média e média ponderada",
+   "conceito": "Média ponderada com nota mínima: multiplique a média pela soma dos pesos para achar a soma ponderada necessária.",
+   "alternativas": {
+    "A": "0,6.",
+    "B": "4,4.",
+    "C": "6.",
+    "D": "6,6.",
+    "E": "7,2."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Usou 6 como soma ponderada; é preciso multiplicar a média 6 pela soma dos pesos (3).",
+    "B": "Dividiu por 3 duas vezes.",
+    "C": "Achou que bastaria 6,0 em Específicos.",
+    "D": "Certa: (4,8 + 2E) ÷ 3 ≥ 6 → 4,8 + 2E ≥ 18 → 2E ≥ 13,2 → E ≥ 6,6.",
+    "E": "Usou média simples (G + E) ÷ 2."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um comerciante comprou 30 kg de um produto a R$ 4,00 o kg, 50 kg a R$ 6,00 o kg e 20 kg a R$ 11,00 o kg. O preço médio pago por kg foi de",
+   "resolucao": "Gasto total = 30 × 4 + 50 × 6 + 20 × 11 = 120 + 300 + 220 = R$ 640,00. Total de kg = 100. Preço médio = 640 ÷ 100 = R$ 6,40.",
+   "topico": "Média e média ponderada",
+   "conceito": "Preço médio = gasto total ÷ quantidade total (média ponderada pelas quantidades).",
+   "alternativas": {
+    "A": "R$ 6,00.",
+    "B": "R$ 6,40.",
+    "C": "R$ 7,00.",
+    "D": "R$ 7,10.",
+    "E": "R$ 7,50."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Usou o preço da maior compra.",
+    "B": "Certa: Gasto total = 30 × 4 + 50 × 6 + 20 × 11 = 120 + 300 + 220 = R$ 640,00. Total de kg = 100. Preço médio = 640 ÷ 100 = R$ 6,40.",
+    "C": "Fez a média simples dos preços.",
+    "D": "Trocou as quantidades de R$ 4 e de R$ 11.",
+    "E": "Fez a média entre o menor e o maior preço."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Em uma pesquisa, 6 famílias declararam ter 2 pessoas; 10 famílias, 3 pessoas; 3 famílias, 4 pessoas; e 1 família, 5 pessoas. O número médio de pessoas por família é",
+   "resolucao": "Total de pessoas = 2 × 6 + 3 × 10 + 4 × 3 + 5 × 1 = 59. Total de famílias = 20. Média = 59 ÷ 20 = 2,95.",
+   "topico": "Média e média ponderada",
+   "conceito": "Média de tabela de frequência = Σ(valor × frequência) ÷ Σ(frequências). É uma média ponderada.",
+   "alternativas": {
+    "A": "2,95.",
+    "B": "3.",
+    "C": "3,5.",
+    "D": "5.",
+    "E": "14,75."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Total de pessoas = 2 × 6 + 3 × 10 + 4 × 3 + 5 × 1 = 59. Total de famílias = 20. Média = 59 ÷ 20 = 2,95.",
+    "B": "Essa é a moda (e a mediana).",
+    "C": "Fez a média dos valores 2, 3, 4 e 5, sem as frequências.",
+    "D": "Dividiu o total de famílias pelo número de linhas da tabela.",
+    "E": "Dividiu o total de pessoas pelo número de linhas, e não de famílias."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um conjunto de dados tem variância 9. Cada valor do conjunto é multiplicado por 2 e, em seguida, diminuído de 5. A variância do novo conjunto é",
+   "resolucao": "Subtrair 5 de todos não muda a dispersão. Multiplicar por 2 multiplica o desvio por 2 e a variância por 2² = 4: 9 × 4 = 36 (desvio padrão: 3 → 6).",
+   "topico": "Propriedades da média e do desvio",
+   "conceito": "Variância de (a·X + b) = a² · Var(X). O \"+ b\" some.",
+   "alternativas": {
+    "A": "9.",
+    "B": "13.",
+    "C": "18.",
+    "D": "31.",
+    "E": "36."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Achou que a variância não muda.",
+    "B": "Multiplicou por 2 e subtraiu 5; subtrair não muda a variância.",
+    "C": "Multiplicou a variância por 2; ela é multiplicada por 2² = 4.",
+    "D": "Multiplicou por 4 e subtraiu 5; subtrair não muda a variância.",
+    "E": "Certa: Subtrair 5 de todos não muda a dispersão. Multiplicar por 2 multiplica o desvio por 2 e a variância por 2² = 4: 9 × 4 = 36 (desvio padrão: 3 → 6)."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "A turma A, com 30 alunos, teve média 6,5 em uma prova; a turma B, com 20 alunos, teve média 8,0 na mesma prova. A média das duas turmas juntas é",
+   "resolucao": "Soma das notas: 30 × 6,5 + 20 × 8 = 195 + 160 = 355. Média geral = 355 ÷ 50 = 7,1.",
+   "topico": "Média e média ponderada",
+   "conceito": "Juntar grupos: média ponderada pelas quantidades (some as somas e divida pelo total).",
+   "alternativas": {
+    "A": "6,5.",
+    "B": "7,1.",
+    "C": "7,25.",
+    "D": "7,4.",
+    "E": "8."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Essa é a média da turma maior.",
+    "B": "Certa: Soma das notas: 30 × 6,5 + 20 × 8 = 195 + 160 = 355. Média geral = 355 ÷ 50 = 7,1.",
+    "C": "Fez a média simples das médias, sem pesar o tamanho das turmas.",
+    "D": "Trocou os pesos das turmas.",
+    "E": "Essa é a maior média."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Em uma tabela de frequências, o valor 1 aparece 2 vezes, o valor 3 aparece 6 vezes e o valor 5 aparece 2 vezes. A variância populacional desses dados é",
+   "resolucao": "Média = (1 × 2 + 3 × 6 + 5 × 2) ÷ 10 = 30 ÷ 10 = 3. Quadrados dos desvios × frequência: 4 × 2 + 0 × 6 + 4 × 2 = 16. Variância = 16 ÷ 10 = 1,6.",
+   "topico": "Variância e desvio padrão",
+   "conceito": "Variância de tabela: cada desvio ao quadrado conta tantas vezes quanto a sua frequência; divida pelo total de dados.",
+   "alternativas": {
+    "A": "0,8.",
+    "B": "1,6.",
+    "C": "3.",
+    "D": "10,6.",
+    "E": "16."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Calculou o desvio médio (média dos desvios em módulo).",
+    "B": "Certa: Média = (1 × 2 + 3 × 6 + 5 × 2) ÷ 10 = 30 ÷ 10 = 3. Quadrados dos desvios × frequência: 4 × 2 + 0 × 6 + 4 × 2 = 16. Variância = 16 ÷ 10 = 1,6.",
+    "C": "Essa é a média.",
+    "D": "Calculou a média dos quadrados (10,6) e esqueceu de subtrair o quadrado da média (9).",
+    "E": "Somou os quadrados dos desvios e não dividiu por 10."
+   },
+   "materia": "Probabilidade e Estatística",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "média mediana moda variância desvio padrão questões FCC",
+    "canais": []
+   }
+  }
+ ],
+ "fontes": [
+  "Edital Banestes 2026 (FCC), Anexo IV, Matemática/Raciocínio Lógico: \"medidas de tendência central (moda, mediana, média aritmética simples e ponderada) e de dispersão (desvio médio, amplitude, variância, desvio padrão)\"; nota final (G + 2E) ÷ 3 e aprovação com 6,00 conforme itens 11.2 e 11.3 do edital",
+  "Contas conferidas em Python com frações exatas (fractions.Fraction)"
+ ]
+}
