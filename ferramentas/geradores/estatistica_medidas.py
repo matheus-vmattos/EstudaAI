@@ -85,7 +85,7 @@ Q(T_PROP, 'Os salários dos funcionários de uma agência têm média de R$ 3.00
   dp * F(11, 10), [(dp * F(11, 10) + 200, 'Somou os R$ 200 ao desvio; somar uma constante não muda a dispersão.'), (dp, 'Achou que nada muda; multiplicar por 1,1 aumenta o desvio.'), (dp + 200, 'Somou R$ 200 e ignorou o reajuste.'), (dp * F(121, 100), 'Multiplicou por 1,1² (isso vale para a variância).'),
                    (dp * F(1, 10), 'Calculou só os 10% do desvio.')],
   'Multiplicar todos por 1,1 multiplica o desvio por 1,1: 400 × 1,1 = 440. Somar R$ 200 a todos desloca os dados, mas não muda a dispersão. Novo desvio = R$ 440,00 (a média vira 3.000 × 1,1 + 200 = R$ 3.500,00).',
-  'Somar k: a média soma k e o desvio não muda. Multiplicar por k: média e desvio × k; variância × k².', brl)
+  'Somar k: a média soma k e o desvio não muda. Multiplicar por k: média × k, desvio × |k| (desvio nunca é negativo) e variância × k².', brl)
 # 8) propriedade: variância após 2x − 5
 Q(T_PROP, 'Um conjunto de dados tem variância 9. Cada valor do conjunto é multiplicado por 2 e, em seguida, diminuído de 5. A variância do novo conjunto é',
   36, [(18, 'Multiplicou a variância por 2; ela é multiplicada por 2² = 4.'), (13, 'Multiplicou por 2 e subtraiu 5; subtrair não muda a variância.'), (31, 'Multiplicou por 4 e subtraiu 5; subtrair não muda a variância.'), (9, 'Achou que a variância não muda.'), (36 + 25, 'Somou (−5)² = 25; uma constante somada ou subtraída não entra na variância.')],

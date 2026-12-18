@@ -34,7 +34,7 @@
    "enunciado": "Os salários dos funcionários de uma agência têm média de R$ 3.000,00 e desvio padrão de R$ 400,00. Todos os salários serão reajustados em 10% e, depois, acrescidos de R$ 200,00. O novo desvio padrão dos salários será",
    "resolucao": "Multiplicar todos por 1,1 multiplica o desvio por 1,1: 400 × 1,1 = 440. Somar R$ 200 a todos desloca os dados, mas não muda a dispersão. Novo desvio = R$ 440,00 (a média vira 3.000 × 1,1 + 200 = R$ 3.500,00).",
    "topico": "Propriedades da média e do desvio",
-   "conceito": "Somar k: a média soma k e o desvio não muda. Multiplicar por k: média e desvio × k; variância × k².",
+   "conceito": "Somar k: a média soma k e o desvio não muda. Multiplicar por k: média × k, desvio × |k| (desvio nunca é negativo) e variância × k².",
    "alternativas": {
     "A": "R$ 40,00.",
     "B": "R$ 400,00.",
