@@ -872,6 +872,14 @@
       "descricao": "Média (inclusão e exclusão, grupos, tabela), média ponderada, mediana (n par, tabela, valor desconhecido), moda, variância populacional e amostral, desvio padrão e o efeito de somar ou multiplicar todos os dados.",
       "arquivo": "banestes-estatistica-medidas.json",
       "data": "2026-12-18"
+    },
+    {
+      "id": "banestes-mrl-completo-v1",
+      "tipo": "simulado",
+      "titulo": "Matemática e Raciocínio Lógico: simulado completo do edital (30 questões)",
+      "descricao": "Cobre cada item do edital de Matemática/RL: associação lógica, sequências, orientação espacial e temporal, raciocínio verbal, negação e equivalência, verdade/mentira, expressões e potências, MMC/MDC, frações, divisão proporcional, regra de três, porcentagem, desvio médio, gráfico de setores e contagem.",
+      "arquivo": "banestes-mrl-completo.json",
+      "data": "2026-12-20"
     }
   ]
 }

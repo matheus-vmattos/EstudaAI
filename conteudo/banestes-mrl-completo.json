@@ -1,0 +1,821 @@
+{
+ "tema": "Matemática e Raciocínio Lógico: simulado completo do edital (30 questões)",
+ "banca": "FCC",
+ "materia": "Matemática e Raciocínio Lógico",
+ "questoes": [
+  {
+   "enunciado": "Uma pessoa gastou 1/3 do salário com aluguel e 1/4 do que restou com alimentação, sobrando R$ 1.500,00. O salário dessa pessoa é de",
+   "resolucao": "Após o aluguel restam 2/3 do salário. A alimentação leva 1/4 disso: sobram 3/4 de 2/3 = 1/2 do salário. 1/2 × S = 1.500 → S = R$ 3.000,00.",
+   "topico": "Frações",
+   "conceito": "Fração \"do que restou\": multiplique as frações que sobram em cada etapa (2/3 × 3/4).",
+   "alternativas": {
+    "A": "R$ 2.000,00.",
+    "B": "R$ 3.000,00.",
+    "C": "R$ 3.600,00.",
+    "D": "R$ 4.500,00.",
+    "E": "R$ 6.000,00."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Desfez só a alimentação.",
+    "B": "Certa: Após o aluguel restam 2/3 do salário. A alimentação leva 1/4 disso: sobram 3/4 de 2/3 = 1/2 do salário. 1/2 × S = 1.500 → S = R$ 3.000,00.",
+    "C": "Calculou 1/4 do salário inteiro; é 1/4 do que RESTOU.",
+    "D": "Tratou a sobra como 1/3 do salário.",
+    "E": "Tratou a sobra como 1/4 do salário."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Frações questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Em um gráfico de setores que representa a preferência de 600 clientes, o setor \"Pix\" corresponde a um ângulo central de 144°. O número de clientes que preferem o Pix é",
+   "resolucao": "O círculo todo (360°) são os 600 clientes. 144 ÷ 360 = 0,4 = 40%. 40% de 600 = 240 clientes.",
+   "topico": "Estatística e gráficos",
+   "conceito": "Gráfico de setores: ângulo ÷ 360° = fração do total.",
+   "alternativas": {
+    "A": "40.",
+    "B": "86,4.",
+    "C": "144.",
+    "D": "240.",
+    "E": "360."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Respondeu a porcentagem (40%), não o número de clientes.",
+    "B": "Tratou 144° como 14,4%.",
+    "C": "Respondeu o ângulo, não o número de clientes.",
+    "D": "Certa: O círculo todo (360°) são os 600 clientes. 144 ÷ 360 = 0,4 = 40%. 40% de 600 = 240 clientes.",
+    "E": "Esses são os clientes que NÃO preferem o Pix."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Estatística e gráficos questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Uma pessoa está de frente para o norte. Ela gira 90° para a direita, depois 180° e, por fim, 90° para a esquerda. Ao final, ela está de frente para o",
+   "resolucao": "Norte → (90° à direita) leste → (180°) oeste → (90° à esquerda) sul.",
+   "topico": "Orientação espacial e temporal",
+   "conceito": "Giros: faça passo a passo, desenhando a rosa dos ventos. Direita = sentido horário (N → L → S → O).",
+   "alternativas": {
+    "A": "norte.",
+    "B": "leste.",
+    "C": "oeste.",
+    "D": "nordeste.",
+    "E": "sul."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Os giros não se anulam: 90° à direita, 180° e 90° à esquerda dão, no total, 180°.",
+    "B": "Esqueceu o giro de 180°.",
+    "C": "Parou antes do último giro.",
+    "D": "Nenhum giro foi de 45°.",
+    "E": "Certa: Norte → (90° à direita) leste → (180°) oeste → (90° à esquerda) sul."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Orientação espacial e temporal questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "A palavra ESTUDO é escrita repetidamente, sem espaços: ESTUDOESTUDOESTUDO… A 200ª letra escrita é",
+   "resolucao": "O ciclo tem 6 letras. 200 = 6 × 33 + 2: depois de 33 palavras completas (198 letras), a 200ª é a 2ª letra do ciclo: S.",
+   "topico": "Raciocínio sequencial",
+   "conceito": "Termo distante num ciclo: divida a posição pelo tamanho do ciclo; o RESTO diz a posição dentro do ciclo (resto 0 = última).",
+   "alternativas": {
+    "A": "S",
+    "B": "E",
+    "C": "T",
+    "D": "O",
+    "E": "U"
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: O ciclo tem 6 letras. 200 = 6 × 33 + 2: depois de 33 palavras completas (198 letras), a 200ª é a 2ª letra do ciclo: S.",
+    "B": "Contou o resto 2 como se a letra fosse a 1ª do ciclo.",
+    "C": "Contou uma posição a mais.",
+    "D": "Achou que 200 fecha um ciclo; 200 = 6 × 33 + 2.",
+    "E": "Dividiu 200 por 5 em vez de 6."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Raciocínio sequencial questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "O valor da expressão (−2)⁴ − 2⁴ + 3 × 2² − 18 ÷ 3² é",
+   "resolucao": "(−2)⁴ = 16; 2⁴ = 16; 3 × 2² = 3 × 4 = 12; 18 ÷ 3² = 18 ÷ 9 = 2. Total: 16 − 16 + 12 − 2 = 10.",
+   "topico": "Inteiros, racionais e potenciação",
+   "conceito": "Ordem: potência → multiplicação e divisão → soma e subtração. (−2)⁴ = +16, mas −2⁴ = −16.",
+   "alternativas": {
+    "A": "−24.",
+    "B": "−22.",
+    "C": "10.",
+    "D": "34.",
+    "E": "42."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Fez (18 ÷ 3)²; a potência vem antes da divisão: 3² = 9.",
+    "B": "Tratou (−2)⁴ como −16; expoente par com o sinal dentro dos parênteses dá positivo.",
+    "C": "Certa: (−2)⁴ = 16; 2⁴ = 16; 3 × 2² = 3 × 4 = 12; 18 ÷ 3² = 18 ÷ 9 = 2. Total: 16 − 16 + 12 − 2 = 10.",
+    "D": "Fez (3 × 2)²; a potência vale só para o 2.",
+    "E": "Tratou −2⁴ como +16; sem parênteses, o sinal fica fora: −2⁴ = −16."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Inteiros, racionais e potenciação questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Após um desconto de 15%, um produto passou a custar R$ 340,00. O preço antes do desconto era de",
+   "resolucao": "Com 15% de desconto, paga-se 85% do preço: 0,85 × P = 340 → P = 340 ÷ 0,85 = R$ 400,00.",
+   "topico": "Porcentagem, acréscimos e descontos",
+   "conceito": "Voltar ao preço original: divida pelo fator (0,85), nunca some a porcentagem ao preço novo.",
+   "alternativas": {
+    "A": "R$ 289,00.",
+    "B": "R$ 355,00.",
+    "C": "R$ 391,00.",
+    "D": "R$ 400,00.",
+    "E": "R$ 425,00."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Aplicou outro desconto de 15%.",
+    "B": "Somou 15 reais.",
+    "C": "Somou 15% ao preço com desconto; os 15% foram sobre o preço ANTIGO.",
+    "D": "Certa: Com 15% de desconto, paga-se 85% do preço: 0,85 × P = 340 → P = 340 ÷ 0,85 = R$ 400,00.",
+    "E": "Usou 20% em vez de 15%."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Porcentagem, acréscimos e descontos questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Considerando o alfabeto oficial de 26 letras, a letra que continua a sequência A, D, H, M, … é",
+   "resolucao": "De A para D pula 3; de D para H, 4; de H para M, 5. O próximo salto é 6: M (13ª) + 6 = S (19ª).",
+   "topico": "Raciocínio sequencial",
+   "conceito": "Sequência de letras: numere as letras (A = 1…) e procure o padrão nos saltos, como numa sequência numérica.",
+   "alternativas": {
+    "A": "Q",
+    "B": "S",
+    "C": "R",
+    "D": "T",
+    "E": "P"
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Somou 4 de novo; os saltos aumentam (3, 4, 5, 6).",
+    "B": "Certa: De A para D pula 3; de D para H, 4; de H para M, 5. O próximo salto é 6: M (13ª) + 6 = S (19ª).",
+    "C": "Somou 5 de novo; o próximo salto é 6.",
+    "D": "Somou 7.",
+    "E": "Somou 3."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Raciocínio sequencial questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "A negação da afirmação \"Se a taxa sobe, então o crédito fica mais caro\" é",
+   "resolucao": "O condicional \"se A, então B\" só é falso quando A acontece e B não. Por isso, a negação é \"A e não B\": a taxa sobe e o crédito não fica mais caro.",
+   "topico": "Negação, equivalência e dedução",
+   "conceito": "Negação do \"se A, então B\": \"A e não B\" (mantém a primeira, nega a segunda, troca por \"e\").",
+   "alternativas": {
+    "A": "A taxa sobe e o crédito não fica mais caro.",
+    "B": "Se a taxa não sobe, então o crédito não fica mais caro.",
+    "C": "A taxa não sobe e o crédito fica mais caro.",
+    "D": "Se o crédito não fica mais caro, então a taxa não sobe.",
+    "E": "A taxa não sobe ou o crédito não fica mais caro."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: O condicional \"se A, então B\" só é falso quando A acontece e B não. Por isso, a negação é \"A e não B\": a taxa sobe e o crédito não fica mais caro.",
+    "B": "Negou as duas partes e manteve o \"se… então\"; a negação do condicional não é outro condicional.",
+    "C": "Negou a parte errada: mantém-se a primeira e nega-se a segunda.",
+    "D": "Essa é uma EQUIVALENTE da original (contrapositiva), não a negação.",
+    "E": "Negou as duas partes e usou \"ou\"; a negação é \"A e não B\"."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Negação, equivalência e dedução questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Davi, Elisa e Gustavo trabalham em uma agência: um é caixa, outro é gerente e outro é analista, e cada um mora em uma cidade diferente: Serra, Vila Velha ou Cariacica. Sabe-se que: Davi não é gerente e não mora na Serra; quem mora em Vila Velha é o analista; Elisa mora em Cariacica; Gustavo não é analista; o gerente não mora na Serra. É correto afirmar que",
+   "resolucao": "Elisa mora em Cariacica. Davi não mora na Serra, então mora em Vila Velha e, por isso, é o analista. Sobra a Serra para Gustavo. O gerente não mora na Serra, então o gerente é Elisa e Gustavo é o caixa.",
+   "topico": "Associação lógica",
+   "conceito": "Associação: comece pela pista que fixa alguém de vez (Elisa em Cariacica) e use as negações para eliminar casas numa tabela pessoa × cargo × cidade.",
+   "alternativas": {
+    "A": "Davi é caixa e mora em Vila Velha.",
+    "B": "Elisa é analista e mora em Cariacica.",
+    "C": "Gustavo é gerente e mora na Serra.",
+    "D": "Davi é analista e mora na Serra.",
+    "E": "Gustavo é caixa e mora na Serra."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Quem mora em Vila Velha é o analista, então Davi (de Vila Velha) é analista.",
+    "B": "O analista mora em Vila Velha, não em Cariacica.",
+    "C": "O gerente não mora na Serra.",
+    "D": "Davi não mora na Serra.",
+    "E": "Certa: Elisa mora em Cariacica. Davi não mora na Serra, então mora em Vila Velha e, por isso, é o analista. Sobra a Serra para Gustavo. O gerente não mora na Serra, então o gerente é Elisa e Gustavo é o caixa."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Associação lógica questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Uma participação nos lucros de R$ 45.000,00 será dividida entre três agências em partes diretamente proporcionais ao número de funcionários de cada uma: 8, 10 e 18. A agência com 10 funcionários receberá",
+   "resolucao": "Total de funcionários: 8 + 10 + 18 = 36. Cada funcionário vale 45.000 ÷ 36 = R$ 1.250,00. A agência com 10: 10 × 1.250 = R$ 12.500,00.",
+   "topico": "Razões e divisão proporcional",
+   "conceito": "Divisão diretamente proporcional: some os pesos, ache o valor de 1 parte e multiplique.",
+   "alternativas": {
+    "A": "R$ 4.500,00.",
+    "B": "R$ 10.000,00.",
+    "C": "R$ 12.500,00.",
+    "D": "R$ 15.000,00.",
+    "E": "R$ 22.500,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Dividiu o total por 10.",
+    "B": "Essa é a parte da agência com 8 funcionários.",
+    "C": "Certa: Total de funcionários: 8 + 10 + 18 = 36. Cada funcionário vale 45.000 ÷ 36 = R$ 1.250,00. A agência com 10: 10 × 1.250 = R$ 12.500,00.",
+    "D": "Dividiu em partes iguais.",
+    "E": "Essa é a parte da agência com 18 funcionários."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Razões e divisão proporcional questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Uma torneira enche um tanque em 6 horas, e outra, em 3 horas. Abertas juntas, as duas enchem o tanque em",
+   "resolucao": "Em 1 hora, a 1ª enche 1/6 e a 2ª, 1/3 = 2/6. Juntas: 3/6 = 1/2 do tanque por hora → o tanque todo em 2 horas.",
+   "topico": "Frações",
+   "conceito": "Trabalho conjunto: some as frações feitas por hora (1/6 + 1/3) e inverta o resultado.",
+   "alternativas": {
+    "A": "1 h 30 min.",
+    "B": "2 h.",
+    "C": "3 h.",
+    "D": "4 h 30 min.",
+    "E": "9 h."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Dividiu o tempo da mais rápida por 2.",
+    "B": "Certa: Em 1 hora, a 1ª enche 1/6 e a 2ª, 1/3 = 2/6. Juntas: 3/6 = 1/2 do tanque por hora → o tanque todo em 2 horas.",
+    "C": "Esse é o tempo da torneira mais rápida sozinha; juntas, enchem mais rápido.",
+    "D": "Fez a média dos tempos.",
+    "E": "Somou os tempos."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Frações questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Oito caixas, trabalhando no mesmo ritmo, atendem uma fila em 45 minutos. Com 6 caixas, nesse mesmo ritmo, a mesma fila seria atendida em",
+   "resolucao": "Grandezas inversas: 8 × 45 = 6 × t → t = 360 ÷ 6 = 60 minutos.",
+   "topico": "Regra de três",
+   "conceito": "Regra de três inversa: quando uma grandeza cresce e a outra diminui, multiplique em linha (8 × 45 = 6 × t).",
+   "alternativas": {
+    "A": "33 min 45 s.",
+    "B": "45 min.",
+    "C": "56 min 15 s.",
+    "D": "60 min.",
+    "E": "90 min."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Fez regra de três direta; menos caixas levam MAIS tempo (inversa).",
+    "B": "Achou que o tempo não muda.",
+    "C": "Somou 25% ao tempo porque tirou 25% dos caixas; o certo é multiplicar por 8/6.",
+    "D": "Certa: Grandezas inversas: 8 × 45 = 6 × t → t = 360 ÷ 6 = 60 minutos.",
+    "E": "Dobrou o tempo."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Regra de três questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "O desvio médio do conjunto de dados 2, 4, 6, 8 e 10 é",
+   "resolucao": "Média = 30 ÷ 5 = 6. Desvios em módulo: 4, 2, 0, 2, 4 → soma 12. Desvio médio = 12 ÷ 5 = 2,4.",
+   "topico": "Estatística e gráficos",
+   "conceito": "Desvio médio = média dos desvios em MÓDULO em relação à média (sem elevar ao quadrado).",
+   "alternativas": {
+    "A": "0.",
+    "B": "2,4.",
+    "C": "6.",
+    "D": "8.",
+    "E": "12."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Somou os desvios com sinal; eles sempre se anulam. O desvio médio usa os valores em módulo.",
+    "B": "Certa: Média = 30 ÷ 5 = 6. Desvios em módulo: 4, 2, 0, 2, 4 → soma 12. Desvio médio = 12 ÷ 5 = 2,4.",
+    "C": "Essa é a média.",
+    "D": "Essa é a amplitude (e também a variância populacional).",
+    "E": "Somou os desvios em módulo e não dividiu por 5."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Estatística e gráficos questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Uma comissão de 3 pessoas será escolhida entre 5 gerentes e 4 analistas. O número de comissões com pelo menos 2 gerentes é",
+   "resolucao": "Exatamente 2 gerentes: C(5,2) × C(4,1) = 10 × 4 = 40. Três gerentes: C(5,3) = 10. Pelo menos 2: 40 + 10 = 50.",
+   "topico": "Contagem",
+   "conceito": "Combinação (a ordem não importa: comissão). \"Pelo menos\": separe em casos e SOME (princípio aditivo).",
+   "alternativas": {
+    "A": "10.",
+    "B": "40.",
+    "C": "50.",
+    "D": "84.",
+    "E": "400."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Contou só as comissões com 3 gerentes.",
+    "B": "Contou só as comissões com exatamente 2 gerentes; \"pelo menos 2\" inclui as de 3.",
+    "C": "Certa: Exatamente 2 gerentes: C(5,2) × C(4,1) = 10 × 4 = 40. Três gerentes: C(5,3) = 10. Pelo menos 2: 40 + 10 = 50.",
+    "D": "Contou todas as comissões, sem a restrição.",
+    "E": "Multiplicou os dois casos; casos alternativos (OU) se somam."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Contagem questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "A negação da afirmação \"Todo cliente é atendido no mesmo dia\" é",
+   "resolucao": "Negar \"todo A é B\" é mostrar um contraexemplo: \"algum A não é B\".",
+   "topico": "Negação, equivalência e dedução",
+   "conceito": "Negação de quantificador: todo ↔ algum… não; nenhum ↔ algum.",
+   "alternativas": {
+    "A": "Algum cliente não é atendido no mesmo dia.",
+    "B": "Nenhum cliente é atendido no mesmo dia.",
+    "C": "Todo cliente não é atendido no mesmo dia.",
+    "D": "Algum cliente é atendido no mesmo dia.",
+    "E": "Nenhum cliente deixa de ser atendido no mesmo dia."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Negar \"todo A é B\" é mostrar um contraexemplo: \"algum A não é B\".",
+    "B": "Esse é o contrário extremo, não a negação: basta UM não ser atendido para a frase original ser falsa.",
+    "C": "Equivale a \"nenhum\"; não é a negação de \"todo\".",
+    "D": "Isso pode ser verdade junto com a original; não a nega.",
+    "E": "Isso diz o mesmo que a original."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Negação, equivalência e dedução questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um prêmio de R$ 6.600,00 será dividido entre dois funcionários em partes inversamente proporcionais ao número de faltas de cada um no ano: 3 e 8. O funcionário com 3 faltas receberá",
+   "resolucao": "Inversamente a 3 e 8 = diretamente a 1/3 e 1/8, ou seja, a 8 e 3. Partes: 8 + 3 = 11 → 6.600 ÷ 11 = 600. Quem tem 3 faltas recebe 8 × 600 = R$ 4.800,00.",
+   "topico": "Razões e divisão proporcional",
+   "conceito": "Inversamente proporcional: inverta os números (1/3 e 1/8) ou troque-os de lugar, e divida como diretamente proporcional.",
+   "alternativas": {
+    "A": "R$ 1.800,00.",
+    "B": "R$ 2.475,00.",
+    "C": "R$ 3.300,00.",
+    "D": "R$ 3.960,00.",
+    "E": "R$ 4.800,00."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Fez a divisão DIRETAMENTE proporcional às faltas.",
+    "B": "Multiplicou o total pela razão 3/8.",
+    "C": "Dividiu em partes iguais.",
+    "D": "Dividiu pela diferença das faltas (5).",
+    "E": "Certa: Inversamente a 3 e 8 = diretamente a 1/3 e 1/8, ou seja, a 8 e 3. Partes: 8 + 3 = 11 → 6.600 ÷ 11 = 600. Quem tem 3 faltas recebe 8 × 600 = R$ 4.800,00."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Razões e divisão proporcional questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "O preço de um produto aumentou 20% e, em seguida, o novo preço sofreu um desconto de 20%. Em relação ao preço inicial, o preço final",
+   "resolucao": "Fatores: 1,20 × 0,80 = 0,96 → o preço final é 96% do inicial: diminuiu 4%.",
+   "topico": "Porcentagem, acréscimos e descontos",
+   "conceito": "Acréscimos e descontos sucessivos: multiplique os fatores (1 + i) e (1 − d); nunca some ou subtraia as taxas.",
+   "alternativas": {
+    "A": "não se alterou.",
+    "B": "diminuiu 4%.",
+    "C": "aumentou 4%.",
+    "D": "diminuiu 2%.",
+    "E": "diminuiu 20%."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Os 20% do desconto incidem sobre um valor MAIOR, então tiram mais do que o aumento pôs.",
+    "B": "Certa: Fatores: 1,20 × 0,80 = 0,96 → o preço final é 96% do inicial: diminuiu 4%.",
+    "C": "Errou o sinal: 1,2 × 0,8 = 0,96.",
+    "D": "Errou a conta: 1,2 × 0,8 = 0,96, queda de 4%.",
+    "E": "Considerou só o desconto."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Porcentagem, acréscimos e descontos questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Cinco clientes, Paulo, Quésia, Rita, Sílvio e Tânia, estão em uma fila. Sabe-se que: Rita está imediatamente atrás de Paulo; Tânia é a primeira da fila; Quésia não é a última; Sílvio está à frente de Quésia. O terceiro da fila é",
+   "resolucao": "Tânia é a 1ª. A dupla Paulo-Rita (nessa ordem) pode ficar em 2º-3º, 3º-4º ou 4º-5º. Nas duas primeiras, Quésia e Sílvio ficam com uma posição que inclui a 5ª, e como Sílvio vem antes, Quésia seria a última: proibido. Logo Paulo-Rita = 4º-5º, Sílvio = 2º e Quésia = 3º.",
+   "topico": "Associação lógica",
+   "conceito": "Fila com blocos (\"imediatamente atrás\"): trate a dupla como um bloco e teste as poucas posições possíveis dele.",
+   "alternativas": {
+    "A": "Paulo.",
+    "B": "Rita.",
+    "C": "Sílvio.",
+    "D": "Quésia.",
+    "E": "Tânia."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Se Paulo fosse o 3º, Rita seria a 4ª e Quésia e Sílvio ficariam com 2º e 5º: Quésia seria a última, o que é proibido.",
+    "B": "Rita só pode ficar logo atrás de Paulo; testando as posições, a dupla Paulo-Rita só cabe em 4º-5º.",
+    "C": "Sílvio é o 2º: ele precisa estar à frente de Quésia, que ocupa o 3º.",
+    "D": "Certa: Tânia é a 1ª. A dupla Paulo-Rita (nessa ordem) pode ficar em 2º-3º, 3º-4º ou 4º-5º. Nas duas primeiras, Quésia e Sílvio ficam com uma posição que inclui a 5ª, e como Sílvio vem antes, Quésia seria a última: proibido. Logo Paulo-Rita = 4º-5º, Sílvio = 2º e Quésia = 3º.",
+    "E": "Tânia é a primeira."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Associação lógica questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "O valor de 0,25 × 1,2 + 3/5 ÷ 0,3 é",
+   "resolucao": "0,25 × 1,2 = 0,3. 3/5 ÷ 0,3 = 0,6 ÷ 0,3 = 2. Soma: 0,3 + 2 = 2,3.",
+   "topico": "Inteiros, racionais e potenciação",
+   "conceito": "Com decimais e frações, troque tudo para o mesmo formato (3/5 = 0,6) e respeite a ordem: × e ÷ antes de + e −.",
+   "alternativas": {
+    "A": "0,48.",
+    "B": "1,5.",
+    "C": "2,3.",
+    "D": "3.",
+    "E": "5."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Multiplicou 3/5 por 0,3 em vez de dividir.",
+    "B": "Multiplicou 0,25 pela soma (ignorou a ordem).",
+    "C": "Certa: 0,25 × 1,2 = 0,3. 3/5 ÷ 0,3 = 0,6 ÷ 0,3 = 2. Soma: 0,3 + 2 = 2,3.",
+    "D": "Somou antes de dividir (ignorou a ordem das operações).",
+    "E": "Errou a vírgula: 0,25 × 1,2 = 0,3, não 3."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Inteiros, racionais e potenciação questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Uma afirmação equivalente a \"Se Paulo estuda, então é aprovado\" é",
+   "resolucao": "Duas equivalentes do \"se A, então B\": a contrapositiva \"se não B, então não A\" e \"não A ou B\". Aqui: \"Paulo não estuda ou é aprovado\".",
+   "topico": "Negação, equivalência e dedução",
+   "conceito": "Equivalências do \"se A, então B\": (1) se não B, então não A; (2) não A ou B. A recíproca (se B, então A) NÃO é equivalente.",
+   "alternativas": {
+    "A": "Se Paulo é aprovado, então estuda.",
+    "B": "Se Paulo não estuda, então não é aprovado.",
+    "C": "Paulo estuda e é aprovado.",
+    "D": "Paulo estuda ou não é aprovado.",
+    "E": "Paulo não estuda ou é aprovado."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Essa é a recíproca: inverter a ordem muda o sentido.",
+    "B": "Essa é a inversa: negar as duas partes sem inverter muda o sentido.",
+    "C": "O condicional não afirma que Paulo estuda.",
+    "D": "Negou a parte errada.",
+    "E": "Certa: Duas equivalentes do \"se A, então B\": a contrapositiva \"se não B, então não A\" e \"não A ou B\". Aqui: \"Paulo não estuda ou é aprovado\"."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Negação, equivalência e dedução questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "De quantas maneiras 5 pessoas podem se sentar em 5 cadeiras enfileiradas, se duas delas, Ana e Beto, devem ficar juntas?",
+   "resolucao": "Trate Ana e Beto como um bloco: são 4 \"elementos\" → 4! = 24 filas. Dentro do bloco, eles podem trocar: × 2. Total: 48.",
+   "topico": "Contagem",
+   "conceito": "Elementos juntos: amarre-os num bloco, permute os blocos e multiplique pelas permutações dentro do bloco.",
+   "alternativas": {
+    "A": "10.",
+    "B": "24.",
+    "C": "48.",
+    "D": "72.",
+    "E": "120."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Usou combinação de 5 tomados 2 a 2.",
+    "B": "Esqueceu que Ana e Beto podem trocar de lugar entre si (× 2).",
+    "C": "Certa: Trate Ana e Beto como um bloco: são 4 \"elementos\" → 4! = 24 filas. Dentro do bloco, eles podem trocar: × 2. Total: 48.",
+    "D": "Essas são as maneiras em que eles ficam SEPARADOS.",
+    "E": "Ignorou a restrição."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Contagem questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Na sequência 4, 7, 13, 25, 49, …, o próximo termo é",
+   "resolucao": "Cada termo é o anterior × 2 − 1: 4 → 7 → 13 → 25 → 49 → 97 (as diferenças 3, 6, 12, 24 dobram, e a próxima é 48).",
+   "topico": "Raciocínio sequencial",
+   "conceito": "Sequência numérica: olhe as diferenças; se elas não forem constantes, veja se elas mesmas formam um padrão (aqui, dobram).",
+   "alternativas": {
+    "A": "73.",
+    "B": "95.",
+    "C": "97.",
+    "D": "98.",
+    "E": "99."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Repetiu a última diferença (24); as diferenças dobram.",
+    "B": "Dobrou e tirou 3.",
+    "C": "Certa: Cada termo é o anterior × 2 − 1: 4 → 7 → 13 → 25 → 49 → 97 (as diferenças 3, 6, 12, 24 dobram, e a próxima é 48).",
+    "D": "Só dobrou o termo; a regra é dobrar e tirar 1.",
+    "E": "Dobrou e somou 1; a regra é dobrar e tirar 1."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Raciocínio sequencial questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Dois rolos de fita, com 84 m e 120 m, serão cortados em pedaços de mesmo comprimento, o maior possível, sem sobras. O número total de pedaços será",
+   "resolucao": "MDC(84, 120) = 12 m por pedaço. 84 ÷ 12 = 7 e 120 ÷ 12 = 10: total de 17 pedaços.",
+   "topico": "Múltiplos e divisores",
+   "conceito": "MDC: o maior tamanho que divide tudo sem sobra. Depois, divida cada total por ele e some.",
+   "alternativas": {
+    "A": "7.",
+    "B": "10.",
+    "C": "12.",
+    "D": "17.",
+    "E": "34."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Contou só os pedaços do rolo de 84 m.",
+    "B": "Contou só os pedaços do rolo de 120 m.",
+    "C": "Esse é o comprimento de cada pedaço, não o número de pedaços.",
+    "D": "Certa: MDC(84, 120) = 12 m por pedaço. 84 ÷ 12 = 7 e 120 ÷ 12 = 10: total de 17 pedaços.",
+    "E": "Usou um divisor comum (6) que não é o maior."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Múltiplos e divisores questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um entre Rui, Sara e Tito quebrou a impressora. Perguntados, Rui disse: \"Foi a Sara\"; Sara disse: \"Não fui eu\"; Tito disse: \"Não fui eu\". Sabendo-se que apenas um deles disse a verdade, quem quebrou a impressora foi",
+   "resolucao": "Teste cada culpado. Rui: falas F, V, V (2 verdades). Sara: V, F, V (2 verdades). Tito: F, V, F (1 verdade). Só Tito deixa exatamente um verdadeiro.",
+   "topico": "Negação, equivalência e dedução",
+   "conceito": "Verdade/mentira: teste cada hipótese e conte quantas falas ficam verdadeiras; fica a que bate com o enunciado.",
+   "alternativas": {
+    "A": "Tito.",
+    "B": "Rui.",
+    "C": "Sara.",
+    "D": "Sara ou Tito, não é possível saber qual.",
+    "E": "Ninguém, pois as falas se contradizem."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Teste cada culpado. Rui: falas F, V, V (2 verdades). Sara: V, F, V (2 verdades). Tito: F, V, F (1 verdade). Só Tito deixa exatamente um verdadeiro.",
+    "B": "Se fosse Rui, Sara e Tito diriam a verdade (dois verdadeiros).",
+    "C": "Se fosse Sara, Rui e Tito diriam a verdade (dois verdadeiros).",
+    "D": "Só uma hipótese deixa exatamente um verdadeiro.",
+    "E": "A hipótese \"foi Tito\" é coerente com as pistas."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Negação, equivalência e dedução questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Três alarmes tocam, respectivamente, de 12 em 12, de 18 em 18 e de 30 em 30 minutos. Se tocaram juntos às 8h, voltarão a tocar juntos, pela primeira vez, às",
+   "resolucao": "MMC(12, 18, 30): 12 = 2²·3, 18 = 2·3², 30 = 2·3·5 → 2²·3²·5 = 180 minutos = 3 horas. 8h + 3h = 11h.",
+   "topico": "Múltiplos e divisores",
+   "conceito": "Coisas que se repetem e se encontram de novo: MMC. Dividir em partes iguais do maior tamanho: MDC.",
+   "alternativas": {
+    "A": "8h06.",
+    "B": "8h36.",
+    "C": "9h30.",
+    "D": "11h.",
+    "E": "14h."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Usou o MDC (6); o reencontro pede o MMC.",
+    "B": "Calculou o MMC só de 12 e 18.",
+    "C": "Calculou o MMC só de 18 e 30.",
+    "D": "Certa: MMC(12, 18, 30): 12 = 2²·3, 18 = 2·3², 30 = 2·3·5 → 2²·3²·5 = 180 minutos = 3 horas. 8h + 3h = 11h.",
+    "E": "Multiplicou 12 por 30; o MMC é menor."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Múltiplos e divisores questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "A palavra CAIXA foi transformada em AXIAC. Seguindo a mesma regra, a palavra BANCO se transforma em",
+   "resolucao": "A regra é escrever a palavra de trás para a frente: C-A-I-X-A → A-X-I-A-C. Assim, B-A-N-C-O → O-C-N-A-B.",
+   "topico": "Raciocínio verbal",
+   "conceito": "Formação de conceitos: descubra a regra no exemplo e confira-a letra por letra antes de aplicar.",
+   "alternativas": {
+    "A": "OCNAB.",
+    "B": "OCBAN.",
+    "C": "ONCAB.",
+    "D": "BOCNA.",
+    "E": "OBNAC."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: A regra é escrever a palavra de trás para a frente: C-A-I-X-A → A-X-I-A-C. Assim, B-A-N-C-O → O-C-N-A-B.",
+    "B": "Inverteu só parte da palavra.",
+    "C": "Trocou a ordem do N e do C.",
+    "D": "Moveu a última letra para o início.",
+    "E": "Trocou a ordem do B e do C no meio."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Raciocínio verbal questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Lucas, Marina, Nara e Otávio contrataram, cada um, um produto diferente: consórcio, seguro, CDB ou previdência. Sabe-se que: Marina não contratou seguro nem CDB; quem contratou previdência foi um dos homens (Lucas ou Otávio); Nara contratou CDB ou consórcio; Lucas não contratou previdência nem CDB. Quem contratou o seguro foi",
+   "resolucao": "Previdência é de Lucas ou Otávio, e Lucas não pode: Otávio. Marina não tem seguro, CDB nem previdência: consórcio. Então Nara (CDB ou consórcio) fica com CDB, e sobra o seguro para Lucas.",
+   "topico": "Associação lógica",
+   "conceito": "Associação: uma pista do tipo \"um dos dois\" mais uma negação fecha o caso; depois, a eliminação em cadeia resolve o resto.",
+   "alternativas": {
+    "A": "Marina.",
+    "B": "Nara.",
+    "C": "Otávio.",
+    "D": "Não é possível determinar.",
+    "E": "Lucas."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Marina não contratou seguro (pista 1).",
+    "B": "Nara contratou CDB ou consórcio.",
+    "C": "Otávio contratou a previdência: Lucas não pode.",
+    "D": "As pistas fecham uma única distribuição.",
+    "E": "Certa: Previdência é de Lucas ou Otávio, e Lucas não pode: Otávio. Marina não tem seguro, CDB nem previdência: consórcio. Então Nara (CDB ou consórcio) fica com CDB, e sobra o seguro para Lucas."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Associação lógica questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um código de acesso é formado por 3 letras distintas (do alfabeto de 26 letras) seguidas de 2 algarismos, que podem se repetir. O número de códigos possíveis é",
+   "resolucao": "Letras: 26 × 25 × 24 = 15.600. Algarismos: 10 × 10 = 100. Total: 15.600 × 100 = 1.560.000.",
+   "topico": "Contagem",
+   "conceito": "Princípio multiplicativo: etapas sucessivas (E) se multiplicam. Sem repetição, cada escolha tem uma opção a menos.",
+   "alternativas": {
+    "A": "15.700.",
+    "B": "260.000.",
+    "C": "1.404.000.",
+    "D": "1.560.000.",
+    "E": "1.757.600."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Somou as etapas; etapas sucessivas se multiplicam.",
+    "B": "Usou combinação; num código a ordem importa.",
+    "C": "Não deixou repetir os algarismos; eles podem se repetir.",
+    "D": "Certa: Letras: 26 × 25 × 24 = 15.600. Algarismos: 10 × 10 = 100. Total: 15.600 × 100 = 1.560.000.",
+    "E": "Permitiu repetir as letras; elas são distintas."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Contagem questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Uma impressora imprime 180 páginas em 4 minutos. Mantido esse ritmo, em 1 hora e 10 minutos ela imprimirá",
+   "resolucao": "180 ÷ 4 = 45 páginas por minuto. 1 h 10 min = 70 minutos. 45 × 70 = 3.150 páginas.",
+   "topico": "Regra de três",
+   "conceito": "Regra de três direta: converta o tempo para a mesma unidade antes (1 h 10 min = 70 min, não 1,1 h).",
+   "alternativas": {
+    "A": "2.700 páginas.",
+    "B": "2.970 páginas.",
+    "C": "3.150 páginas.",
+    "D": "4.950 páginas.",
+    "E": "12.600 páginas."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Usou só 1 hora.",
+    "B": "Leu 1 h 10 min como 1,1 h = 66 min; são 70 minutos.",
+    "C": "Certa: 180 ÷ 4 = 45 páginas por minuto. 1 h 10 min = 70 minutos. 45 × 70 = 3.150 páginas.",
+    "D": "Leu 1 h 10 min como 110 minutos.",
+    "E": "Esqueceu de dividir por 4 (180 são em 4 minutos)."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Regra de três questões FCC resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Em certo ano, o dia 1º de março caiu em uma quinta-feira. Nesse mesmo ano, o dia 15 de maio caiu em",
+   "resolucao": "De 1º/3 a 1º/4: 31 dias; de 1º/4 a 1º/5: 30; de 1º/5 a 15/5: 14. Total: 75 dias = 10 semanas + 5 dias. Quinta + 5 dias = terça-feira.",
+   "topico": "Orientação espacial e temporal",
+   "conceito": "Dia da semana: conte os dias corridos, divida por 7 e avance só o RESTO. Lembre: 30 dias têm abril, junho, setembro e novembro.",
+   "alternativas": {
+    "A": "uma terça-feira.",
+    "B": "uma quinta-feira.",
+    "C": "uma segunda-feira.",
+    "D": "uma quarta-feira.",
+    "E": "um domingo."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: De 1º/3 a 1º/4: 31 dias; de 1º/4 a 1º/5: 30; de 1º/5 a 15/5: 14. Total: 75 dias = 10 semanas + 5 dias. Quinta + 5 dias = terça-feira.",
+    "B": "Achou que as datas se repetem a cada mês; isso não acontece.",
+    "C": "Contou 74 dias (esqueceu um dia na passagem de mês).",
+    "D": "Contou março com 30 dias; março tem 31.",
+    "E": "Errou o resto: 75 = 7 × 10 + 5."
+   },
+   "materia": "Matemática e Raciocínio Lógico",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "Orientação espacial e temporal questões FCC resolvidas",
+    "canais": []
+   }
+  }
+ ],
+ "fontes": [
+  "Edital Banestes 2026 (FCC), Anexo IV, Matemática e Raciocínio Lógico: relações arbitrárias; raciocínio verbal, matemático e sequencial; orientação espacial e temporal; formação de conceitos; processo lógico de hipóteses a conclusões; inteiros e racionais; múltiplos e divisores; frações; razões, proporções, divisão proporcional, regra de três e porcentagem; noções de estatística (inclusive desvio médio e gráficos de setores); contagem",
+  "Lógica conferida por força bruta (itertools) e tabelas-verdade, datas por datetime e contas com frações exatas, em Python"
+ ]
+}
