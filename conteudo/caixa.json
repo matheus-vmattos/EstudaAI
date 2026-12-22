@@ -880,6 +880,14 @@
       "descricao": "Cobre cada item do edital de Matemática/RL: associação lógica, sequências, orientação espacial e temporal, raciocínio verbal, negação e equivalência, verdade/mentira, expressões e potências, MMC/MDC, frações, divisão proporcional, regra de três, porcentagem, desvio médio, gráfico de setores e contagem.",
       "arquivo": "banestes-mrl-completo.json",
       "data": "2026-12-20"
+    },
+    {
+      "id": "banestes-proporcionalidade-autorais-v1",
+      "tipo": "simulado",
+      "titulo": "Proporcionalidade direta e inversa (10 questões autorais)",
+      "descricao": "As 10 questões que você mandou por e-mail: divisão inversa, direta e mista (direta a uma grandeza e inversa a outra). Alternativas erradas com os enganos de verdade.",
+      "arquivo": "banestes-proporcionalidade-autorais.json",
+      "data": "2026-12-22"
     }
   ]
 }
