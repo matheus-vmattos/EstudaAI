@@ -34,7 +34,7 @@ C_INV, C_DIR, C_MIX = 'O produto das grandezas é constante.', 'O quociente das 
 # 1
 k = 120 * 2; c = F(k, 6); assert c == 40
 Q(INV, C_INV, 'Três funcionários faltaram 2, 4 e 6 dias. Seus bônus são inversamente proporcionais às faltas. O primeiro recebeu R$ 120. Quanto recebeu o terceiro?',
-  c, [(F(120, 2) * 6, 'Fez DIRETAMENTE proporcional: quem falta mais recebe menos.'), (F(k, 4), 'Esse é o bônus do segundo (4 faltas).'), (F(120, 6), 'Dividiu 120 por 6 sem antes multiplicar pelas 2 faltas do primeiro.'),
+  c, [(F(120, 2) * 6, 'Fez DIRETAMENTE proporcional, como se quem falta mais recebesse mais; aqui é inversa: quem falta mais recebe menos.'), (F(k, 4), 'Esse é o bônus do segundo (4 faltas).'), (F(120, 6), 'Dividiu 120 por 6 sem antes multiplicar pelas 2 faltas do primeiro.'),
       (120 + F(k, 4) + F(k, 6), 'Somou os três bônus.'), (F(120, 3), 'Achou que, com o triplo de faltas, o bônus é 1/3 de 120; aqui isso coincide com a conta certa.')],
   'Inversamente proporcional: bônus × faltas é constante. 120 × 2 = 240. Terceiro: 240 ÷ 6 = R$ 40,00.')
 # 2
