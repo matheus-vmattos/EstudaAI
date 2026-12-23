@@ -20,6 +20,11 @@
     "E": "Achou que dobrava.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 39."
    },
+   "enganos": {
+    "A": "repetiu a última diferença",
+    "C": "pulou ou repetiu um passo",
+    "E": "supôs regra sem testar nos termos"
+   },
    "topico": "Sequências",
    "conceito": "Teste a diferença entre termos (PA), a razão (PG) e padrões alternados (duas sequências intercaladas).",
    "explicar": "Como você procura a regra de uma sequência? Que perguntas faz aos números (diferença, razão, alternância)?",
@@ -41,6 +46,12 @@
     "C": "Pode-se: é modus tollens (nega o consequente, nega o antecedente).",
     "D": "Contradiz as premissas: não pode ser verdade junto com elas.",
     "E": "Contradiz as premissas: não pode ser verdade junto com elas."
+   },
+   "enganos": {
+    "B": "concluiu o que contradiz as premissas",
+    "C": "não viu o modus tollens",
+    "D": "concluiu o que contradiz as premissas",
+    "E": "concluiu o que contradiz as premissas"
    },
    "topico": "Argumentos válidos",
    "conceito": "Válidos: modus ponens (p → q, p ⊢ q) e modus tollens (p → q, ~q ⊢ ~p). Falácias: afirmar o consequente (q ⊢ p) e negar o antecedente (~p ⊢ ~q).",
@@ -64,6 +75,12 @@
     "D": "A negação de \"se p, então q\" não é outro \"se… então\": é \"p e não q\".",
     "E": "A negação de \"se p, então q\" não é outro \"se… então\": é \"p e não q\". Essa é a INVERSA, outra afirmação."
    },
+   "enganos": {
+    "A": "deu a equivalente no lugar da negação",
+    "B": "negou a condicional com outro se…então",
+    "D": "negou a condicional com outro se…então",
+    "E": "negou a condicional com outro se…então"
+   },
    "topico": "Negação de proposições",
    "conceito": "Negações: ~(p ∧ q) ≡ ~p ∨ ~q; ~(p ∨ q) ≡ ~p ∧ ~q; ~(p → q) ≡ p ∧ ~q.",
    "explicar": "Como se nega \"p e q\", \"p ou q\" e \"se p, então q\"? Explique por que a negação de \"se p, então q\" não é outro \"se… então\".",
@@ -85,6 +102,12 @@
     "A": "Somou; são etapas: multiplique.",
     "D": "A mesma pessoa não pode ocupar os dois cargos.",
     "E": "Usou permutação de todos."
+   },
+   "enganos": {
+    "A": "somou etapas que se multiplicam",
+    "B": "usou combinação onde a ordem importa",
+    "D": "contou repetição que não pode haver",
+    "E": "usou permutação de todos os elementos"
    },
    "topico": "Contagem",
    "conceito": "Princípio multiplicativo: etapas independentes, multiplique. Ordem importa: arranjo A(n,k) = n!/(n−k)!; todos em fila: n!. Ordem não importa: combinação C(n,k) = n!/(k!(n−k)!).",
@@ -108,6 +131,12 @@
     "C": "Para negar \"algum é\", nenhum pode ser: \"nenhum… é\".",
     "D": "Para negar \"algum é\", nenhum pode ser: \"nenhum… é\"."
    },
+   "enganos": {
+    "A": "errou a negação de \"algum\"",
+    "B": "errou a negação de \"algum\"",
+    "C": "errou a negação de \"algum\"",
+    "D": "errou a negação de \"algum\""
+   },
    "topico": "Quantificadores",
    "conceito": "~(todo A é B) = algum A não é B. ~(algum A é B) = nenhum A é B. ~(nenhum A é B) = algum A é B.",
    "explicar": "Qual é a negação de \"todo A é B\" e de \"nenhum A é B\"? Por que \"todo A não é B\" não serve?",
@@ -129,6 +158,11 @@
     "A": "Combinação não serve: em anagrama a ordem importa.",
     "B": "Dividiu por 2 sem letra repetida.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 24."
+   },
+   "enganos": {
+    "A": "usou combinação onde a ordem importa",
+    "B": "dividiu por repetição que não existe",
+    "C": "contou repetição que não pode haver"
    },
    "topico": "Contagem",
    "conceito": "Princípio multiplicativo: etapas independentes, multiplique. Ordem importa: arranjo A(n,k) = n!/(n−k)!; todos em fila: n!. Ordem não importa: combinação C(n,k) = n!/(k!(n−k)!).",
@@ -152,6 +186,12 @@
     "D": "A mesma pessoa não pode ocupar os dois cargos.",
     "E": "Usou permutação de todos."
    },
+   "enganos": {
+    "A": "somou etapas que se multiplicam",
+    "B": "usou combinação onde a ordem importa",
+    "D": "contou repetição que não pode haver",
+    "E": "usou permutação de todos os elementos"
+   },
    "topico": "Contagem",
    "conceito": "Princípio multiplicativo: etapas independentes, multiplique. Ordem importa: arranjo A(n,k) = n!/(n−k)!; todos em fila: n!. Ordem não importa: combinação C(n,k) = n!/(k!(n−k)!).",
    "explicar": "Como você decide se a ordem importa (arranjo/permutação) ou não importa (combinação)? Dê um exemplo de cada.",
@@ -173,6 +213,12 @@
     "B": "Contradiz uma das pistas (monte a tabela e confira).",
     "C": "Contradiz uma das pistas (monte a tabela e confira).",
     "D": "Contradiz uma das pistas (monte a tabela e confira)."
+   },
+   "enganos": {
+    "A": "não conferiu todas as pistas na tabela",
+    "B": "não conferiu todas as pistas na tabela",
+    "C": "não conferiu todas as pistas na tabela",
+    "D": "não conferiu todas as pistas na tabela"
    },
    "topico": "Associação lógica",
    "conceito": "Monte a tabela pessoas × atributos, marque o que as pistas eliminam e confirme: cada linha e cada coluna com um único \"sim\".",
@@ -196,6 +242,12 @@
     "D": "É a RECÍPROCA (\"se q, então p\"): não equivale.",
     "E": "É a INVERSA (\"se não p, então não q\"): não equivale."
    },
+   "enganos": {
+    "B": "trocou a condicional por \"e\"",
+    "C": "deu a negação no lugar da equivalente",
+    "D": "achou que a recíproca equivale",
+    "E": "achou que a inversa equivale"
+   },
    "topico": "Equivalências lógicas",
    "conceito": "p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q. A recíproca (q → p) e a inversa (~p → ~q) NÃO são equivalentes.",
    "explicar": "Por que \"se p, então q\" equivale a \"se não q, então não p\", mas NÃO equivale a \"se q, então p\"? Use um exemplo do dia a dia.",
@@ -217,6 +269,11 @@
     "B": "Esqueceu uma das etapas.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 144.",
     "E": "Usou combinação de todos os itens juntos; aqui há um de cada grupo."
+   },
+   "enganos": {
+    "A": "somou etapas que se multiplicam",
+    "B": "esqueceu uma das etapas",
+    "E": "juntou todos os grupos numa combinação"
    },
    "topico": "Contagem",
    "conceito": "Princípio multiplicativo: etapas independentes, multiplique. Ordem importa: arranjo A(n,k) = n!/(n−k)!; todos em fila: n!. Ordem não importa: combinação C(n,k) = n!/(k!(n−k)!).",
@@ -240,6 +297,12 @@
     "D": "Contradiz uma das pistas (monte a tabela e confira).",
     "E": "Contradiz uma das pistas (monte a tabela e confira)."
    },
+   "enganos": {
+    "B": "não conferiu todas as pistas na tabela",
+    "C": "não conferiu todas as pistas na tabela",
+    "D": "não conferiu todas as pistas na tabela",
+    "E": "não conferiu todas as pistas na tabela"
+   },
    "topico": "Associação lógica",
    "conceito": "Monte a tabela pessoas × atributos, marque o que as pistas eliminam e confirme: cada linha e cada coluna com um único \"sim\".",
    "explicar": "Como você organiza uma questão de associação (quem faz o quê)? Explique o método da tabela com um exemplo seu.",
@@ -261,6 +324,11 @@
     "D": "Somou um passo a mais.",
     "E": "Achou que dobrava.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 47."
+   },
+   "enganos": {
+    "A": "repetiu a última diferença",
+    "D": "pulou ou repetiu um passo",
+    "E": "supôs regra sem testar nos termos"
    },
    "topico": "Sequências",
    "conceito": "Teste a diferença entre termos (PA), a razão (PG) e padrões alternados (duas sequências intercaladas).",
@@ -284,6 +352,11 @@
     "E": "Usou permutação de todos.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 132."
    },
+   "enganos": {
+    "A": "usou combinação onde a ordem importa",
+    "D": "contou repetição que não pode haver",
+    "E": "usou permutação de todos os elementos"
+   },
    "topico": "Contagem",
    "conceito": "Princípio multiplicativo: etapas independentes, multiplique. Ordem importa: arranjo A(n,k) = n!/(n−k)!; todos em fila: n!. Ordem não importa: combinação C(n,k) = n!/(k!(n−k)!).",
    "explicar": "Como você decide se a ordem importa (arranjo/permutação) ou não importa (combinação)? Dê um exemplo de cada.",
@@ -305,6 +378,12 @@
     "B": "É a RECÍPROCA (\"se q, então p\"): não equivale.",
     "C": "\"p e q\" exige as duas; \"se p, então q\" é verdadeira também quando p é falsa.",
     "E": "Isso é a NEGAÇÃO da condicional, não uma equivalente."
+   },
+   "enganos": {
+    "A": "achou que a inversa equivale",
+    "B": "achou que a recíproca equivale",
+    "C": "trocou a condicional por \"e\"",
+    "E": "deu a negação no lugar da equivalente"
    },
    "topico": "Equivalências lógicas",
    "conceito": "p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q. A recíproca (q → p) e a inversa (~p → ~q) NÃO são equivalentes.",
@@ -328,6 +407,12 @@
     "D": "Isso é a NEGAÇÃO da condicional, não uma equivalente.",
     "E": "É a RECÍPROCA (\"se q, então p\"): não equivale."
    },
+   "enganos": {
+    "B": "achou que a inversa equivale",
+    "C": "trocou a condicional por \"e\"",
+    "D": "deu a negação no lugar da equivalente",
+    "E": "achou que a recíproca equivale"
+   },
    "topico": "Equivalências lógicas",
    "conceito": "p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q. A recíproca (q → p) e a inversa (~p → ~q) NÃO são equivalentes.",
    "explicar": "Por que \"se p, então q\" equivale a \"se não q, então não p\", mas NÃO equivale a \"se q, então p\"? Use um exemplo do dia a dia.",
@@ -349,6 +434,12 @@
     "A": "Combinação não serve: em anagrama a ordem importa.",
     "B": "(5−1)! é para arranjo em círculo, não em fila.",
     "D": "Dividiu por 2 sem letra repetida."
+   },
+   "enganos": {
+    "A": "usou combinação onde a ordem importa",
+    "B": "usou permutação circular em fila",
+    "C": "contou repetição que não pode haver",
+    "D": "dividiu por repetição que não existe"
    },
    "topico": "Contagem",
    "conceito": "Princípio multiplicativo: etapas independentes, multiplique. Ordem importa: arranjo A(n,k) = n!/(n−k)!; todos em fila: n!. Ordem não importa: combinação C(n,k) = n!/(k!(n−k)!).",
@@ -372,6 +463,12 @@
     "D": "Pode-se: é modus tollens (nega o consequente, nega o antecedente).",
     "E": "Contradiz as premissas: não pode ser verdade junto com elas."
    },
+   "enganos": {
+    "A": "concluiu o que contradiz as premissas",
+    "C": "concluiu o que contradiz as premissas",
+    "D": "não viu o modus tollens",
+    "E": "concluiu o que contradiz as premissas"
+   },
    "topico": "Argumentos válidos",
    "conceito": "Válidos: modus ponens (p → q, p ⊢ q) e modus tollens (p → q, ~q ⊢ ~p). Falácias: afirmar o consequente (q ⊢ p) e negar o antecedente (~p ⊢ ~q).",
    "explicar": "Quando uma conclusão \"decorre necessariamente\" das premissas? Explique por que, de \"se chove, a rua molha\" e \"a rua está molhada\", não dá para concluir que choveu.",
@@ -393,6 +490,12 @@
     "C": "Contradiz uma das pistas (monte a tabela e confira).",
     "D": "Contradiz uma das pistas (monte a tabela e confira).",
     "E": "Contradiz uma das pistas (monte a tabela e confira)."
+   },
+   "enganos": {
+    "B": "não conferiu todas as pistas na tabela",
+    "C": "não conferiu todas as pistas na tabela",
+    "D": "não conferiu todas as pistas na tabela",
+    "E": "não conferiu todas as pistas na tabela"
    },
    "topico": "Associação lógica",
    "conceito": "Monte a tabela pessoas × atributos, marque o que as pistas eliminam e confirme: cada linha e cada coluna com um único \"sim\".",
@@ -416,6 +519,12 @@
     "B": "(5−1)! é para arranjo em círculo, não em fila.",
     "D": "Dividiu por 2 sem letra repetida."
    },
+   "enganos": {
+    "A": "usou combinação onde a ordem importa",
+    "B": "usou permutação circular em fila",
+    "C": "contou repetição que não pode haver",
+    "D": "dividiu por repetição que não existe"
+   },
    "topico": "Contagem",
    "conceito": "Princípio multiplicativo: etapas independentes, multiplique. Ordem importa: arranjo A(n,k) = n!/(n−k)!; todos em fila: n!. Ordem não importa: combinação C(n,k) = n!/(k!(n−k)!).",
    "explicar": "Como você decide se a ordem importa (arranjo/permutação) ou não importa (combinação)? Dê um exemplo de cada.",
@@ -437,6 +546,11 @@
     "A": "Esqueceu uma das etapas.",
     "E": "Usou combinação de todos os itens juntos; aqui há um de cada grupo.",
     "D": "O dobro do certo."
+   },
+   "enganos": {
+    "A": "esqueceu uma das etapas",
+    "B": "somou etapas que se multiplicam",
+    "E": "juntou todos os grupos numa combinação"
    },
    "topico": "Contagem",
    "conceito": "Princípio multiplicativo: etapas independentes, multiplique. Ordem importa: arranjo A(n,k) = n!/(n−k)!; todos em fila: n!. Ordem não importa: combinação C(n,k) = n!/(k!(n−k)!).",
@@ -460,6 +574,12 @@
     "D": "Contradiz as premissas: não pode ser verdade junto com elas.",
     "E": "Não decorre: há um caso com as premissas verdadeiras e esta conclusão falsa."
    },
+   "enganos": {
+    "A": "aceitou conclusão que não decorre",
+    "C": "afirmou o consequente (falácia)",
+    "D": "concluiu o que contradiz as premissas",
+    "E": "aceitou conclusão que não decorre"
+   },
    "topico": "Argumentos válidos",
    "conceito": "Válidos: modus ponens (p → q, p ⊢ q) e modus tollens (p → q, ~q ⊢ ~p). Falácias: afirmar o consequente (q ⊢ p) e negar o antecedente (~p ⊢ ~q).",
    "explicar": "Quando uma conclusão \"decorre necessariamente\" das premissas? Explique por que, de \"se chove, a rua molha\" e \"a rua está molhada\", não dá para concluir que choveu.",
@@ -481,6 +601,9 @@
     "C": "Fórmula montada errado.",
     "B": "Usou 2 em vez de 3.",
     "E": "É o arranjo A(9,3): contou a mesma comissão em ordens diferentes; divida por 3! = 6."
+   },
+   "enganos": {
+    "E": "usou arranjo onde a ordem não importa"
    },
    "topico": "Contagem",
    "conceito": "Princípio multiplicativo: etapas independentes, multiplique. Ordem importa: arranjo A(n,k) = n!/(n−k)!; todos em fila: n!. Ordem não importa: combinação C(n,k) = n!/(k!(n−k)!).",
@@ -504,6 +627,12 @@
     "C": "\"p e q\" exige as duas; \"se p, então q\" é verdadeira também quando p é falsa.",
     "D": "É a RECÍPROCA (\"se q, então p\"): não equivale."
    },
+   "enganos": {
+    "A": "deu a negação no lugar da equivalente",
+    "B": "achou que a inversa equivale",
+    "C": "trocou a condicional por \"e\"",
+    "D": "achou que a recíproca equivale"
+   },
    "topico": "Equivalências lógicas",
    "conceito": "p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q. A recíproca (q → p) e a inversa (~p → ~q) NÃO são equivalentes.",
    "explicar": "Por que \"se p, então q\" equivale a \"se não q, então não p\", mas NÃO equivale a \"se q, então p\"? Use um exemplo do dia a dia.",
@@ -525,6 +654,12 @@
     "B": "Para negar \"todo\", basta UM que não seja: \"algum… não\".",
     "C": "Para negar \"todo\", basta UM que não seja: \"algum… não\".",
     "E": "Para negar \"todo\", basta UM que não seja: \"algum… não\"."
+   },
+   "enganos": {
+    "A": "errou a negação de \"todo\"",
+    "B": "errou a negação de \"todo\"",
+    "C": "errou a negação de \"todo\"",
+    "E": "errou a negação de \"todo\""
    },
    "topico": "Quantificadores",
    "conceito": "~(todo A é B) = algum A não é B. ~(algum A é B) = nenhum A é B. ~(nenhum A é B) = algum A é B.",
@@ -548,6 +683,11 @@
     "E": "Aplicou a regra das ímpares ao último termo (que é par).",
     "C": "Pulou um passo."
    },
+   "enganos": {
+    "C": "pulou ou repetiu um passo",
+    "D": "misturou as sequências intercaladas",
+    "E": "misturou as sequências intercaladas"
+   },
    "topico": "Sequências",
    "conceito": "Teste a diferença entre termos (PA), a razão (PG) e padrões alternados (duas sequências intercaladas).",
    "explicar": "Como você procura a regra de uma sequência? Que perguntas faz aos números (diferença, razão, alternância)?",
@@ -569,6 +709,12 @@
     "C": "Para negar \"todo\", basta UM que não seja: \"algum… não\".",
     "D": "Para negar \"todo\", basta UM que não seja: \"algum… não\".",
     "E": "Para negar \"todo\", basta UM que não seja: \"algum… não\"."
+   },
+   "enganos": {
+    "B": "errou a negação de \"todo\"",
+    "C": "errou a negação de \"todo\"",
+    "D": "errou a negação de \"todo\"",
+    "E": "errou a negação de \"todo\""
    },
    "topico": "Quantificadores",
    "conceito": "~(todo A é B) = algum A não é B. ~(algum A é B) = nenhum A é B. ~(nenhum A é B) = algum A é B.",
@@ -592,6 +738,11 @@
     "C": "Teste na tabela-verdade: essa frase não é verdadeira exatamente quando a original é falsa.",
     "E": "Teste na tabela-verdade: essa frase não é verdadeira exatamente quando a original é falsa."
    },
+   "enganos": {
+    "A": "negou as partes sem trocar o conectivo",
+    "C": "negou só uma das partes",
+    "E": "negou só uma das partes"
+   },
    "topico": "Negação de proposições",
    "conceito": "Negações: ~(p ∧ q) ≡ ~p ∨ ~q; ~(p ∨ q) ≡ ~p ∧ ~q; ~(p → q) ≡ p ∧ ~q.",
    "explicar": "Como se nega \"p e q\", \"p ou q\" e \"se p, então q\"? Explique por que a negação de \"se p, então q\" não é outro \"se… então\".",
@@ -613,6 +764,11 @@
     "C": "Teste na tabela-verdade: essa frase não é verdadeira exatamente quando a original é falsa.",
     "D": "Teste na tabela-verdade: essa frase não é verdadeira exatamente quando a original é falsa.",
     "E": "Teste na tabela-verdade: essa frase não é verdadeira exatamente quando a original é falsa."
+   },
+   "enganos": {
+    "A": "negou as partes sem trocar o conectivo",
+    "C": "negou só uma das partes",
+    "E": "negou só uma das partes"
    },
    "topico": "Negação de proposições",
    "conceito": "Negações: ~(p ∧ q) ≡ ~p ∨ ~q; ~(p ∨ q) ≡ ~p ∧ ~q; ~(p → q) ≡ p ∧ ~q.",
@@ -636,6 +792,9 @@
     "B": "Usou 2 em vez de 3.",
     "E": "É o arranjo A(12,3): contou a mesma comissão em ordens diferentes; divida por 3! = 6."
    },
+   "enganos": {
+    "E": "usou arranjo onde a ordem não importa"
+   },
    "topico": "Contagem",
    "conceito": "Princípio multiplicativo: etapas independentes, multiplique. Ordem importa: arranjo A(n,k) = n!/(n−k)!; todos em fila: n!. Ordem não importa: combinação C(n,k) = n!/(k!(n−k)!).",
    "explicar": "Como você decide se a ordem importa (arranjo/permutação) ou não importa (combinação)? Dê um exemplo de cada.",
@@ -657,6 +816,12 @@
     "C": "Para negar \"nenhum\", basta UM que seja: \"algum… é\".",
     "D": "Para negar \"nenhum\", basta UM que seja: \"algum… é\".",
     "E": "Para negar \"nenhum\", basta UM que seja: \"algum… é\"."
+   },
+   "enganos": {
+    "B": "errou a negação de \"nenhum\"",
+    "C": "errou a negação de \"nenhum\"",
+    "D": "errou a negação de \"nenhum\"",
+    "E": "errou a negação de \"nenhum\""
    },
    "topico": "Quantificadores",
    "conceito": "~(todo A é B) = algum A não é B. ~(algum A é B) = nenhum A é B. ~(nenhum A é B) = algum A é B.",
@@ -680,6 +845,12 @@
     "C": "(6−1)! é para arranjo em círculo, não em fila.",
     "D": "Dividiu por 2 sem letra repetida."
    },
+   "enganos": {
+    "A": "usou combinação onde a ordem importa",
+    "B": "contou repetição que não pode haver",
+    "C": "usou permutação circular em fila",
+    "D": "dividiu por repetição que não existe"
+   },
    "topico": "Contagem",
    "conceito": "Princípio multiplicativo: etapas independentes, multiplique. Ordem importa: arranjo A(n,k) = n!/(n−k)!; todos em fila: n!. Ordem não importa: combinação C(n,k) = n!/(k!(n−k)!).",
    "explicar": "Como você decide se a ordem importa (arranjo/permutação) ou não importa (combinação)? Dê um exemplo de cada.",
@@ -701,6 +872,11 @@
     "B": "Esqueceu uma das etapas.",
     "E": "Usou combinação de todos os itens juntos; aqui há um de cada grupo.",
     "D": "O dobro do certo."
+   },
+   "enganos": {
+    "A": "somou etapas que se multiplicam",
+    "B": "esqueceu uma das etapas",
+    "E": "juntou todos os grupos numa combinação"
    },
    "topico": "Contagem",
    "conceito": "Princípio multiplicativo: etapas independentes, multiplique. Ordem importa: arranjo A(n,k) = n!/(n−k)!; todos em fila: n!. Ordem não importa: combinação C(n,k) = n!/(k!(n−k)!).",
@@ -724,6 +900,11 @@
     "C": "A negação de \"ou\" vira \"e\", com as duas partes negadas.",
     "D": "Teste na tabela-verdade: essa frase não é verdadeira exatamente quando a original é falsa."
    },
+   "enganos": {
+    "B": "negou só uma das partes",
+    "C": "negou as partes sem trocar o conectivo",
+    "D": "negou só uma das partes"
+   },
    "topico": "Negação de proposições",
    "conceito": "Negações: ~(p ∧ q) ≡ ~p ∨ ~q; ~(p ∨ q) ≡ ~p ∧ ~q; ~(p → q) ≡ p ∧ ~q.",
    "explicar": "Como se nega \"p e q\", \"p ou q\" e \"se p, então q\"? Explique por que a negação de \"se p, então q\" não é outro \"se… então\".",
@@ -745,6 +926,9 @@
     "A": "Fórmula montada errado.",
     "E": "É o arranjo A(9,2): contou a mesma comissão em ordens diferentes; divida por 2! = 2.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 36."
+   },
+   "enganos": {
+    "E": "usou arranjo onde a ordem não importa"
    },
    "topico": "Contagem",
    "conceito": "Princípio multiplicativo: etapas independentes, multiplique. Ordem importa: arranjo A(n,k) = n!/(n−k)!; todos em fila: n!. Ordem não importa: combinação C(n,k) = n!/(k!(n−k)!).",
@@ -768,6 +952,11 @@
     "D": "Somou um passo a mais.",
     "E": "Achou que dobrava."
    },
+   "enganos": {
+    "B": "repetiu a última diferença",
+    "D": "pulou ou repetiu um passo",
+    "E": "supôs regra sem testar nos termos"
+   },
    "topico": "Sequências",
    "conceito": "Teste a diferença entre termos (PA), a razão (PG) e padrões alternados (duas sequências intercaladas).",
    "explicar": "Como você procura a regra de uma sequência? Que perguntas faz aos números (diferença, razão, alternância)?",
@@ -789,6 +978,9 @@
     "A": "Fórmula montada errado.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 55.",
     "E": "É o arranjo A(11,2): contou a mesma comissão em ordens diferentes; divida por 2! = 2."
+   },
+   "enganos": {
+    "E": "usou arranjo onde a ordem não importa"
    },
    "topico": "Contagem",
    "conceito": "Princípio multiplicativo: etapas independentes, multiplique. Ordem importa: arranjo A(n,k) = n!/(n−k)!; todos em fila: n!. Ordem não importa: combinação C(n,k) = n!/(k!(n−k)!).",
@@ -812,6 +1004,12 @@
     "D": "Contradiz as premissas: não pode ser verdade junto com elas.",
     "E": "Contradiz as premissas: não pode ser verdade junto com elas."
    },
+   "enganos": {
+    "A": "concluiu o que contradiz as premissas",
+    "C": "não viu o modus tollens",
+    "D": "concluiu o que contradiz as premissas",
+    "E": "concluiu o que contradiz as premissas"
+   },
    "topico": "Argumentos válidos",
    "conceito": "Válidos: modus ponens (p → q, p ⊢ q) e modus tollens (p → q, ~q ⊢ ~p). Falácias: afirmar o consequente (q ⊢ p) e negar o antecedente (~p ⊢ ~q).",
    "explicar": "Quando uma conclusão \"decorre necessariamente\" das premissas? Explique por que, de \"se chove, a rua molha\" e \"a rua está molhada\", não dá para concluir que choveu.",
@@ -833,6 +1031,12 @@
     "C": "Contradiz uma das pistas (monte a tabela e confira).",
     "D": "Contradiz uma das pistas (monte a tabela e confira).",
     "E": "Contradiz uma das pistas (monte a tabela e confira)."
+   },
+   "enganos": {
+    "B": "não conferiu todas as pistas na tabela",
+    "C": "não conferiu todas as pistas na tabela",
+    "D": "não conferiu todas as pistas na tabela",
+    "E": "não conferiu todas as pistas na tabela"
    },
    "topico": "Associação lógica",
    "conceito": "Monte a tabela pessoas × atributos, marque o que as pistas eliminam e confirme: cada linha e cada coluna com um único \"sim\".",
@@ -856,6 +1060,11 @@
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 72.",
     "E": "A mesma pessoa não pode ocupar os dois cargos."
    },
+   "enganos": {
+    "A": "somou etapas que se multiplicam",
+    "B": "usou combinação onde a ordem importa",
+    "E": "contou repetição que não pode haver"
+   },
    "topico": "Contagem",
    "conceito": "Princípio multiplicativo: etapas independentes, multiplique. Ordem importa: arranjo A(n,k) = n!/(n−k)!; todos em fila: n!. Ordem não importa: combinação C(n,k) = n!/(k!(n−k)!).",
    "explicar": "Como você decide se a ordem importa (arranjo/permutação) ou não importa (combinação)? Dê um exemplo de cada.",
@@ -877,6 +1086,11 @@
     "B": "Esqueceu uma das etapas.",
     "E": "Usou combinação de todos os itens juntos; aqui há um de cada grupo.",
     "D": "O dobro do certo."
+   },
+   "enganos": {
+    "A": "somou etapas que se multiplicam",
+    "B": "esqueceu uma das etapas",
+    "E": "juntou todos os grupos numa combinação"
    },
    "topico": "Contagem",
    "conceito": "Princípio multiplicativo: etapas independentes, multiplique. Ordem importa: arranjo A(n,k) = n!/(n−k)!; todos em fila: n!. Ordem não importa: combinação C(n,k) = n!/(k!(n−k)!).",

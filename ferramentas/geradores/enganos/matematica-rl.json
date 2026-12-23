@@ -1,0 +1,1886 @@
+{
+ "materia": "Matemática e Raciocínio Lógico",
+ "regra": "Só letras erradas; rótulo de até 8 palavras; o mesmo engano sempre com o mesmo texto (o app compara sem acento, caixa e pontuação). Letra errada sem engano claro fica de fora. Base: os comentarios de cada alternativa.",
+ "vocabulario": {
+  "Acréscimos e descontos": [
+   "achou que aumento e desconto iguais se anulam",
+   "aplicou só um dos percentuais",
+   "fez a média das taxas",
+   "somou descontos sucessivos"
+  ],
+  "Amplitude": [
+   "não usou maior menos menor valor"
+  ],
+  "Argumento válido": [
+   "aceitou conclusão que não decorre",
+   "concluiu o que contradiz as premissas",
+   "não viu o modus tollens"
+  ],
+  "Argumento válido (silogismo)": [
+   "aceitou conclusão que não decorre",
+   "concluiu o que contradiz as premissas",
+   "inverteu a premissa universal"
+  ],
+  "Argumentos válidos": [
+   "aceitou conclusão que não decorre",
+   "afirmou o consequente (falácia)",
+   "concluiu o que contradiz as premissas",
+   "não viu o modus tollens"
+  ],
+  "Arranjo (a ordem importa)": [
+   "contou repetição que não pode haver",
+   "somou etapas que se multiplicam",
+   "usou combinação onde a ordem importa"
+  ],
+  "Associação lógica": [
+   "não conferiu todas as pistas na tabela"
+  ],
+  "Combinação": [
+   "contou repetição que não pode haver",
+   "usou arranjo onde a ordem não importa"
+  ],
+  "Combinação (a ordem não importa)": [
+   "contou repetição que não pode haver",
+   "dividiu por k em vez de k!",
+   "usou arranjo onde a ordem não importa"
+  ],
+  "Contagem": [
+   "contou repetição que não pode haver",
+   "dividiu por repetição que não existe",
+   "esqueceu uma das etapas",
+   "juntou todos os grupos numa combinação",
+   "somou etapas que se multiplicam",
+   "usou arranjo onde a ordem não importa",
+   "usou combinação onde a ordem importa",
+   "usou permutação circular em fila",
+   "usou permutação de todos os elementos"
+  ],
+  "Desvio médio": [
+   "respondeu outra grandeza, não a pedida",
+   "somou desvios com sinal (dão zero)",
+   "somou sem dividir pela quantidade"
+  ],
+  "Desvio padrão": [
+   "achou que média igual dá dispersão igual"
+  ],
+  "Direta ou inversa?": [
+   "achou que a grandeza fica igual",
+   "multiplicou sem dividir pelo valor inicial",
+   "não decidiu se sobe ou desce",
+   "parou no total fixo, sem dividir",
+   "repetiu o valor da situação inicial",
+   "somou a diferença em vez da proporção",
+   "trocou direta e inversa"
+  ],
+  "Divisão proporcional": [
+   "dividiu ao meio, sem a proporção",
+   "respondeu outra grandeza, não a pedida",
+   "trocou direta e inversa"
+  ],
+  "Equivalência do \"se… então\"": [
+   "achou que a inversa equivale",
+   "achou que a recíproca equivale",
+   "deu a negação no lugar da equivalente",
+   "negou a parte errada no \"ou\"",
+   "trocou a condicional por \"e\""
+  ],
+  "Equivalências lógicas": [
+   "achou que a inversa equivale",
+   "achou que a recíproca equivale",
+   "deu a negação no lugar da equivalente",
+   "errou a tabela do bicondicional",
+   "esqueceu a volta do bicondicional",
+   "não reconheceu forma equivalente da condicional",
+   "trocou a condicional por \"e\""
+  ],
+  "Expressões numéricas": [
+   "errou o sinal da potência",
+   "ignorou a ordem das operações"
+  ],
+  "Formação de conceitos": [
+   "não achou o critério comum do grupo"
+  ],
+  "Frações": [
+   "confundiu a fração gasta com a que sobra",
+   "parou no valor de 1 unidade",
+   "respondeu outra grandeza, não a pedida",
+   "somou numeradores e denominadores"
+  ],
+  "Gráficos": [
+   "não converteu a % em graus (360°)",
+   "respondeu outra grandeza, não a pedida"
+  ],
+  "MDC": [
+   "achou divisor comum, mas não o maior",
+   "confundiu MDC com MMC",
+   "contou os pedaços de uma barra só",
+   "pegou divisor de só um dos números",
+   "respondeu outra grandeza, não a pedida",
+   "somou os números em vez de achar MDC/MMC",
+   "usou a diferença dos números"
+  ],
+  "MDC e MMC": [
+   "achou múltiplo comum, mas não o menor",
+   "deixou um dos números de fora",
+   "pegou múltiplo de só um dos números"
+  ],
+  "MDC ou MMC?": [
+   "achou múltiplo comum, mas não o menor",
+   "confundiu MDC com MMC",
+   "somou os números em vez de achar MDC/MMC",
+   "usou a diferença dos números"
+  ],
+  "MMC": [
+   "achou múltiplo comum, mas não o menor",
+   "confundiu MDC com MMC",
+   "deixou um dos números de fora",
+   "multiplicou pelo MDC em vez de dividir",
+   "parou no produto, sem dividir pelo MDC",
+   "pegou múltiplo de só um dos números",
+   "somou os números em vez de achar MDC/MMC"
+  ],
+  "Macete 1: ciclos (resto da divisão)": [
+   "errou a posição pelo resto da divisão"
+  ],
+  "Macete 2: pior caso": [
+   "esqueceu o +1 do pior caso",
+   "não montou o pior caso"
+  ],
+  "Macete 3: calendários": [
+   "errou a sobra da divisão por 7",
+   "errou o avanço de ano comum ou bissexto",
+   "errou o número de dias do mês",
+   "voltou dias em vez de avançar"
+  ],
+  "Macete 4: só um diz a verdade (ou só um mente)": [
+   "não testou cada hipótese contra a regra"
+  ],
+  "Macete 5: soma de termos": [
+   "errou a fórmula da soma 1 a n",
+   "esqueceu de dividir por 2",
+   "respondeu outra grandeza, não a pedida"
+  ],
+  "Mediana": [
+   "confundiu média, mediana e moda",
+   "não ordenou os dados antes da mediana",
+   "pegou só um dos dois do meio"
+  ],
+  "Moda": [
+   "confundiu média, mediana e moda"
+  ],
+  "Montar a conta": [
+   "multiplicou tudo, sem dividir nada",
+   "somou a diferença em vez da proporção",
+   "somou grandezas diferentes",
+   "trocou direta e inversa"
+  ],
+  "Média aritmética": [
+   "ignorou os pesos da média",
+   "somou sem dividir pela quantidade"
+  ],
+  "Média ponderada": [
+   "confundiu média, mediana e moda",
+   "dividiu pela soma errada na média ponderada",
+   "ignorou os pesos da média",
+   "somou sem dividir pela quantidade"
+  ],
+  "Múltiplos e divisores": [
+   "deixou divisores de fora da contagem",
+   "errou a fórmula do número de divisores"
+  ],
+  "Negação de \"algum\"": [
+   "errou a negação de \"algum\""
+  ],
+  "Negação de \"e\" (De Morgan)": [
+   "negou as partes sem trocar o conectivo",
+   "negou só uma das partes",
+   "trocou o conectivo sem negar as partes"
+  ],
+  "Negação de \"ou\"": [
+   "negou as partes sem trocar o conectivo",
+   "negou só uma das partes",
+   "trocou o conectivo sem negar as partes"
+  ],
+  "Negação de \"todo\"": [
+   "errou a negação de \"todo\"",
+   "trocou a ordem dos termos, sem negar"
+  ],
+  "Negação de proposições": [
+   "deu a equivalente no lugar da negação",
+   "errou quando a condicional é falsa",
+   "errou quando o \"ou\" é falso",
+   "negou a condicional com outro se…então",
+   "negou as partes sem trocar o conectivo",
+   "negou só uma das partes",
+   "trocou o conectivo sem negar as partes",
+   "usou p falsa, que não nega a condicional"
+  ],
+  "Negação do \"se… então\"": [
+   "deu a equivalente no lugar da negação",
+   "negou a condicional com outro se…então",
+   "usou p falsa, que não nega a condicional"
+  ],
+  "Negação e quantificadores": [
+   "errou a negação de \"todo\""
+  ],
+  "Números inteiros": [
+   "deixou um dos números de fora",
+   "esqueceu o sinal do número negativo",
+   "trocou o sinal do resultado"
+  ],
+  "O que fica fixo": [
+   "errou o que fica fixo na situação",
+   "trocou direta e inversa"
+  ],
+  "Orientação espacial": [
+   "errou o lado da virada",
+   "esqueceu que o ponteiro das horas anda",
+   "não aplicou todos os giros",
+   "não compôs os trechos do deslocamento"
+  ],
+  "Orientação temporal": [
+   "errou a sobra da divisão por 7",
+   "errou o número de dias do mês"
+  ],
+  "Permutação": [
+   "contou repetição que não pode haver",
+   "não fixou a posição dada"
+  ],
+  "Porcentagem": [
+   "achou que aumento e desconto iguais se anulam",
+   "deu o fator, não o aumento",
+   "fez a média das taxas",
+   "não fez porcentagem de porcentagem",
+   "respondeu outra grandeza, não a pedida",
+   "trocou o sinal do resultado",
+   "usou a base errada da porcentagem",
+   "usou a diferença como se fosse %"
+  ],
+  "Potenciação": [
+   "errou o sinal da potência",
+   "trocou o sinal do resultado"
+  ],
+  "Princípio aditivo": [
+   "contou só um dos grupos",
+   "multiplicou quando era um OU outro"
+  ],
+  "Princípio multiplicativo": [
+   "deixou um dos números de fora",
+   "esqueceu uma das etapas",
+   "proibiu repetição que era permitida",
+   "somou etapas que se multiplicam",
+   "usou combinação onde a ordem importa"
+  ],
+  "Problemas com frações": [
+   "aplicou a fração ao todo, não ao resto"
+  ],
+  "Quantificadores": [
+   "errou a negação de \"algum\"",
+   "errou a negação de \"nenhum\"",
+   "errou a negação de \"todo\"",
+   "trocou a ordem dos termos, sem negar"
+  ],
+  "Razão e proporção": [
+   "dividiu ao meio, sem a proporção",
+   "montou a razão com a base errada",
+   "respondeu outra grandeza, não a pedida"
+  ],
+  "Regra de três composta": [
+   "esqueceu uma das grandezas da composta",
+   "repetiu o valor da situação inicial",
+   "trocou direta e inversa"
+  ],
+  "Regra de três direta": [
+   "multiplicou sem dividir pelo valor inicial",
+   "parou no valor de 1 unidade",
+   "repetiu o valor da situação inicial",
+   "somou a diferença em vez da proporção",
+   "trocou direta e inversa"
+  ],
+  "Regra de três inversa": [
+   "dividiu sem montar o total fixo",
+   "parou no total fixo, sem dividir",
+   "repetiu o valor da situação inicial",
+   "somou a diferença em vez da proporção",
+   "somou os dados em vez de multiplicar",
+   "trocou direta e inversa",
+   "usou só o acréscimo, não o novo total"
+  ],
+  "Regra de três simples (direta)": [
+   "multiplicou sem dividir pelo valor inicial",
+   "somou a diferença em vez da proporção",
+   "trocou direta e inversa"
+  ],
+  "Regra de três simples (inversa)": [
+   "somou a diferença em vez da proporção",
+   "trocou direta e inversa"
+  ],
+  "Sequências": [
+   "errou a alternância das operações",
+   "misturou as sequências intercaladas",
+   "pulou ou repetiu um passo",
+   "repetiu a última diferença",
+   "supôs regra sem testar nos termos"
+  ],
+  "Tabelas": [
+   "usou a diferença como se fosse %"
+  ],
+  "Valor lógico do \"se… então\"": [
+   "errou a tabela-verdade da condicional"
+  ],
+  "Variância": [
+   "somou desvios com sinal (dão zero)",
+   "somou sem dividir pela quantidade",
+   "usou divisor amostral no lugar do populacional"
+  ],
+  "Variância e desvio padrão": [
+   "elevou ao quadrado em vez de extrair raiz",
+   "parou na variância",
+   "respondeu outra grandeza, não a pedida"
+  ]
+ },
+ "questoes": {
+  "banestes-base-treino10#1": {
+   "A": "dividiu sem montar o total fixo",
+   "C": "somou a diferença em vez da proporção",
+   "D": "trocou direta e inversa",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino10#2": {
+   "A": "errou o que fica fixo na situação",
+   "B": "errou o que fica fixo na situação",
+   "C": "errou o que fica fixo na situação",
+   "D": "trocou direta e inversa"
+  },
+  "banestes-base-treino10#3": {
+   "A": "parou no valor de 1 unidade",
+   "C": "somou a diferença em vez da proporção",
+   "D": "multiplicou sem dividir pelo valor inicial",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-base-treino10#4": {
+   "C": "repetiu o valor da situação inicial",
+   "D": "trocou direta e inversa",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino10#5": {
+   "A": "somou a diferença em vez da proporção",
+   "B": "somou grandezas diferentes",
+   "D": "multiplicou tudo, sem dividir nada",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-base-treino10#6": {
+   "A": "trocou direta e inversa",
+   "B": "parou no valor de 1 unidade",
+   "C": "somou a diferença em vez da proporção",
+   "E": "multiplicou sem dividir pelo valor inicial"
+  },
+  "banestes-base-treino10#7": {
+   "B": "somou a diferença em vez da proporção",
+   "C": "repetiu o valor da situação inicial",
+   "D": "parou no total fixo, sem dividir",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-base-treino10#8": {
+   "A": "dividiu sem montar o total fixo",
+   "D": "trocou direta e inversa",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino10#9": {
+   "A": "parou no valor de 1 unidade",
+   "C": "somou a diferença em vez da proporção",
+   "D": "repetiu o valor da situação inicial",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-base-treino10#10": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino10#11": {
+   "A": "parou no valor de 1 unidade",
+   "B": "trocou direta e inversa",
+   "C": "somou a diferença em vez da proporção",
+   "E": "multiplicou sem dividir pelo valor inicial"
+  },
+  "banestes-base-treino10#12": {
+   "A": "errou o que fica fixo na situação",
+   "B": "trocou direta e inversa",
+   "C": "errou o que fica fixo na situação",
+   "E": "errou o que fica fixo na situação"
+  },
+  "banestes-base-treino10#13": {
+   "A": "errou o que fica fixo na situação",
+   "C": "errou o que fica fixo na situação",
+   "D": "errou o que fica fixo na situação",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-base-treino10#14": {
+   "A": "somou a diferença em vez da proporção",
+   "B": "somou grandezas diferentes",
+   "D": "trocou direta e inversa",
+   "E": "multiplicou tudo, sem dividir nada"
+  },
+  "banestes-base-treino10#15": {
+   "A": "multiplicou tudo, sem dividir nada",
+   "B": "trocou direta e inversa",
+   "D": "somou a diferença em vez da proporção",
+   "E": "somou grandezas diferentes"
+  },
+  "banestes-base-treino10#16": {
+   "A": "somou a diferença em vez da proporção",
+   "B": "somou grandezas diferentes",
+   "C": "trocou direta e inversa",
+   "D": "multiplicou tudo, sem dividir nada"
+  },
+  "banestes-base-treino10#17": {
+   "A": "trocou direta e inversa",
+   "B": "errou o que fica fixo na situação",
+   "C": "errou o que fica fixo na situação",
+   "D": "errou o que fica fixo na situação"
+  },
+  "banestes-base-treino10#18": {
+   "A": "errou o que fica fixo na situação",
+   "B": "errou o que fica fixo na situação",
+   "C": "trocou direta e inversa",
+   "D": "errou o que fica fixo na situação"
+  },
+  "banestes-base-treino10#19": {
+   "A": "parou no valor de 1 unidade",
+   "B": "trocou direta e inversa",
+   "C": "somou a diferença em vez da proporção",
+   "E": "multiplicou sem dividir pelo valor inicial"
+  },
+  "banestes-base-treino10#20": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "somou a diferença em vez da proporção",
+   "E": "multiplicou sem dividir pelo valor inicial"
+  },
+  "banestes-base-treino10#21": {
+   "A": "errou o que fica fixo na situação",
+   "C": "errou o que fica fixo na situação",
+   "D": "errou o que fica fixo na situação",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-base-treino10#22": {
+   "B": "somou a diferença em vez da proporção",
+   "C": "repetiu o valor da situação inicial",
+   "D": "multiplicou sem dividir pelo valor inicial",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-base-treino10#23": {
+   "A": "parou no valor de 1 unidade",
+   "D": "multiplicou sem dividir pelo valor inicial",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-base-treino10#24": {
+   "A": "trocou direta e inversa",
+   "D": "somou a diferença em vez da proporção",
+   "E": "multiplicou sem dividir pelo valor inicial"
+  },
+  "banestes-base-treino10#25": {
+   "A": "dividiu sem montar o total fixo",
+   "B": "trocou direta e inversa",
+   "C": "repetiu o valor da situação inicial",
+   "D": "somou a diferença em vez da proporção"
+  },
+  "banestes-base-treino10#26": {
+   "A": "multiplicou tudo, sem dividir nada",
+   "B": "somou a diferença em vez da proporção",
+   "D": "somou grandezas diferentes",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-base-treino10#27": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "somou a diferença em vez da proporção"
+  },
+  "banestes-base-treino10#28": {
+   "B": "trocou direta e inversa",
+   "C": "errou o que fica fixo na situação",
+   "D": "errou o que fica fixo na situação",
+   "E": "errou o que fica fixo na situação"
+  },
+  "banestes-base-treino10#29": {
+   "B": "somou a diferença em vez da proporção",
+   "C": "repetiu o valor da situação inicial",
+   "D": "parou no total fixo, sem dividir",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-base-treino10#30": {
+   "A": "dividiu sem montar o total fixo",
+   "B": "trocou direta e inversa",
+   "C": "repetiu o valor da situação inicial",
+   "D": "somou a diferença em vez da proporção"
+  },
+  "banestes-base-treino10#31": {
+   "A": "multiplicou tudo, sem dividir nada",
+   "B": "somou a diferença em vez da proporção",
+   "C": "somou grandezas diferentes",
+   "D": "trocou direta e inversa"
+  },
+  "banestes-base-treino10#32": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino10#33": {
+   "B": "errou o que fica fixo na situação",
+   "C": "errou o que fica fixo na situação",
+   "D": "errou o que fica fixo na situação",
+   "E": "errou o que fica fixo na situação"
+  },
+  "banestes-base-treino10#34": {
+   "B": "somou a diferença em vez da proporção",
+   "C": "repetiu o valor da situação inicial",
+   "D": "trocou direta e inversa",
+   "E": "multiplicou sem dividir pelo valor inicial"
+  },
+  "banestes-base-treino10#35": {
+   "C": "somou a diferença em vez da proporção",
+   "D": "trocou direta e inversa",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino10#36": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino10#37": {
+   "A": "trocou direta e inversa",
+   "B": "parou no valor de 1 unidade",
+   "E": "multiplicou sem dividir pelo valor inicial"
+  },
+  "banestes-base-treino10#38": {
+   "A": "trocou direta e inversa",
+   "B": "somou a diferença em vez da proporção",
+   "E": "multiplicou sem dividir pelo valor inicial"
+  },
+  "banestes-base-treino10#39": {
+   "B": "somou a diferença em vez da proporção",
+   "C": "repetiu o valor da situação inicial",
+   "D": "trocou direta e inversa",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino10#40": {
+   "A": "dividiu sem montar o total fixo",
+   "C": "somou a diferença em vez da proporção",
+   "D": "trocou direta e inversa",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#1": {
+   "A": "somou a diferença em vez da proporção",
+   "B": "achou que a grandeza fica igual",
+   "D": "não decidiu se sobe ou desce",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-base-treino8#2": {
+   "B": "somou a diferença em vez da proporção",
+   "D": "não decidiu se sobe ou desce",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-base-treino8#3": {
+   "B": "não decidiu se sobe ou desce",
+   "C": "achou que a grandeza fica igual",
+   "D": "somou a diferença em vez da proporção"
+  },
+  "banestes-base-treino8#4": {
+   "B": "somou a diferença em vez da proporção",
+   "C": "trocou direta e inversa",
+   "D": "achou que a grandeza fica igual"
+  },
+  "banestes-base-treino8#5": {
+   "A": "repetiu o valor da situação inicial",
+   "B": "somou a diferença em vez da proporção",
+   "C": "somou os dados em vez de multiplicar"
+  },
+  "banestes-base-treino8#6": {
+   "A": "repetiu o valor da situação inicial",
+   "B": "somou a diferença em vez da proporção",
+   "C": "somou os dados em vez de multiplicar"
+  },
+  "banestes-base-treino8#7": {
+   "A": "repetiu o valor da situação inicial",
+   "B": "somou a diferença em vez da proporção",
+   "C": "somou os dados em vez de multiplicar"
+  },
+  "banestes-base-treino8#8": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "somou a diferença em vez da proporção",
+   "D": "somou os dados em vez de multiplicar"
+  },
+  "banestes-base-treino8#9": {
+   "A": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#10": {
+   "C": "somou a diferença em vez da proporção",
+   "D": "repetiu o valor da situação inicial",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#11": {
+   "A": "trocou direta e inversa",
+   "B": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#12": {
+   "D": "repetiu o valor da situação inicial",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-base-treino8#13": {
+   "A": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#14": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "somou a diferença em vez da proporção"
+  },
+  "banestes-base-treino8#15": {
+   "A": "trocou direta e inversa",
+   "B": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#16": {
+   "C": "somou a diferença em vez da proporção",
+   "D": "repetiu o valor da situação inicial",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-base-treino8#17": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "somou a diferença em vez da proporção"
+  },
+  "banestes-base-treino8#18": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "somou a diferença em vez da proporção"
+  },
+  "banestes-base-treino8#19": {
+   "A": "repetiu o valor da situação inicial",
+   "B": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#20": {
+   "C": "somou a diferença em vez da proporção",
+   "D": "parou no total fixo, sem dividir",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-base-treino8#21": {
+   "A": "somou a diferença em vez da proporção",
+   "D": "usou só o acréscimo, não o novo total",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#22": {
+   "C": "repetiu o valor da situação inicial",
+   "D": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#23": {
+   "A": "trocou direta e inversa",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#24": {
+   "A": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#25": {
+   "C": "trocou direta e inversa",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#26": {
+   "A": "trocou direta e inversa",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#27": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#28": {
+   "A": "trocou direta e inversa",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#29": {
+   "B": "somou a diferença em vez da proporção",
+   "C": "repetiu o valor da situação inicial",
+   "D": "trocou direta e inversa",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#30": {
+   "A": "trocou direta e inversa",
+   "B": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#31": {
+   "A": "trocou direta e inversa",
+   "B": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#32": {
+   "A": "repetiu o valor da situação inicial",
+   "B": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#33": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#34": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#35": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#36": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "somou a diferença em vez da proporção",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#37": {
+   "B": "somou a diferença em vez da proporção",
+   "C": "repetiu o valor da situação inicial",
+   "D": "trocou direta e inversa",
+   "E": "parou no total fixo, sem dividir"
+  },
+  "banestes-base-treino8#38": {
+   "B": "somou a diferença em vez da proporção",
+   "C": "repetiu o valor da situação inicial",
+   "D": "multiplicou sem dividir pelo valor inicial",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-base-treino8#39": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "somou a diferença em vez da proporção"
+  },
+  "banestes-base-treino8#40": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "somou a diferença em vez da proporção",
+   "E": "multiplicou sem dividir pelo valor inicial"
+  },
+  "banestes-base-treino9#1": {
+   "A": "pegou múltiplo de só um dos números",
+   "C": "pegou múltiplo de só um dos números",
+   "D": "pegou múltiplo de só um dos números",
+   "E": "pegou múltiplo de só um dos números"
+  },
+  "banestes-base-treino9#2": {
+   "A": "pegou múltiplo de só um dos números",
+   "B": "pegou múltiplo de só um dos números",
+   "D": "pegou múltiplo de só um dos números",
+   "E": "pegou múltiplo de só um dos números"
+  },
+  "banestes-base-treino9#3": {
+   "B": "pegou múltiplo de só um dos números",
+   "C": "pegou múltiplo de só um dos números",
+   "D": "pegou múltiplo de só um dos números",
+   "E": "pegou múltiplo de só um dos números"
+  },
+  "banestes-base-treino9#4": {
+   "A": "pegou múltiplo de só um dos números",
+   "C": "pegou múltiplo de só um dos números",
+   "D": "pegou múltiplo de só um dos números",
+   "E": "pegou múltiplo de só um dos números"
+  },
+  "banestes-base-treino9#5": {
+   "C": "pegou divisor de só um dos números",
+   "D": "pegou divisor de só um dos números"
+  },
+  "banestes-base-treino9#6": {
+   "A": "pegou divisor de só um dos números",
+   "D": "pegou divisor de só um dos números"
+  },
+  "banestes-base-treino9#7": {
+   "A": "achou divisor comum, mas não o maior",
+   "B": "achou divisor comum, mas não o maior",
+   "D": "usou a diferença dos números",
+   "E": "confundiu MDC com MMC"
+  },
+  "banestes-base-treino9#8": {
+   "A": "achou divisor comum, mas não o maior",
+   "B": "achou divisor comum, mas não o maior",
+   "D": "usou a diferença dos números",
+   "E": "confundiu MDC com MMC"
+  },
+  "banestes-base-treino9#9": {
+   "C": "usou a diferença dos números",
+   "D": "pegou divisor de só um dos números",
+   "E": "confundiu MDC com MMC"
+  },
+  "banestes-base-treino9#10": {
+   "A": "achou divisor comum, mas não o maior",
+   "B": "achou divisor comum, mas não o maior",
+   "E": "confundiu MDC com MMC"
+  },
+  "banestes-base-treino9#11": {
+   "A": "confundiu MDC com MMC",
+   "D": "achou múltiplo comum, mas não o menor",
+   "E": "achou múltiplo comum, mas não o menor"
+  },
+  "banestes-base-treino9#12": {
+   "A": "confundiu MDC com MMC",
+   "B": "pegou múltiplo de só um dos números",
+   "C": "somou os números em vez de achar MDC/MMC",
+   "E": "achou múltiplo comum, mas não o menor"
+  },
+  "banestes-base-treino9#13": {
+   "A": "confundiu MDC com MMC",
+   "B": "pegou múltiplo de só um dos números",
+   "C": "somou os números em vez de achar MDC/MMC"
+  },
+  "banestes-base-treino9#14": {
+   "A": "confundiu MDC com MMC",
+   "B": "pegou múltiplo de só um dos números",
+   "C": "somou os números em vez de achar MDC/MMC",
+   "E": "achou múltiplo comum, mas não o menor"
+  },
+  "banestes-base-treino9#15": {
+   "A": "achou divisor comum, mas não o maior",
+   "B": "respondeu outra grandeza, não a pedida",
+   "E": "confundiu MDC com MMC"
+  },
+  "banestes-base-treino9#16": {
+   "C": "pegou divisor de só um dos números",
+   "D": "pegou divisor de só um dos números",
+   "E": "confundiu MDC com MMC"
+  },
+  "banestes-base-treino9#17": {
+   "C": "pegou divisor de só um dos números",
+   "D": "pegou divisor de só um dos números",
+   "E": "confundiu MDC com MMC"
+  },
+  "banestes-base-treino9#18": {
+   "A": "contou os pedaços de uma barra só",
+   "B": "respondeu outra grandeza, não a pedida",
+   "C": "contou os pedaços de uma barra só"
+  },
+  "banestes-base-treino9#19": {
+   "A": "contou os pedaços de uma barra só",
+   "B": "contou os pedaços de uma barra só",
+   "C": "respondeu outra grandeza, não a pedida"
+  },
+  "banestes-base-treino9#20": {
+   "A": "contou os pedaços de uma barra só",
+   "D": "respondeu outra grandeza, não a pedida",
+   "E": "achou divisor comum, mas não o maior"
+  },
+  "banestes-base-treino9#21": {
+   "B": "respondeu outra grandeza, não a pedida",
+   "C": "respondeu outra grandeza, não a pedida",
+   "D": "respondeu outra grandeza, não a pedida",
+   "E": "achou divisor comum, mas não o maior"
+  },
+  "banestes-base-treino9#22": {
+   "A": "respondeu outra grandeza, não a pedida",
+   "B": "respondeu outra grandeza, não a pedida",
+   "E": "confundiu MDC com MMC"
+  },
+  "banestes-base-treino9#23": {
+   "B": "respondeu outra grandeza, não a pedida",
+   "C": "respondeu outra grandeza, não a pedida",
+   "D": "achou divisor comum, mas não o maior"
+  },
+  "banestes-base-treino9#24": {
+   "A": "achou divisor comum, mas não o maior",
+   "B": "respondeu outra grandeza, não a pedida",
+   "C": "respondeu outra grandeza, não a pedida",
+   "D": "respondeu outra grandeza, não a pedida"
+  },
+  "banestes-base-treino9#25": {
+   "A": "confundiu MDC com MMC",
+   "B": "somou os números em vez de achar MDC/MMC",
+   "E": "achou múltiplo comum, mas não o menor"
+  },
+  "banestes-base-treino9#26": {
+   "A": "confundiu MDC com MMC",
+   "B": "pegou múltiplo de só um dos números",
+   "C": "somou os números em vez de achar MDC/MMC"
+  },
+  "banestes-base-treino9#27": {
+   "A": "confundiu MDC com MMC",
+   "B": "pegou múltiplo de só um dos números",
+   "C": "somou os números em vez de achar MDC/MMC",
+   "E": "achou múltiplo comum, mas não o menor"
+  },
+  "banestes-base-treino9#28": {
+   "A": "confundiu MDC com MMC",
+   "D": "achou múltiplo comum, mas não o menor",
+   "E": "achou múltiplo comum, mas não o menor"
+  },
+  "banestes-base-treino9#29": {
+   "A": "confundiu MDC com MMC",
+   "B": "pegou múltiplo de só um dos números",
+   "C": "somou os números em vez de achar MDC/MMC",
+   "E": "achou múltiplo comum, mas não o menor"
+  },
+  "banestes-base-treino9#30": {
+   "A": "somou os números em vez de achar MDC/MMC",
+   "D": "achou múltiplo comum, mas não o menor",
+   "E": "achou múltiplo comum, mas não o menor"
+  },
+  "banestes-base-treino9#31": {
+   "A": "confundiu MDC com MMC",
+   "B": "pegou múltiplo de só um dos números",
+   "D": "somou os números em vez de achar MDC/MMC"
+  },
+  "banestes-base-treino9#32": {
+   "A": "confundiu MDC com MMC",
+   "B": "pegou múltiplo de só um dos números",
+   "D": "somou os números em vez de achar MDC/MMC"
+  },
+  "banestes-base-treino9#33": {
+   "A": "pegou múltiplo de só um dos números",
+   "B": "somou os números em vez de achar MDC/MMC",
+   "C": "deixou um dos números de fora",
+   "E": "achou múltiplo comum, mas não o menor"
+  },
+  "banestes-base-treino9#34": {
+   "C": "somou os números em vez de achar MDC/MMC",
+   "D": "achou múltiplo comum, mas não o menor",
+   "E": "usou a diferença dos números"
+  },
+  "banestes-base-treino9#35": {
+   "A": "confundiu MDC com MMC",
+   "C": "somou os números em vez de achar MDC/MMC",
+   "E": "usou a diferença dos números"
+  },
+  "banestes-base-treino9#36": {
+   "A": "confundiu MDC com MMC",
+   "C": "achou múltiplo comum, mas não o menor",
+   "D": "usou a diferença dos números"
+  },
+  "banestes-base-treino9#37": {
+   "A": "achou múltiplo comum, mas não o menor",
+   "B": "usou a diferença dos números",
+   "E": "confundiu MDC com MMC"
+  },
+  "banestes-base-treino9#38": {
+   "D": "parou no produto, sem dividir pelo MDC",
+   "E": "multiplicou pelo MDC em vez de dividir"
+  },
+  "banestes-base-treino9#39": {
+   "D": "parou no produto, sem dividir pelo MDC",
+   "E": "multiplicou pelo MDC em vez de dividir"
+  },
+  "banestes-base-treino9#40": {
+   "D": "parou no produto, sem dividir pelo MDC",
+   "E": "multiplicou pelo MDC em vez de dividir"
+  },
+  "banestes-lacunas1#1": {
+   "A": "achou divisor comum, mas não o maior",
+   "D": "somou os números em vez de achar MDC/MMC",
+   "E": "confundiu MDC com MMC"
+  },
+  "banestes-lacunas1#5": {
+   "B": "deu a negação no lugar da equivalente",
+   "C": "achou que a inversa equivale",
+   "D": "achou que a recíproca equivale",
+   "E": "trocou a condicional por \"e\""
+  },
+  "banestes-lacunas1#7": {
+   "A": "deu a equivalente no lugar da negação",
+   "B": "negou a condicional com outro se…então",
+   "C": "negou a condicional com outro se…então",
+   "E": "usou p falsa, que não nega a condicional"
+  },
+  "banestes-lacunas1#11": {
+   "A": "negou só uma das partes",
+   "C": "trocou o conectivo sem negar as partes",
+   "D": "negou as partes sem trocar o conectivo"
+  },
+  "banestes-lacunas1#16": {
+   "A": "achou divisor comum, mas não o maior",
+   "B": "achou divisor comum, mas não o maior",
+   "D": "somou os números em vez de achar MDC/MMC",
+   "E": "confundiu MDC com MMC"
+  },
+  "banestes-macetes-logica#1": {
+   "A": "errou a posição pelo resto da divisão",
+   "C": "errou a posição pelo resto da divisão",
+   "D": "errou a posição pelo resto da divisão",
+   "E": "errou a posição pelo resto da divisão"
+  },
+  "banestes-macetes-logica#2": {
+   "A": "errou a posição pelo resto da divisão",
+   "B": "errou a posição pelo resto da divisão",
+   "D": "errou a posição pelo resto da divisão",
+   "E": "errou a posição pelo resto da divisão"
+  },
+  "banestes-macetes-logica#3": {
+   "B": "errou a posição pelo resto da divisão",
+   "C": "errou a posição pelo resto da divisão",
+   "D": "errou a posição pelo resto da divisão",
+   "E": "errou a posição pelo resto da divisão"
+  },
+  "banestes-macetes-logica#4": {
+   "A": "errou a posição pelo resto da divisão",
+   "C": "errou a posição pelo resto da divisão",
+   "D": "errou a posição pelo resto da divisão"
+  },
+  "banestes-macetes-logica#5": {
+   "B": "errou a posição pelo resto da divisão",
+   "C": "errou a posição pelo resto da divisão",
+   "E": "errou a posição pelo resto da divisão"
+  },
+  "banestes-macetes-logica#6": {
+   "A": "não montou o pior caso",
+   "B": "não montou o pior caso",
+   "D": "não montou o pior caso"
+  },
+  "banestes-macetes-logica#7": {
+   "A": "não montou o pior caso",
+   "B": "não montou o pior caso",
+   "C": "não montou o pior caso",
+   "E": "não montou o pior caso"
+  },
+  "banestes-macetes-logica#8": {
+   "A": "não montou o pior caso",
+   "C": "não montou o pior caso",
+   "D": "esqueceu o +1 do pior caso"
+  },
+  "banestes-macetes-logica#9": {
+   "A": "não montou o pior caso",
+   "B": "esqueceu o +1 do pior caso"
+  },
+  "banestes-macetes-logica#10": {
+   "A": "não montou o pior caso",
+   "C": "esqueceu o +1 do pior caso"
+  },
+  "banestes-macetes-logica#11": {
+   "B": "errou a sobra da divisão por 7",
+   "C": "errou o número de dias do mês",
+   "D": "errou a sobra da divisão por 7",
+   "E": "voltou dias em vez de avançar"
+  },
+  "banestes-macetes-logica#12": {
+   "A": "errou a sobra da divisão por 7",
+   "C": "voltou dias em vez de avançar",
+   "D": "errou a sobra da divisão por 7",
+   "E": "errou a sobra da divisão por 7"
+  },
+  "banestes-macetes-logica#13": {
+   "B": "voltou dias em vez de avançar",
+   "D": "errou o avanço de ano comum ou bissexto"
+  },
+  "banestes-macetes-logica#14": {
+   "C": "voltou dias em vez de avançar",
+   "D": "errou o avanço de ano comum ou bissexto"
+  },
+  "banestes-macetes-logica#15": {
+   "B": "errou a sobra da divisão por 7"
+  },
+  "banestes-macetes-logica#16": {
+   "B": "não testou cada hipótese contra a regra",
+   "C": "não testou cada hipótese contra a regra",
+   "D": "não testou cada hipótese contra a regra",
+   "E": "não testou cada hipótese contra a regra"
+  },
+  "banestes-macetes-logica#17": {
+   "A": "não testou cada hipótese contra a regra",
+   "C": "não testou cada hipótese contra a regra",
+   "D": "não testou cada hipótese contra a regra",
+   "E": "não testou cada hipótese contra a regra"
+  },
+  "banestes-macetes-logica#18": {
+   "A": "não testou cada hipótese contra a regra",
+   "B": "não testou cada hipótese contra a regra",
+   "C": "não testou cada hipótese contra a regra",
+   "D": "não testou cada hipótese contra a regra"
+  },
+  "banestes-macetes-logica#19": {
+   "D": "errou a fórmula da soma 1 a n",
+   "E": "esqueceu de dividir por 2"
+  },
+  "banestes-macetes-logica#20": {
+   "B": "errou a fórmula da soma 1 a n",
+   "C": "errou a fórmula da soma 1 a n",
+   "E": "esqueceu de dividir por 2"
+  },
+  "banestes-macetes-logica#21": {
+   "A": "errou a fórmula da soma 1 a n"
+  },
+  "banestes-macetes-logica#22": {
+   "A": "respondeu outra grandeza, não a pedida",
+   "B": "errou a fórmula da soma 1 a n"
+  },
+  "banestes-macetes-logica#23": {
+   "A": "errou a fórmula da soma 1 a n",
+   "B": "errou a fórmula da soma 1 a n",
+   "E": "esqueceu de dividir por 2"
+  },
+  "banestes-mrl-nivel1#1": {
+   "A": "não conferiu todas as pistas na tabela",
+   "C": "não conferiu todas as pistas na tabela",
+   "D": "não conferiu todas as pistas na tabela",
+   "E": "não conferiu todas as pistas na tabela"
+  },
+  "banestes-mrl-nivel1#2": {
+   "B": "repetiu a última diferença",
+   "E": "pulou ou repetiu um passo"
+  },
+  "banestes-mrl-nivel1#3": {
+   "D": "repetiu a última diferença",
+   "E": "pulou ou repetiu um passo"
+  },
+  "banestes-mrl-nivel1#4": {
+   "A": "errou a sobra da divisão por 7",
+   "B": "errou a sobra da divisão por 7",
+   "D": "errou a sobra da divisão por 7",
+   "E": "errou a sobra da divisão por 7"
+  },
+  "banestes-mrl-nivel1#5": {
+   "C": "não aplicou todos os giros",
+   "D": "não aplicou todos os giros",
+   "E": "não aplicou todos os giros"
+  },
+  "banestes-mrl-nivel1#6": {
+   "A": "não achou o critério comum do grupo",
+   "B": "não achou o critério comum do grupo",
+   "C": "não achou o critério comum do grupo",
+   "E": "não achou o critério comum do grupo"
+  },
+  "banestes-mrl-nivel1#7": {
+   "A": "errou a negação de \"todo\"",
+   "B": "trocou a ordem dos termos, sem negar",
+   "D": "errou a negação de \"todo\"",
+   "E": "errou a negação de \"todo\""
+  },
+  "banestes-mrl-nivel1#8": {
+   "B": "negou as partes sem trocar o conectivo",
+   "C": "trocou o conectivo sem negar as partes",
+   "E": "negou só uma das partes"
+  },
+  "banestes-mrl-nivel1#9": {
+   "A": "achou que a inversa equivale",
+   "B": "deu a negação no lugar da equivalente",
+   "C": "achou que a recíproca equivale",
+   "D": "trocou a condicional por \"e\""
+  },
+  "banestes-mrl-nivel1#10": {
+   "B": "negou a condicional com outro se…então",
+   "C": "usou p falsa, que não nega a condicional",
+   "D": "negou a condicional com outro se…então",
+   "E": "deu a equivalente no lugar da negação"
+  },
+  "banestes-mrl-nivel1#11": {
+   "A": "inverteu a premissa universal",
+   "B": "concluiu o que contradiz as premissas",
+   "C": "inverteu a premissa universal",
+   "E": "aceitou conclusão que não decorre"
+  },
+  "banestes-mrl-nivel1#12": {
+   "A": "ignorou a ordem das operações",
+   "E": "ignorou a ordem das operações"
+  },
+  "banestes-mrl-nivel1#13": {
+   "A": "errou o sinal da potência",
+   "D": "trocou o sinal do resultado",
+   "E": "errou o sinal da potência"
+  },
+  "banestes-mrl-nivel1#14": {
+   "A": "trocou o sinal do resultado",
+   "B": "esqueceu o sinal do número negativo"
+  },
+  "banestes-mrl-nivel1#15": {
+   "A": "deixou divisores de fora da contagem",
+   "B": "deixou divisores de fora da contagem",
+   "C": "deixou divisores de fora da contagem"
+  },
+  "banestes-mrl-nivel1#16": {
+   "A": "confundiu MDC com MMC",
+   "B": "somou os números em vez de achar MDC/MMC",
+   "D": "pegou múltiplo de só um dos números",
+   "E": "achou múltiplo comum, mas não o menor"
+  },
+  "banestes-mrl-nivel1#17": {
+   "A": "achou divisor comum, mas não o maior",
+   "C": "pegou divisor de só um dos números",
+   "D": "somou os números em vez de achar MDC/MMC",
+   "E": "confundiu MDC com MMC"
+  },
+  "banestes-mrl-nivel1#18": {
+   "C": "somou numeradores e denominadores"
+  },
+  "banestes-mrl-nivel1#19": {
+   "A": "parou no valor de 1 unidade",
+   "C": "respondeu outra grandeza, não a pedida"
+  },
+  "banestes-mrl-nivel1#20": {
+   "C": "montou a razão com a base errada",
+   "D": "montou a razão com a base errada",
+   "E": "montou a razão com a base errada"
+  },
+  "banestes-mrl-nivel1#21": {
+   "A": "respondeu outra grandeza, não a pedida",
+   "B": "dividiu ao meio, sem a proporção"
+  },
+  "banestes-mrl-nivel1#22": {
+   "A": "trocou direta e inversa",
+   "B": "somou a diferença em vez da proporção",
+   "E": "multiplicou sem dividir pelo valor inicial"
+  },
+  "banestes-mrl-nivel1#23": {
+   "C": "somou a diferença em vez da proporção",
+   "D": "somou a diferença em vez da proporção",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-mrl-nivel1#24": {
+   "A": "trocou direta e inversa",
+   "B": "repetiu o valor da situação inicial",
+   "C": "esqueceu uma das grandezas da composta"
+  },
+  "banestes-mrl-nivel1#25": {
+   "E": "respondeu outra grandeza, não a pedida"
+  },
+  "banestes-mrl-nivel1#26": {
+   "A": "aplicou só um dos percentuais",
+   "D": "achou que aumento e desconto iguais se anulam",
+   "E": "aplicou só um dos percentuais"
+  },
+  "banestes-mrl-nivel1#27": {
+   "E": "somou sem dividir pela quantidade"
+  },
+  "banestes-mrl-nivel1#28": {
+   "A": "dividiu pela soma errada na média ponderada",
+   "B": "ignorou os pesos da média",
+   "E": "somou sem dividir pela quantidade"
+  },
+  "banestes-mrl-nivel1#29": {
+   "A": "não ordenou os dados antes da mediana"
+  },
+  "banestes-mrl-nivel1#30": {
+   "C": "confundiu média, mediana e moda",
+   "D": "confundiu média, mediana e moda"
+  },
+  "banestes-mrl-nivel1#31": {
+   "A": "não usou maior menos menor valor",
+   "B": "não usou maior menos menor valor"
+  },
+  "banestes-mrl-nivel1#32": {
+   "A": "somou desvios com sinal (dão zero)",
+   "D": "respondeu outra grandeza, não a pedida",
+   "E": "somou sem dividir pela quantidade"
+  },
+  "banestes-mrl-nivel1#33": {
+   "B": "parou na variância",
+   "C": "respondeu outra grandeza, não a pedida",
+   "E": "elevou ao quadrado em vez de extrair raiz"
+  },
+  "banestes-mrl-nivel1#34": {
+   "A": "não converteu a % em graus (360°)"
+  },
+  "banestes-mrl-nivel1#36": {
+   "B": "somou etapas que se multiplicam"
+  },
+  "banestes-mrl-nivel1#37": {
+   "B": "contou só um dos grupos",
+   "C": "contou só um dos grupos",
+   "E": "multiplicou quando era um OU outro"
+  },
+  "banestes-mrl-nivel1#38": {
+   "D": "contou repetição que não pode haver"
+  },
+  "banestes-mrl-nivel1#39": {
+   "C": "usou arranjo onde a ordem não importa",
+   "D": "contou repetição que não pode haver"
+  },
+  "banestes-mrl-nivel2#1": {
+   "A": "não conferiu todas as pistas na tabela",
+   "C": "não conferiu todas as pistas na tabela",
+   "D": "não conferiu todas as pistas na tabela",
+   "E": "não conferiu todas as pistas na tabela"
+  },
+  "banestes-mrl-nivel2#2": {
+   "A": "errou a alternância das operações"
+  },
+  "banestes-mrl-nivel2#3": {
+   "B": "pulou ou repetiu um passo",
+   "C": "pulou ou repetiu um passo",
+   "D": "pulou ou repetiu um passo",
+   "E": "pulou ou repetiu um passo"
+  },
+  "banestes-mrl-nivel2#4": {
+   "A": "errou a sobra da divisão por 7",
+   "B": "errou o número de dias do mês",
+   "C": "errou a sobra da divisão por 7",
+   "E": "errou a sobra da divisão por 7"
+  },
+  "banestes-mrl-nivel2#5": {
+   "A": "não aplicou todos os giros",
+   "B": "não aplicou todos os giros",
+   "D": "não aplicou todos os giros"
+  },
+  "banestes-mrl-nivel2#6": {
+   "A": "não compôs os trechos do deslocamento",
+   "C": "errou o lado da virada",
+   "D": "não compôs os trechos do deslocamento",
+   "E": "não compôs os trechos do deslocamento"
+  },
+  "banestes-mrl-nivel2#7": {
+   "B": "não compôs os trechos do deslocamento",
+   "C": "não compôs os trechos do deslocamento",
+   "D": "não compôs os trechos do deslocamento",
+   "E": "não compôs os trechos do deslocamento"
+  },
+  "banestes-mrl-nivel2#8": {
+   "A": "esqueceu que o ponteiro das horas anda",
+   "C": "esqueceu que o ponteiro das horas anda"
+  },
+  "banestes-mrl-nivel2#9": {
+   "A": "não achou o critério comum do grupo",
+   "B": "não achou o critério comum do grupo",
+   "C": "não achou o critério comum do grupo",
+   "D": "não achou o critério comum do grupo"
+  },
+  "banestes-mrl-nivel2#10": {
+   "A": "deu a negação no lugar da equivalente",
+   "B": "achou que a recíproca equivale",
+   "C": "negou a parte errada no \"ou\"",
+   "E": "trocou a condicional por \"e\""
+  },
+  "banestes-mrl-nivel2#11": {
+   "B": "trocou a condicional por \"e\"",
+   "C": "achou que a inversa equivale",
+   "D": "deu a negação no lugar da equivalente",
+   "E": "achou que a recíproca equivale"
+  },
+  "banestes-mrl-nivel2#12": {
+   "A": "usou p falsa, que não nega a condicional",
+   "B": "deu a equivalente no lugar da negação",
+   "D": "negou a condicional com outro se…então",
+   "E": "negou a condicional com outro se…então"
+  },
+  "banestes-mrl-nivel2#13": {
+   "B": "errou a tabela-verdade da condicional",
+   "D": "errou a tabela-verdade da condicional"
+  },
+  "banestes-mrl-nivel2#14": {
+   "B": "concluiu o que contradiz as premissas",
+   "D": "não viu o modus tollens",
+   "E": "aceitou conclusão que não decorre"
+  },
+  "banestes-mrl-nivel2#15": {
+   "C": "trocou o conectivo sem negar as partes",
+   "D": "negou só uma das partes",
+   "E": "negou as partes sem trocar o conectivo"
+  },
+  "banestes-mrl-nivel2#16": {
+   "A": "errou a negação de \"algum\"",
+   "C": "errou a negação de \"algum\""
+  },
+  "banestes-mrl-nivel2#17": {
+   "A": "ignorou a ordem das operações",
+   "B": "ignorou a ordem das operações",
+   "E": "errou o sinal da potência"
+  },
+  "banestes-mrl-nivel2#18": {
+   "A": "deixou um dos números de fora",
+   "B": "pegou múltiplo de só um dos números",
+   "E": "deixou um dos números de fora"
+  },
+  "banestes-mrl-nivel2#19": {
+   "A": "achou divisor comum, mas não o maior",
+   "B": "achou divisor comum, mas não o maior",
+   "D": "somou os números em vez de achar MDC/MMC",
+   "E": "confundiu MDC com MMC"
+  },
+  "banestes-mrl-nivel2#20": {
+   "A": "errou a fórmula do número de divisores",
+   "C": "errou a fórmula do número de divisores",
+   "D": "deixou divisores de fora da contagem"
+  },
+  "banestes-mrl-nivel2#21": {
+   "A": "deixou um dos números de fora",
+   "C": "deixou um dos números de fora",
+   "D": "trocou o sinal do resultado",
+   "E": "deixou um dos números de fora"
+  },
+  "banestes-mrl-nivel2#22": {
+   "C": "confundiu a fração gasta com a que sobra",
+   "E": "confundiu a fração gasta com a que sobra"
+  },
+  "banestes-mrl-nivel2#23": {
+   "A": "trocou direta e inversa",
+   "B": "dividiu ao meio, sem a proporção"
+  },
+  "banestes-mrl-nivel2#24": {
+   "A": "esqueceu uma das grandezas da composta",
+   "C": "repetiu o valor da situação inicial",
+   "D": "esqueceu uma das grandezas da composta",
+   "E": "trocou direta e inversa"
+  },
+  "banestes-mrl-nivel2#25": {
+   "A": "esqueceu uma das grandezas da composta",
+   "D": "repetiu o valor da situação inicial",
+   "E": "esqueceu uma das grandezas da composta"
+  },
+  "banestes-mrl-nivel2#26": {
+   "A": "usou a base errada da porcentagem",
+   "D": "usou a diferença como se fosse %",
+   "E": "deu o fator, não o aumento"
+  },
+  "banestes-mrl-nivel2#27": {
+   "B": "fez a média das taxas",
+   "E": "somou descontos sucessivos"
+  },
+  "banestes-mrl-nivel2#28": {
+   "C": "fez a média das taxas",
+   "D": "usou a base errada da porcentagem",
+   "E": "não fez porcentagem de porcentagem"
+  },
+  "banestes-mrl-nivel2#29": {
+   "A": "ignorou os pesos da média",
+   "C": "confundiu média, mediana e moda",
+   "E": "dividiu pela soma errada na média ponderada"
+  },
+  "banestes-mrl-nivel2#30": {
+   "A": "pegou só um dos dois do meio",
+   "B": "confundiu média, mediana e moda",
+   "D": "pegou só um dos dois do meio",
+   "E": "não ordenou os dados antes da mediana"
+  },
+  "banestes-mrl-nivel2#31": {
+   "E": "ignorou os pesos da média"
+  },
+  "banestes-mrl-nivel2#32": {
+   "A": "somou desvios com sinal (dão zero)",
+   "C": "usou divisor amostral no lugar do populacional",
+   "E": "somou sem dividir pela quantidade"
+  },
+  "banestes-mrl-nivel2#33": {
+   "C": "achou que média igual dá dispersão igual",
+   "D": "achou que média igual dá dispersão igual"
+  },
+  "banestes-mrl-nivel2#34": {
+   "A": "respondeu outra grandeza, não a pedida"
+  },
+  "banestes-mrl-nivel2#35": {
+   "A": "não converteu a % em graus (360°)",
+   "B": "não converteu a % em graus (360°)"
+  },
+  "banestes-mrl-nivel2#36": {
+   "C": "usou a diferença como se fosse %"
+  },
+  "banestes-mrl-nivel2#37": {
+   "A": "somou etapas que se multiplicam",
+   "B": "somou etapas que se multiplicam",
+   "C": "usou combinação onde a ordem importa",
+   "E": "contou repetição que não pode haver"
+  },
+  "banestes-mrl-nivel2#38": {
+   "C": "dividiu por k em vez de k!",
+   "D": "usou arranjo onde a ordem não importa"
+  },
+  "banestes-mrl-nivel2#39": {
+   "D": "usou arranjo onde a ordem não importa",
+   "E": "contou repetição que não pode haver"
+  },
+  "banestes-mrl-nivel2#40": {
+   "B": "somou etapas que se multiplicam",
+   "C": "usou combinação onde a ordem importa",
+   "D": "deixou um dos números de fora"
+  },
+  "banestes-mrl-nivel2#41": {
+   "E": "não fixou a posição dada"
+  },
+  "banestes-mrl-nivel2#42": {
+   "A": "somou etapas que se multiplicam",
+   "C": "esqueceu uma das etapas",
+   "D": "proibiu repetição que era permitida"
+  },
+  "banestes-prova1#11": {
+   "C": "achou que aumento e desconto iguais se anulam",
+   "E": "trocou o sinal do resultado"
+  },
+  "banestes-prova1#12": {
+   "A": "respondeu outra grandeza, não a pedida",
+   "D": "dividiu ao meio, sem a proporção"
+  },
+  "banestes-prova1#13": {
+   "E": "aplicou a fração ao todo, não ao resto"
+  },
+  "banestes-prova1#14": {
+   "A": "esqueceu uma das grandezas da composta",
+   "C": "esqueceu uma das grandezas da composta",
+   "D": "esqueceu uma das grandezas da composta",
+   "E": "esqueceu uma das grandezas da composta"
+  },
+  "banestes-prova1#15": {
+   "A": "errou a negação de \"todo\"",
+   "B": "errou a negação de \"todo\"",
+   "C": "errou a negação de \"todo\""
+  },
+  "banestes-prova1#16": {
+   "C": "não viu o modus tollens",
+   "D": "concluiu o que contradiz as premissas",
+   "E": "concluiu o que contradiz as premissas"
+  },
+  "banestes-prova1#17": {
+   "E": "usou arranjo onde a ordem não importa"
+  },
+  "banestes-prova1#18": {
+   "A": "repetiu a última diferença"
+  },
+  "banestes-prova1#19": {
+   "A": "deixou um dos números de fora",
+   "B": "deixou um dos números de fora",
+   "C": "pegou múltiplo de só um dos números",
+   "E": "achou múltiplo comum, mas não o menor"
+  },
+  "banestes-prova1#20": {
+   "B": "não fez porcentagem de porcentagem",
+   "C": "usou a base errada da porcentagem",
+   "D": "respondeu outra grandeza, não a pedida",
+   "E": "não fez porcentagem de porcentagem"
+  },
+  "banestes-rl-treino1#1": {
+   "A": "repetiu a última diferença",
+   "C": "pulou ou repetiu um passo",
+   "E": "supôs regra sem testar nos termos"
+  },
+  "banestes-rl-treino1#2": {
+   "B": "concluiu o que contradiz as premissas",
+   "C": "não viu o modus tollens",
+   "D": "concluiu o que contradiz as premissas",
+   "E": "concluiu o que contradiz as premissas"
+  },
+  "banestes-rl-treino1#3": {
+   "A": "deu a equivalente no lugar da negação",
+   "B": "negou a condicional com outro se…então",
+   "D": "negou a condicional com outro se…então",
+   "E": "negou a condicional com outro se…então"
+  },
+  "banestes-rl-treino1#4": {
+   "A": "somou etapas que se multiplicam",
+   "B": "usou combinação onde a ordem importa",
+   "D": "contou repetição que não pode haver",
+   "E": "usou permutação de todos os elementos"
+  },
+  "banestes-rl-treino1#5": {
+   "A": "errou a negação de \"algum\"",
+   "B": "errou a negação de \"algum\"",
+   "C": "errou a negação de \"algum\"",
+   "D": "errou a negação de \"algum\""
+  },
+  "banestes-rl-treino1#6": {
+   "A": "usou combinação onde a ordem importa",
+   "B": "dividiu por repetição que não existe",
+   "C": "contou repetição que não pode haver"
+  },
+  "banestes-rl-treino1#7": {
+   "A": "somou etapas que se multiplicam",
+   "B": "usou combinação onde a ordem importa",
+   "D": "contou repetição que não pode haver",
+   "E": "usou permutação de todos os elementos"
+  },
+  "banestes-rl-treino1#8": {
+   "A": "não conferiu todas as pistas na tabela",
+   "B": "não conferiu todas as pistas na tabela",
+   "C": "não conferiu todas as pistas na tabela",
+   "D": "não conferiu todas as pistas na tabela"
+  },
+  "banestes-rl-treino1#9": {
+   "B": "trocou a condicional por \"e\"",
+   "C": "deu a negação no lugar da equivalente",
+   "D": "achou que a recíproca equivale",
+   "E": "achou que a inversa equivale"
+  },
+  "banestes-rl-treino1#10": {
+   "A": "somou etapas que se multiplicam",
+   "B": "esqueceu uma das etapas",
+   "E": "juntou todos os grupos numa combinação"
+  },
+  "banestes-rl-treino1#11": {
+   "B": "não conferiu todas as pistas na tabela",
+   "C": "não conferiu todas as pistas na tabela",
+   "D": "não conferiu todas as pistas na tabela",
+   "E": "não conferiu todas as pistas na tabela"
+  },
+  "banestes-rl-treino1#12": {
+   "A": "repetiu a última diferença",
+   "D": "pulou ou repetiu um passo",
+   "E": "supôs regra sem testar nos termos"
+  },
+  "banestes-rl-treino1#13": {
+   "A": "usou combinação onde a ordem importa",
+   "D": "contou repetição que não pode haver",
+   "E": "usou permutação de todos os elementos"
+  },
+  "banestes-rl-treino1#14": {
+   "A": "achou que a inversa equivale",
+   "B": "achou que a recíproca equivale",
+   "C": "trocou a condicional por \"e\"",
+   "E": "deu a negação no lugar da equivalente"
+  },
+  "banestes-rl-treino1#15": {
+   "B": "achou que a inversa equivale",
+   "C": "trocou a condicional por \"e\"",
+   "D": "deu a negação no lugar da equivalente",
+   "E": "achou que a recíproca equivale"
+  },
+  "banestes-rl-treino1#16": {
+   "A": "usou combinação onde a ordem importa",
+   "B": "usou permutação circular em fila",
+   "C": "contou repetição que não pode haver",
+   "D": "dividiu por repetição que não existe"
+  },
+  "banestes-rl-treino1#17": {
+   "A": "concluiu o que contradiz as premissas",
+   "C": "concluiu o que contradiz as premissas",
+   "D": "não viu o modus tollens",
+   "E": "concluiu o que contradiz as premissas"
+  },
+  "banestes-rl-treino1#18": {
+   "B": "não conferiu todas as pistas na tabela",
+   "C": "não conferiu todas as pistas na tabela",
+   "D": "não conferiu todas as pistas na tabela",
+   "E": "não conferiu todas as pistas na tabela"
+  },
+  "banestes-rl-treino1#19": {
+   "A": "usou combinação onde a ordem importa",
+   "B": "usou permutação circular em fila",
+   "C": "contou repetição que não pode haver",
+   "D": "dividiu por repetição que não existe"
+  },
+  "banestes-rl-treino1#20": {
+   "A": "esqueceu uma das etapas",
+   "B": "somou etapas que se multiplicam",
+   "E": "juntou todos os grupos numa combinação"
+  },
+  "banestes-rl-treino1#21": {
+   "A": "aceitou conclusão que não decorre",
+   "C": "afirmou o consequente (falácia)",
+   "D": "concluiu o que contradiz as premissas",
+   "E": "aceitou conclusão que não decorre"
+  },
+  "banestes-rl-treino1#22": {
+   "E": "usou arranjo onde a ordem não importa"
+  },
+  "banestes-rl-treino1#23": {
+   "A": "deu a negação no lugar da equivalente",
+   "B": "achou que a inversa equivale",
+   "C": "trocou a condicional por \"e\"",
+   "D": "achou que a recíproca equivale"
+  },
+  "banestes-rl-treino1#24": {
+   "A": "errou a negação de \"todo\"",
+   "B": "errou a negação de \"todo\"",
+   "C": "errou a negação de \"todo\"",
+   "E": "errou a negação de \"todo\""
+  },
+  "banestes-rl-treino1#25": {
+   "C": "pulou ou repetiu um passo",
+   "D": "misturou as sequências intercaladas",
+   "E": "misturou as sequências intercaladas"
+  },
+  "banestes-rl-treino1#26": {
+   "B": "errou a negação de \"todo\"",
+   "C": "errou a negação de \"todo\"",
+   "D": "errou a negação de \"todo\"",
+   "E": "errou a negação de \"todo\""
+  },
+  "banestes-rl-treino1#27": {
+   "A": "negou as partes sem trocar o conectivo",
+   "C": "negou só uma das partes",
+   "E": "negou só uma das partes"
+  },
+  "banestes-rl-treino1#28": {
+   "A": "negou as partes sem trocar o conectivo",
+   "C": "negou só uma das partes",
+   "E": "negou só uma das partes"
+  },
+  "banestes-rl-treino1#29": {
+   "E": "usou arranjo onde a ordem não importa"
+  },
+  "banestes-rl-treino1#30": {
+   "B": "errou a negação de \"nenhum\"",
+   "C": "errou a negação de \"nenhum\"",
+   "D": "errou a negação de \"nenhum\"",
+   "E": "errou a negação de \"nenhum\""
+  },
+  "banestes-rl-treino1#31": {
+   "A": "usou combinação onde a ordem importa",
+   "B": "contou repetição que não pode haver",
+   "C": "usou permutação circular em fila",
+   "D": "dividiu por repetição que não existe"
+  },
+  "banestes-rl-treino1#32": {
+   "A": "somou etapas que se multiplicam",
+   "B": "esqueceu uma das etapas",
+   "E": "juntou todos os grupos numa combinação"
+  },
+  "banestes-rl-treino1#33": {
+   "B": "negou só uma das partes",
+   "C": "negou as partes sem trocar o conectivo",
+   "D": "negou só uma das partes"
+  },
+  "banestes-rl-treino1#34": {
+   "E": "usou arranjo onde a ordem não importa"
+  },
+  "banestes-rl-treino1#35": {
+   "B": "repetiu a última diferença",
+   "D": "pulou ou repetiu um passo",
+   "E": "supôs regra sem testar nos termos"
+  },
+  "banestes-rl-treino1#36": {
+   "E": "usou arranjo onde a ordem não importa"
+  },
+  "banestes-rl-treino1#37": {
+   "A": "concluiu o que contradiz as premissas",
+   "C": "não viu o modus tollens",
+   "D": "concluiu o que contradiz as premissas",
+   "E": "concluiu o que contradiz as premissas"
+  },
+  "banestes-rl-treino1#38": {
+   "B": "não conferiu todas as pistas na tabela",
+   "C": "não conferiu todas as pistas na tabela",
+   "D": "não conferiu todas as pistas na tabela",
+   "E": "não conferiu todas as pistas na tabela"
+  },
+  "banestes-rl-treino1#39": {
+   "A": "somou etapas que se multiplicam",
+   "B": "usou combinação onde a ordem importa",
+   "E": "contou repetição que não pode haver"
+  },
+  "banestes-rl-treino1#40": {
+   "A": "somou etapas que se multiplicam",
+   "B": "esqueceu uma das etapas",
+   "E": "juntou todos os grupos numa combinação"
+  },
+  "banestes-rl-treino2#1": {
+   "A": "achou que a recíproca equivale",
+   "C": "trocou a condicional por \"e\"",
+   "D": "achou que a inversa equivale",
+   "E": "deu a negação no lugar da equivalente"
+  },
+  "banestes-rl-treino2#2": {
+   "A": "errou quando a condicional é falsa",
+   "B": "errou quando a condicional é falsa",
+   "D": "errou quando a condicional é falsa",
+   "E": "errou quando a condicional é falsa"
+  },
+  "banestes-rl-treino2#3": {
+   "A": "não reconheceu forma equivalente da condicional",
+   "B": "não reconheceu forma equivalente da condicional",
+   "C": "não reconheceu forma equivalente da condicional",
+   "E": "não reconheceu forma equivalente da condicional"
+  },
+  "banestes-rl-treino2#4": {
+   "A": "negou só uma das partes",
+   "B": "trocou o conectivo sem negar as partes",
+   "C": "negou as partes sem trocar o conectivo"
+  },
+  "banestes-rl-treino2#5": {
+   "A": "achou que a inversa equivale",
+   "C": "achou que a recíproca equivale",
+   "D": "deu a negação no lugar da equivalente",
+   "E": "trocou a condicional por \"e\""
+  },
+  "banestes-rl-treino2#6": {
+   "A": "trocou o conectivo sem negar as partes",
+   "B": "negou as partes sem trocar o conectivo",
+   "D": "negou só uma das partes",
+   "E": "negou só uma das partes"
+  },
+  "banestes-rl-treino2#7": {
+   "A": "negou a condicional com outro se…então",
+   "B": "usou p falsa, que não nega a condicional",
+   "C": "deu a equivalente no lugar da negação",
+   "D": "negou a condicional com outro se…então"
+  },
+  "banestes-rl-treino2#8": {
+   "A": "deu a equivalente no lugar da negação",
+   "B": "usou p falsa, que não nega a condicional",
+   "C": "negou a condicional com outro se…então",
+   "E": "negou a condicional com outro se…então"
+  },
+  "banestes-rl-treino2#9": {
+   "B": "trocou o conectivo sem negar as partes",
+   "C": "negou as partes sem trocar o conectivo",
+   "D": "negou só uma das partes"
+  },
+  "banestes-rl-treino2#10": {
+   "B": "errou a negação de \"algum\"",
+   "C": "errou a negação de \"algum\"",
+   "D": "trocou a ordem dos termos, sem negar",
+   "E": "trocou a ordem dos termos, sem negar"
+  },
+  "banestes-rl-treino2#11": {
+   "A": "não reconheceu forma equivalente da condicional",
+   "B": "não reconheceu forma equivalente da condicional",
+   "D": "não reconheceu forma equivalente da condicional",
+   "E": "não reconheceu forma equivalente da condicional"
+  },
+  "banestes-rl-treino2#12": {
+   "A": "esqueceu a volta do bicondicional",
+   "C": "errou a tabela do bicondicional",
+   "D": "errou a tabela do bicondicional",
+   "E": "errou a tabela do bicondicional"
+  },
+  "banestes-rl-treino2#13": {
+   "A": "errou quando o \"ou\" é falso",
+   "B": "errou quando o \"ou\" é falso",
+   "C": "errou quando o \"ou\" é falso",
+   "E": "errou quando o \"ou\" é falso"
+  },
+  "banestes-rl-treino2#14": {
+   "A": "trocou a ordem dos termos, sem negar",
+   "B": "trocou a ordem dos termos, sem negar",
+   "C": "errou a negação de \"todo\"",
+   "E": "errou a negação de \"todo\""
+  },
+  "banestes-rl-treino2#15": {
+   "A": "usou p falsa, que não nega a condicional",
+   "C": "negou a condicional com outro se…então",
+   "D": "negou a condicional com outro se…então",
+   "E": "deu a equivalente no lugar da negação"
+  },
+  "banestes-rl-treino2#16": {
+   "A": "trocou a condicional por \"e\"",
+   "B": "achou que a recíproca equivale",
+   "D": "deu a negação no lugar da equivalente",
+   "E": "achou que a inversa equivale"
+  },
+  "banestes-rl-treino2#17": {
+   "A": "deu a negação no lugar da equivalente",
+   "B": "trocou a condicional por \"e\"",
+   "C": "achou que a recíproca equivale",
+   "D": "achou que a inversa equivale"
+  },
+  "banestes-rl-treino2#18": {
+   "A": "errou a negação de \"algum\"",
+   "B": "errou a negação de \"algum\"",
+   "C": "trocou a ordem dos termos, sem negar",
+   "D": "trocou a ordem dos termos, sem negar"
+  },
+  "banestes-rl-treino2#19": {
+   "B": "errou a negação de \"nenhum\"",
+   "C": "errou a negação de \"nenhum\"",
+   "D": "trocou a ordem dos termos, sem negar",
+   "E": "trocou a ordem dos termos, sem negar"
+  },
+  "banestes-rl-treino2#20": {
+   "B": "achou que a recíproca equivale",
+   "C": "achou que a inversa equivale",
+   "D": "trocou a condicional por \"e\"",
+   "E": "deu a negação no lugar da equivalente"
+  }
+ }
+}

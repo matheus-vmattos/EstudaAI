@@ -20,6 +20,12 @@
     "E": "6 × 36 = 216 é o total fixo (o produto), não a resposta: falta dividir por 12.",
     "C": "36 − 6: proporção é multiplicação, não soma da diferença."
    },
+   "enganos": {
+    "A": "dividiu sem montar o total fixo",
+    "C": "somou a diferença em vez da proporção",
+    "D": "trocou direta e inversa",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Como você decide, antes de qualquer conta, se uma regra de três é direta ou inversa? Dê um exemplo de cada com as mesmas grandezas (por exemplo, operários).",
@@ -41,6 +47,12 @@
     "B": "O número de amigos MUDA (12 → 3): é justamente a grandeza que varia.",
     "C": "Fica, sim: o preço do presente. É ele que permite a regra de três.",
     "D": "O fixo está certo, mas o tipo não: mais amigos dividindo o mesmo valor, cada um paga MENOS."
+   },
+   "enganos": {
+    "A": "errou o que fica fixo na situação",
+    "B": "errou o que fica fixo na situação",
+    "C": "errou o que fica fixo na situação",
+    "D": "trocou direta e inversa"
    },
    "topico": "O que fica fixo",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -64,6 +76,12 @@
     "D": "234 × 2: esqueceu de dividir por 6 (o dado é de 6 cavalos, não de 1).",
     "C": "234 − 4: proporção é multiplicação, não soma da diferença."
    },
+   "enganos": {
+    "A": "parou no valor de 1 unidade",
+    "C": "somou a diferença em vez da proporção",
+    "D": "multiplicou sem dividir pelo valor inicial",
+    "E": "trocou direta e inversa"
+   },
    "topico": "Regra de três direta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Como você decide, antes de qualquer conta, se uma regra de três é direta ou inversa? Dê um exemplo de cada com as mesmas grandezas (por exemplo, operários).",
@@ -85,6 +103,11 @@
     "E": "60 × 36 = 2.160 é o total fixo (o produto), não a resposta: falta dividir por 120.",
     "C": "36 é a situação inicial; com 120 km/h de velocidade o valor muda.",
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 18."
+   },
+   "enganos": {
+    "C": "repetiu o valor da situação inicial",
+    "D": "trocou direta e inversa",
+    "E": "parou no total fixo, sem dividir"
    },
    "topico": "Regra de três inversa",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -108,6 +131,12 @@
     "D": "Multiplicar tudo não é regra de três: uma das grandezas divide.",
     "E": "É a conta da regra INVERSA. Aqui o fixo é o tempo (1 hora): na mesma hora, mais torneiras despejam MAIS água."
    },
+   "enganos": {
+    "A": "somou a diferença em vez da proporção",
+    "B": "somou grandezas diferentes",
+    "D": "multiplicou tudo, sem dividir nada",
+    "E": "trocou direta e inversa"
+   },
    "topico": "Montar a conta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Por que a conta da inversa é diferente da conta da direta? Explique usando a ideia de que, na inversa, o produto das duas grandezas fica constante.",
@@ -129,6 +158,12 @@
     "B": "33 ÷ 3 = 11 é o valor de 1 cavalo; faltou multiplicar por 11.",
     "C": "33 + 8: proporção é multiplicação, não soma da diferença.",
     "E": "33 × 11: esqueceu de dividir por 3 (o dado é de 3 cavalos, não de 1)."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "parou no valor de 1 unidade",
+    "C": "somou a diferença em vez da proporção",
+    "E": "multiplicou sem dividir pelo valor inicial"
    },
    "topico": "Regra de três direta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -152,6 +187,12 @@
     "B": "90 − 8: proporção é multiplicação, não soma da diferença.",
     "C": "R$ 90,00 é a situação inicial; com 10 amigos o valor muda."
    },
+   "enganos": {
+    "B": "somou a diferença em vez da proporção",
+    "C": "repetiu o valor da situação inicial",
+    "D": "parou no total fixo, sem dividir",
+    "E": "trocou direta e inversa"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Como você decide, antes de qualquer conta, se uma regra de três é direta ou inversa? Dê um exemplo de cada com as mesmas grandezas (por exemplo, operários).",
@@ -173,6 +214,11 @@
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 36.",
     "D": "96 × 8 ÷ 3: é a conta da regra DIRETA. Mas aqui o que fica fixo é o lote (o serviço é o mesmo): mais máquinas terminam o mesmo lote em MENOS tempo.",
     "E": "3 × 96 = 288 é o total fixo (o produto), não a resposta: falta dividir por 8."
+   },
+   "enganos": {
+    "A": "dividiu sem montar o total fixo",
+    "D": "trocou direta e inversa",
+    "E": "parou no total fixo, sem dividir"
    },
    "topico": "Regra de três inversa",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -196,6 +242,12 @@
     "C": "108 − 6: proporção é multiplicação, não soma da diferença.",
     "D": "108 é a situação inicial; com 3 operários o valor muda."
    },
+   "enganos": {
+    "A": "parou no valor de 1 unidade",
+    "C": "somou a diferença em vez da proporção",
+    "D": "repetiu o valor da situação inicial",
+    "E": "trocou direta e inversa"
+   },
    "topico": "Regra de três direta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Como você decide, antes de qualquer conta, se uma regra de três é direta ou inversa? Dê um exemplo de cada com as mesmas grandezas (por exemplo, operários).",
@@ -217,6 +269,12 @@
     "C": "168 + 5: proporção é multiplicação, não soma da diferença.",
     "B": "168 é a situação inicial; com 2 torneiras o valor muda.",
     "E": "7 × 168 = 1.176 é o total fixo (o produto), não a resposta: falta dividir por 2."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
    },
    "topico": "Regra de três inversa",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -240,6 +298,12 @@
     "C": "612 + 1: proporção é multiplicação, não soma da diferença.",
     "E": "612 × 4: esqueceu de dividir por 3 (o dado é de 3 horas, não de 1)."
    },
+   "enganos": {
+    "A": "parou no valor de 1 unidade",
+    "B": "trocou direta e inversa",
+    "C": "somou a diferença em vez da proporção",
+    "E": "multiplicou sem dividir pelo valor inicial"
+   },
    "topico": "Regra de três direta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Como você decide, antes de qualquer conta, se uma regra de três é direta ou inversa? Dê um exemplo de cada com as mesmas grandezas (por exemplo, operários).",
@@ -261,6 +325,12 @@
     "B": "O fixo está certo, mas o tipo não: na mesma hora, mais atendentes atendem MAIS clientes.",
     "C": "Isso vale para atendentes zerando a MESMA fila. Aqui o que não muda é o tempo (1 hora).",
     "E": "Fica, sim: o tempo (1 hora). É ele que permite a regra de três."
+   },
+   "enganos": {
+    "A": "errou o que fica fixo na situação",
+    "B": "trocou direta e inversa",
+    "C": "errou o que fica fixo na situação",
+    "E": "errou o que fica fixo na situação"
    },
    "topico": "O que fica fixo",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -284,6 +354,12 @@
     "D": "Isso vale para preço e quantidade com a MESMA verba. Aqui o que não muda é o valor de cada hora.",
     "E": "O fixo está certo, mas o tipo não: mais horas trabalhadas rendem MAIS dinheiro."
    },
+   "enganos": {
+    "A": "errou o que fica fixo na situação",
+    "C": "errou o que fica fixo na situação",
+    "D": "errou o que fica fixo na situação",
+    "E": "trocou direta e inversa"
+   },
    "topico": "O que fica fixo",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Por que descobrir o que fica fixo no enunciado decide se a proporção é direta ou inversa? Explique com um exemplo seu.",
@@ -305,6 +381,12 @@
     "B": "Mistura valores de grandezas diferentes numa soma; não é proporção.",
     "D": "É a conta da regra DIRETA. Aqui o fixo é a carga total (o peso é o mesmo): caixas mais pesadas: a mesma carga precisa de MENOS caixas.",
     "E": "Multiplicar tudo não é regra de três: uma das grandezas divide."
+   },
+   "enganos": {
+    "A": "somou a diferença em vez da proporção",
+    "B": "somou grandezas diferentes",
+    "D": "trocou direta e inversa",
+    "E": "multiplicou tudo, sem dividir nada"
    },
    "topico": "Montar a conta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -328,6 +410,12 @@
     "D": "Somar a diferença não é proporção.",
     "E": "Mistura valores de grandezas diferentes numa soma; não é proporção."
    },
+   "enganos": {
+    "A": "multiplicou tudo, sem dividir nada",
+    "B": "trocou direta e inversa",
+    "D": "somou a diferença em vez da proporção",
+    "E": "somou grandezas diferentes"
+   },
    "topico": "Montar a conta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Por que a conta da inversa é diferente da conta da direta? Explique usando a ideia de que, na inversa, o produto das duas grandezas fica constante.",
@@ -349,6 +437,12 @@
     "B": "Mistura valores de grandezas diferentes numa soma; não é proporção.",
     "C": "É a conta da regra DIRETA. Aqui o fixo é o preço do presente: mais amigos dividindo o mesmo valor, cada um paga MENOS.",
     "D": "Multiplicar tudo não é regra de três: uma das grandezas divide."
+   },
+   "enganos": {
+    "A": "somou a diferença em vez da proporção",
+    "B": "somou grandezas diferentes",
+    "C": "trocou direta e inversa",
+    "D": "multiplicou tudo, sem dividir nada"
    },
    "topico": "Montar a conta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -372,6 +466,12 @@
     "C": "Isso vale para cavalos e a ração POR DIA. Aqui o que não muda é o estoque de ração.",
     "D": "A resposta é o que se procura, e ela muda; o fixo é o estoque de ração."
    },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "errou o que fica fixo na situação",
+    "C": "errou o que fica fixo na situação",
+    "D": "errou o que fica fixo na situação"
+   },
    "topico": "O que fica fixo",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Por que descobrir o que fica fixo no enunciado decide se a proporção é direta ou inversa? Explique com um exemplo seu.",
@@ -393,6 +493,12 @@
     "B": "O número de cavalos MUDA (3 → 6): é justamente a grandeza que varia.",
     "C": "O fixo está certo, mas o tipo não: mais cavalos comem MAIS ração por dia.",
     "D": "Fica, sim: o tempo (1 dia) e o quanto cada cavalo come. É ele que permite a regra de três."
+   },
+   "enganos": {
+    "A": "errou o que fica fixo na situação",
+    "B": "errou o que fica fixo na situação",
+    "C": "trocou direta e inversa",
+    "D": "errou o que fica fixo na situação"
    },
    "topico": "O que fica fixo",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -416,6 +522,12 @@
     "C": "890 + 5: proporção é multiplicação, não soma da diferença.",
     "E": "890 × 10: esqueceu de dividir por 5 (o dado é de 5 máquinas, não de 1)."
    },
+   "enganos": {
+    "A": "parou no valor de 1 unidade",
+    "B": "trocou direta e inversa",
+    "C": "somou a diferença em vez da proporção",
+    "E": "multiplicou sem dividir pelo valor inicial"
+   },
    "topico": "Regra de três direta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Como você decide, antes de qualquer conta, se uma regra de três é direta ou inversa? Dê um exemplo de cada com as mesmas grandezas (por exemplo, operários).",
@@ -437,6 +549,12 @@
     "C": "454 + 6: proporção é multiplicação, não soma da diferença.",
     "B": "R$ 454,00 é a situação inicial; com 12 horas o valor muda.",
     "E": "454 × 12: esqueceu de dividir por 6 (o dado é de 6 horas, não de 1)."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "somou a diferença em vez da proporção",
+    "E": "multiplicou sem dividir pelo valor inicial"
    },
    "topico": "Regra de três direta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -460,6 +578,12 @@
     "D": "A resposta é o que se procura, e ela muda; o fixo é a verba.",
     "E": "O fixo está certo, mas o tipo não: mais cara a pasta, a mesma verba compra MENOS pastas."
    },
+   "enganos": {
+    "A": "errou o que fica fixo na situação",
+    "C": "errou o que fica fixo na situação",
+    "D": "errou o que fica fixo na situação",
+    "E": "trocou direta e inversa"
+   },
    "topico": "O que fica fixo",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Por que descobrir o que fica fixo no enunciado decide se a proporção é direta ou inversa? Explique com um exemplo seu.",
@@ -481,6 +605,12 @@
     "D": "728 × 2: esqueceu de dividir por 7 (o dado é de 7 torneiras, não de 1).",
     "B": "728 − 5: proporção é multiplicação, não soma da diferença.",
     "C": "728 é a situação inicial; com 2 torneiras o valor muda."
+   },
+   "enganos": {
+    "B": "somou a diferença em vez da proporção",
+    "C": "repetiu o valor da situação inicial",
+    "D": "multiplicou sem dividir pelo valor inicial",
+    "E": "trocou direta e inversa"
    },
    "topico": "Regra de três direta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -504,6 +634,11 @@
     "E": "216 × 9 ÷ 2: é a conta da regra INVERSA. Mas aqui o que fica fixo é o tempo (1 hora): na mesma hora, mais atendentes atendem MAIS clientes.",
     "D": "216 × 2: esqueceu de dividir por 9 (o dado é de 9 atendentes, não de 1)."
    },
+   "enganos": {
+    "A": "parou no valor de 1 unidade",
+    "D": "multiplicou sem dividir pelo valor inicial",
+    "E": "trocou direta e inversa"
+   },
    "topico": "Regra de três direta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Como você decide, antes de qualquer conta, se uma regra de três é direta ou inversa? Dê um exemplo de cada com as mesmas grandezas (por exemplo, operários).",
@@ -525,6 +660,11 @@
     "E": "60 × 120: esqueceu de dividir por 100 (o dado é de 100 km/h de velocidade, não de 1).",
     "D": "60 + 20: proporção é multiplicação, não soma da diferença.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 72."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "D": "somou a diferença em vez da proporção",
+    "E": "multiplicou sem dividir pelo valor inicial"
    },
    "topico": "Regra de três direta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -548,6 +688,12 @@
     "C": "30 é a situação inicial; com 2 reais de preço o valor muda.",
     "A": "30 ÷ 2: dividiu pela nova quantidade, mas esqueceu o total fixo (3 × 30); multiplique por 3 antes."
    },
+   "enganos": {
+    "A": "dividiu sem montar o total fixo",
+    "B": "trocou direta e inversa",
+    "C": "repetiu o valor da situação inicial",
+    "D": "somou a diferença em vez da proporção"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Como você decide, antes de qualquer conta, se uma regra de três é direta ou inversa? Dê um exemplo de cada com as mesmas grandezas (por exemplo, operários).",
@@ -569,6 +715,12 @@
     "B": "Somar a diferença não é proporção.",
     "D": "Mistura valores de grandezas diferentes numa soma; não é proporção.",
     "E": "É a conta da regra DIRETA. Aqui o fixo é a carga total (o peso é o mesmo): caixas mais pesadas: a mesma carga precisa de MENOS caixas."
+   },
+   "enganos": {
+    "A": "multiplicou tudo, sem dividir nada",
+    "B": "somou a diferença em vez da proporção",
+    "D": "somou grandezas diferentes",
+    "E": "trocou direta e inversa"
    },
    "topico": "Montar a conta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -592,6 +744,11 @@
     "B": "614 é a situação inicial; com 4 torneiras o valor muda.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 1.228."
    },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "somou a diferença em vez da proporção"
+   },
    "topico": "Regra de três direta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Como você decide, antes de qualquer conta, se uma regra de três é direta ou inversa? Dê um exemplo de cada com as mesmas grandezas (por exemplo, operários).",
@@ -613,6 +770,12 @@
     "C": "A resposta é o que se procura, e ela muda; o fixo é o estoque de ração.",
     "D": "Isso vale para cavalos e a ração POR DIA. Aqui o que não muda é o estoque de ração.",
     "E": "Fica, sim: o estoque de ração. É ele que permite a regra de três."
+   },
+   "enganos": {
+    "B": "trocou direta e inversa",
+    "C": "errou o que fica fixo na situação",
+    "D": "errou o que fica fixo na situação",
+    "E": "errou o que fica fixo na situação"
    },
    "topico": "O que fica fixo",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -636,6 +799,12 @@
     "B": "108 − 6: proporção é multiplicação, não soma da diferença.",
     "C": "R$ 108,00 é a situação inicial; com 8 amigos o valor muda."
    },
+   "enganos": {
+    "B": "somou a diferença em vez da proporção",
+    "C": "repetiu o valor da situação inicial",
+    "D": "parou no total fixo, sem dividir",
+    "E": "trocou direta e inversa"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Como você decide, antes de qualquer conta, se uma regra de três é direta ou inversa? Dê um exemplo de cada com as mesmas grandezas (por exemplo, operários).",
@@ -657,6 +826,12 @@
     "D": "120 + 2: proporção é multiplicação, não soma da diferença.",
     "C": "120 é a situação inicial; com 6 torneiras o valor muda.",
     "A": "120 ÷ 6: dividiu pela nova quantidade, mas esqueceu o total fixo (8 × 120); multiplique por 8 antes."
+   },
+   "enganos": {
+    "A": "dividiu sem montar o total fixo",
+    "B": "trocou direta e inversa",
+    "C": "repetiu o valor da situação inicial",
+    "D": "somou a diferença em vez da proporção"
    },
    "topico": "Regra de três inversa",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -680,6 +855,12 @@
     "C": "Mistura valores de grandezas diferentes numa soma; não é proporção.",
     "D": "É a conta da regra INVERSA. Aqui o fixo é o tempo (1 hora): na mesma hora, mais máquinas embalam MAIS caixas."
    },
+   "enganos": {
+    "A": "multiplicou tudo, sem dividir nada",
+    "B": "somou a diferença em vez da proporção",
+    "C": "somou grandezas diferentes",
+    "D": "trocou direta e inversa"
+   },
    "topico": "Montar a conta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Por que a conta da inversa é diferente da conta da direta? Explique usando a ideia de que, na inversa, o produto das duas grandezas fica constante.",
@@ -701,6 +882,12 @@
     "C": "36 + 2: proporção é multiplicação, não soma da diferença.",
     "B": "36 é a situação inicial; com 6 cavalos o valor muda.",
     "E": "8 × 36 = 288 é o total fixo (o produto), não a resposta: falta dividir por 6."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
    },
    "topico": "Regra de três inversa",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -724,6 +911,12 @@
     "D": "O número de operários MUDA (9 → 3): é justamente a grandeza que varia.",
     "E": "Isso vale para operários levantando o MESMO muro. Aqui o que não muda é o prazo (10 dias)."
    },
+   "enganos": {
+    "B": "errou o que fica fixo na situação",
+    "C": "errou o que fica fixo na situação",
+    "D": "errou o que fica fixo na situação",
+    "E": "errou o que fica fixo na situação"
+   },
    "topico": "O que fica fixo",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Por que descobrir o que fica fixo no enunciado decide se a proporção é direta ou inversa? Explique com um exemplo seu.",
@@ -745,6 +938,12 @@
     "E": "96 × 5: esqueceu de dividir por 10 (o dado é de 10 atendentes, não de 1).",
     "B": "96 − 5: proporção é multiplicação, não soma da diferença.",
     "C": "96 é a situação inicial; com 5 atendentes o valor muda."
+   },
+   "enganos": {
+    "B": "somou a diferença em vez da proporção",
+    "C": "repetiu o valor da situação inicial",
+    "D": "trocou direta e inversa",
+    "E": "multiplicou sem dividir pelo valor inicial"
    },
    "topico": "Regra de três direta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -768,6 +967,11 @@
     "E": "5 × 52 = 260 é o total fixo (o produto), não a resposta: falta dividir por 10.",
     "C": "52 − 5: proporção é multiplicação, não soma da diferença."
    },
+   "enganos": {
+    "C": "somou a diferença em vez da proporção",
+    "D": "trocou direta e inversa",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Como você decide, antes de qualquer conta, se uma regra de três é direta ou inversa? Dê um exemplo de cada com as mesmas grandezas (por exemplo, operários).",
@@ -789,6 +993,12 @@
     "C": "114 + 4: proporção é multiplicação, não soma da diferença.",
     "B": "114 é a situação inicial; com 8 kg por caixa o valor muda.",
     "E": "12 × 114 = 1.368 é o total fixo (o produto), não a resposta: falta dividir por 8."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
    },
    "topico": "Regra de três inversa",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -812,6 +1022,11 @@
     "E": "180 × 5: esqueceu de dividir por 2 (o dado é de 2 litros, não de 1).",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 450."
    },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "parou no valor de 1 unidade",
+    "E": "multiplicou sem dividir pelo valor inicial"
+   },
    "topico": "Regra de três direta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Como você decide, antes de qualquer conta, se uma regra de três é direta ou inversa? Dê um exemplo de cada com as mesmas grandezas (por exemplo, operários).",
@@ -833,6 +1048,11 @@
     "B": "222 + 4: proporção é multiplicação, não soma da diferença.",
     "E": "222 × 12: esqueceu de dividir por 8 (o dado é de 8 operários, não de 1).",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 333."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "somou a diferença em vez da proporção",
+    "E": "multiplicou sem dividir pelo valor inicial"
    },
    "topico": "Regra de três direta",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
@@ -856,6 +1076,12 @@
     "B": "210 − 2: proporção é multiplicação, não soma da diferença.",
     "C": "210 é a situação inicial; com 5 atendentes o valor muda."
    },
+   "enganos": {
+    "B": "somou a diferença em vez da proporção",
+    "C": "repetiu o valor da situação inicial",
+    "D": "trocou direta e inversa",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",
    "explicar": "Como você decide, antes de qualquer conta, se uma regra de três é direta ou inversa? Dê um exemplo de cada com as mesmas grandezas (por exemplo, operários).",
@@ -877,6 +1103,12 @@
     "D": "252 × 7 ÷ 6: é a conta da regra DIRETA. Mas aqui o que fica fixo é o lote (o serviço é o mesmo): mais máquinas terminam o mesmo lote em MENOS tempo.",
     "E": "6 × 252 = 1.512 é o total fixo (o produto), não a resposta: falta dividir por 7.",
     "C": "252 − 1: proporção é multiplicação, não soma da diferença."
+   },
+   "enganos": {
+    "A": "dividiu sem montar o total fixo",
+    "C": "somou a diferença em vez da proporção",
+    "D": "trocou direta e inversa",
+    "E": "parou no total fixo, sem dividir"
    },
    "topico": "Regra de três inversa",
    "conceito": "Antes da conta, ache o que fica FIXO. Serviço/total fixo e se pergunta o tempo ou a parte de cada um → inversa (o produto é constante). Tempo/preço unitário fixo e se pergunta a produção ou o total → direta (a razão é constante).",

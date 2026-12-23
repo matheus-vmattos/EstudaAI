@@ -20,6 +20,12 @@
     "D": "O BNDES é operador do sistema, não membro do CMN.",
     "E": "O Presidente da República não integra o CMN; quem preside é o Ministro da Fazenda."
    },
+   "enganos": {
+    "A": "trocou quem preside o CMN",
+    "C": "pôs membro estranho na composição do CMN",
+    "D": "pôs membro estranho na composição do CMN",
+    "E": "trocou quem preside o CMN"
+   },
    "topico": "SFN: estrutura e órgãos",
    "conceito": "O CMN é o órgão normativo máximo do SFN: três membros, presidido pelo Ministro da Fazenda.",
    "explicar": "Explique quem compõe o CMN e por que a CVM, mesmo sendo importante, não está nele.",
@@ -41,6 +47,12 @@
     "C": "O prazo do art. 11, II é de 24 horas, alcança também a PROPOSTA, e o cliente não pode ser avisado.",
     "D": "A comunicação vale para a proposta ou a realização, em 24 horas.",
     "E": "A comunicação não depende de autorização do cliente; ele nem pode saber dela."
+   },
+   "enganos": {
+    "B": "achou que o cliente é avisado do Coaf",
+    "C": "errou os prazos da prevenção à lavagem",
+    "D": "errou os prazos da prevenção à lavagem",
+    "E": "achou que o cliente é avisado do Coaf"
    },
    "topico": "Lavagem de dinheiro e COAF",
    "conceito": "Comunicação de suspeita ao Coaf: em 24 horas, vale para a proposta e para a operação feita, e em sigilo (o cliente não é avisado).",
@@ -64,6 +76,12 @@
     "C": "Cinco anos é o MÍNIMO, não o máximo; a lei não manda destruir.",
     "E": "A guarda continua por pelo menos cinco anos DEPOIS do encerramento."
    },
+   "enganos": {
+    "A": "errou os prazos da prevenção à lavagem",
+    "B": "contou o prazo do marco errado",
+    "C": "errou os prazos da prevenção à lavagem",
+    "E": "errou os prazos da prevenção à lavagem"
+   },
    "topico": "Lavagem de dinheiro e COAF",
    "conceito": "Guarda de cadastro e registros: mínimo de 5 anos, contados do fim da relação (encerramento da conta ou conclusão da transação).",
    "explicar": "Explique de quando se contam os cinco anos de guarda dos registros e por que faz sentido contar a partir daí.",
@@ -85,6 +103,12 @@
     "B": "O prazo é até o dia útil seguinte ao da operação.",
     "C": "A comunicação de espécie de R$ 50 mil ou mais é obrigatória pelo valor, sem depender de suspeita.",
     "D": "O cliente não recebe essa comunicação; e o prazo da Circular é até o dia útil seguinte."
+   },
+   "enganos": {
+    "A": "errou o valor de referência do Coaf",
+    "B": "errou os prazos da prevenção à lavagem",
+    "C": "confundiu comunicação por suspeita e por valor",
+    "D": "achou que o cliente é avisado do Coaf"
    },
    "topico": "Lavagem de dinheiro e COAF",
    "conceito": "Espécie de R$ 50 mil ou mais (depósito, aporte, saque): comunicação ao Coaf pelo valor, até o dia útil seguinte.",
@@ -108,6 +132,11 @@
     "D": "Só a partir de R$ 50.000,00.",
     "E": "O valor de referência do art. 49 é R$ 50.000,00, não R$ 10.000,00."
    },
+   "enganos": {
+    "A": "errou o valor de referência do Coaf",
+    "D": "errou o valor de referência do Coaf",
+    "E": "errou o valor de referência do Coaf"
+   },
    "topico": "Lavagem de dinheiro e COAF",
    "conceito": "O provisionamento (aviso antecipado de saque grande em espécie) de R$ 50 mil ou mais também vai ao Coaf.",
    "explicar": "Explique por que o simples pedido de provisionamento de saque já é comunicado ao Coaf.",
@@ -129,6 +158,12 @@
     "C": "O limite por pessoa e por instituição (ou conglomerado) é R$ 250 mil.",
     "D": "O dobro do limite: o FGC garante até R$ 250 mil.",
     "E": "Não é o limite por instituição ou conglomerado, que é R$ 250 mil."
+   },
+   "enganos": {
+    "A": "errou o limite de garantia do FGC",
+    "C": "errou o limite de garantia do FGC",
+    "D": "errou o limite de garantia do FGC",
+    "E": "errou o limite de garantia do FGC"
    },
    "topico": "FGC: garantia de depósitos",
    "conceito": "FGC: até R$ 250 mil por pessoa, somando tudo o que ela tem na mesma instituição ou no mesmo conglomerado.",
@@ -152,6 +187,12 @@
     "D": "Seria a soma integral, mas o limite vale para o CONGLOMERADO inteiro: R$ 250 mil.",
     "E": "Contou R$ 250 mil por banco; no mesmo conglomerado o limite é um só."
    },
+   "enganos": {
+    "B": "errou quais aplicações o FGC cobre",
+    "C": "errou quais aplicações o FGC cobre",
+    "D": "errou o limite de garantia do FGC",
+    "E": "errou o limite de garantia do FGC"
+   },
    "topico": "FGC: garantia de depósitos",
    "conceito": "No mesmo conglomerado, some tudo e aplique UM limite de R$ 250 mil.",
    "explicar": "Explique, com os números de Ana, por que o FGC paga R$ 250 mil e não R$ 300 mil.",
@@ -173,6 +214,12 @@
     "B": "LCA é coberta (art. 2º, IX).",
     "C": "Depósitos à vista são cobertos (art. 2º, I).",
     "E": "Depósito a prazo, como o CDB, é coberto (art. 2º, III)."
+   },
+   "enganos": {
+    "A": "errou quais aplicações o FGC cobre",
+    "B": "errou quais aplicações o FGC cobre",
+    "C": "errou quais aplicações o FGC cobre",
+    "E": "errou quais aplicações o FGC cobre"
    },
    "topico": "FGC: garantia de depósitos",
    "conceito": "Fundo de investimento não é depósito no banco: o dinheiro é do fundo, e por isso fica fora do FGC.",
@@ -196,6 +243,12 @@
     "C": "Letras de câmbio são cobertas (art. 2º, V).",
     "D": "São cobertos: o inciso IV inclui as contas não movimentáveis por cheque para pagamento de salários."
    },
+   "enganos": {
+    "A": "errou quais aplicações o FGC cobre",
+    "B": "errou quais aplicações o FGC cobre",
+    "C": "errou quais aplicações o FGC cobre",
+    "D": "errou quais aplicações o FGC cobre"
+   },
    "topico": "FGC: garantia de depósitos",
    "conceito": "FGC cobre depósitos e letras do rol do art. 2º; ficam fora, por exemplo, depósitos judiciais, recursos captados no exterior e cotas de fundos.",
    "explicar": "Explique com suas palavras o que entra e o que fica fora da garantia do FGC.",
@@ -217,6 +270,12 @@
     "C": "60 dias é para cheque emitido em OUTRO lugar do País ou no exterior.",
     "D": "6 meses é a prescrição da execução, contada do fim do prazo de apresentação.",
     "E": "O prazo conta da data de emissão, não do recebimento."
+   },
+   "enganos": {
+    "A": "errou os prazos do cheque",
+    "C": "errou os prazos do cheque",
+    "D": "errou os prazos do cheque",
+    "E": "contou o prazo do marco errado"
    },
    "topico": "Cheque",
    "conceito": "Apresentação do cheque: 30 dias (mesma praça) ou 60 dias (outra praça ou exterior), contados da emissão.",
@@ -240,6 +299,12 @@
     "D": "A execução prescreve em 6 meses, contados do fim do prazo de apresentação.",
     "E": "A execução prescreve em 6 meses, contados do fim do prazo de apresentação."
    },
+   "enganos": {
+    "A": "contou o prazo do marco errado",
+    "B": "errou os prazos do cheque",
+    "D": "errou os prazos do cheque",
+    "E": "errou os prazos do cheque"
+   },
    "topico": "Cheque",
    "conceito": "Prescrição da execução do cheque: 6 meses DEPOIS do fim do prazo de apresentação (30 ou 60 dias).",
    "explicar": "Explique, com uma data de exemplo, até quando o portador pode executar um cheque da mesma praça.",
@@ -261,6 +326,12 @@
     "C": "O cheque não é nulo: a lei apenas manda pagar no dia da apresentação.",
     "D": "Não há exigência de autorização: ele é pagável à vista.",
     "E": "Não há esse adiamento; é pagável no dia da apresentação."
+   },
+   "enganos": {
+    "B": "errou as regras do cheque (Lei 7.357)",
+    "C": "errou as regras do cheque (Lei 7.357)",
+    "D": "errou as regras do cheque (Lei 7.357)",
+    "E": "errou as regras do cheque (Lei 7.357)"
    },
    "topico": "Cheque",
    "conceito": "Para o banco, cheque é à vista: a data futura não impede o pagamento quando ele é apresentado.",
@@ -284,6 +355,12 @@
     "C": "É o oposto: o portador perde a execução quando o emitente TINHA fundos no prazo e os perdeu sem culpa dele.",
     "D": "A lei não distingue cheque nominal e ao portador nessa regra."
    },
+   "enganos": {
+    "A": "errou as regras do cheque (Lei 7.357)",
+    "B": "errou as regras do cheque (Lei 7.357)",
+    "C": "errou as regras do cheque (Lei 7.357)",
+    "D": "errou as regras do cheque (Lei 7.357)"
+   },
    "topico": "Cheque",
    "conceito": "Atraso na apresentação só tira a execução contra o emitente se ele tinha saldo no prazo e o perdeu sem culpa dele.",
    "explicar": "Explique em que situação o atraso do portador faz ele perder a execução contra o emitente.",
@@ -306,6 +383,11 @@
     "D": "Fiança é garantia PESSOAL: o fiador responde com o seu patrimônio, sem um bem específico vinculado.",
     "E": "A regra de autorização do Código Civil é a do cônjuge (art. 1.647, III), não a do credor."
    },
+   "enganos": {
+    "A": "errou as regras da fiança",
+    "B": "achou permitido o aval parcial",
+    "D": "confundiu garantia pessoal com real"
+   },
    "topico": "Garantias do crédito",
    "conceito": "Fiança = contrato acessório de garantia pessoal; aval = garantia de título de crédito. Os dois exigem autorização do cônjuge, salvo separação absoluta.",
    "explicar": "Explique a diferença entre fiança e aval e por que o cônjuge precisa autorizar.",
@@ -327,6 +409,11 @@
     "B": "Não há essa condição no art. 49, I.",
     "C": "A comunicação por valor não depende de comprovação de origem.",
     "E": "O destinatário da comunicação do art. 49 é o Coaf."
+   },
+   "enganos": {
+    "A": "errou o valor de referência do Coaf",
+    "C": "confundiu comunicação por suspeita e por valor",
+    "E": "errou o destinatário da comunicação (Coaf)"
    },
    "topico": "Lavagem de dinheiro e COAF",
    "conceito": "Leia sempre \"igual ou superior\": o limite exato já está dentro da regra.",
