@@ -888,6 +888,23 @@
       "descricao": "As 10 questões que você mandou por e-mail: divisão inversa, direta e mista (direta a uma grandeza e inversa a outra). Alternativas erradas com os enganos de verdade.",
       "arquivo": "banestes-proporcionalidade-autorais.json",
       "data": "2026-12-22"
+    },
+    {
+      "id": "banestes-dia01-desconto-simples-v1",
+      "tipo": "simulado",
+      "titulo": "Dia 1 · Desconto simples: comercial × racional (10 questões)",
+      "descricao": "Valor líquido × desconto, prazo em dias, taxa efetiva, achar nominal, prazo e taxa, Dc = Dr × (1 + i·n) e tarifa no ato. Cada alternativa errada diz o engano.",
+      "arquivo": "banestes-dia01-desconto-simples.json",
+      "data": "2026-12-30"
+    },
+    {
+      "id": "banestes-missao8-v1",
+      "tipo": "missao",
+      "titulo": "Missão 8: reta final, um tópico por dia (31/12 a 23/01)",
+      "descricao": "Um ponto fraco do mapa do edital por dia, com explicação, anotação e treino. Começa por desconto simples. Aparece no Meu edital.",
+      "arquivo": "banestes-missao8.json",
+      "data": "2026-12-30",
+      "versaoMinima": "0.1.27"
     }
   ]
 }
