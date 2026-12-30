@@ -1,0 +1,281 @@
+{
+ "tema": "Dia 1: desconto simples, comercial × racional (10 questões)",
+ "banca": "FCC",
+ "materia": "Matemática Financeira",
+ "fontes": [
+  "Questões autorais no estilo FCC; contas conferidas em Python com frações exatas (fractions.Fraction)",
+  "Conceitos e fórmulas da matemática financeira, sem fato de lei"
+ ],
+ "questoes": [
+  {
+   "enunciado": "Um título de valor nominal R$ 12.000,00 foi descontado 3 meses antes do vencimento, em operação de desconto comercial simples, à taxa de 2,5% ao mês. O valor líquido recebido pelo portador foi",
+   "resolucao": "Comercial simples: D = N × d × n = R$ 12.000,00 × 0,025 × 3 = R$ 900,00. Valor líquido = N − D = R$ 11.100,00.",
+   "topico": "Desconto comercial simples: valor líquido",
+   "conceito": "Valor líquido (atual, descontado) é o que se recebe hoje: N − D. O desconto é só a diferença.",
+   "alternativas": {
+    "A": "R$ 900,00.",
+    "B": "R$ 11.100,00.",
+    "C": "R$ 11.162,79.",
+    "D": "R$ 11.700,00.",
+    "E": "R$ 12.900,00."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Esse é o desconto (D), não o valor líquido. A pergunta pede o que ele recebe.",
+    "B": "Certa: Comercial simples: D = N × d × n = R$ 12.000,00 × 0,025 × 3 = R$ 900,00. Valor líquido = N − D = R$ 11.100,00.",
+    "C": "Esse é o valor atual do desconto RACIONAL (N ÷ 1,075). O enunciado diz comercial.",
+    "D": "Descontou só um mês (2,5%).",
+    "E": "Somou o desconto ao nominal, em vez de subtrair."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "desconto comercial simples valor líquido questões FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um título de R$ 8.640,00 foi resgatado 4 meses antes do vencimento, com desconto racional simples à taxa de 2% ao mês. O valor do desconto foi",
+   "resolucao": "Racional simples: A = N ÷ (1 + i × n) = R$ 8.640,00 ÷ 1,08 = R$ 8.000,00. Desconto = R$ 8.640,00 − R$ 8.000,00 = R$ 640,00.",
+   "topico": "Desconto racional simples: valor do desconto",
+   "conceito": "No racional (por dentro), a taxa incide sobre o valor ATUAL: divida o nominal por (1 + i × n).",
+   "alternativas": {
+    "A": "R$ 640,00.",
+    "B": "R$ 691,20.",
+    "C": "R$ 7.948,80.",
+    "D": "R$ 8.000,00.",
+    "E": "R$ 9.331,20."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Racional simples: A = N ÷ (1 + i × n) = R$ 8.640,00 ÷ 1,08 = R$ 8.000,00. Desconto = R$ 8.640,00 − R$ 8.000,00 = R$ 640,00.",
+    "B": "Esse é o desconto COMERCIAL (8.640 × 0,08). O enunciado diz racional.",
+    "C": "Esse é o valor líquido do comercial.",
+    "D": "Esse é o valor atual do racional, não o desconto.",
+    "E": "Somou juros ao nominal (8.640 × 1,08)."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "desconto racional simples por dentro questões resolvidas",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Uma duplicata de R$ 15.000,00 foi descontada 50 dias antes do vencimento em um banco que pratica desconto comercial simples à taxa de 36% ao ano. Considerando o ano comercial de 360 dias, o valor atual da duplicata foi",
+   "resolucao": "Taxa diária = 36% ÷ 360 = 0,1% ao dia. Em 50 dias: 5%. D = R$ 15.000,00 × 0,05 = R$ 750,00. Valor atual = R$ 14.250,00.",
+   "topico": "Desconto comercial simples: prazo em dias",
+   "conceito": "Taxa e prazo na mesma unidade. Ano comercial: 360 dias (mês de 30).",
+   "alternativas": {
+    "A": "R$ 750,00.",
+    "B": "R$ 14.100,00.",
+    "C": "R$ 14.250,00.",
+    "D": "R$ 14.260,27.",
+    "E": "R$ 14.285,71."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Esse é o desconto, não o valor atual.",
+    "B": "Arredondou 50 dias para 2 meses (6%).",
+    "C": "Certa: Taxa diária = 36% ÷ 360 = 0,1% ao dia. Em 50 dias: 5%. D = R$ 15.000,00 × 0,05 = R$ 750,00. Valor atual = R$ 14.250,00.",
+    "D": "Usou o ano civil de 365 dias. O enunciado manda usar 360.",
+    "E": "Esse é o valor atual do desconto racional (15.000 ÷ 1,05)."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "desconto comercial simples taxa anual dias ano comercial",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Em uma operação de desconto comercial simples, um título foi descontado 5 meses antes do vencimento à taxa de 4% ao mês. A taxa mensal de juros simples efetivamente paga pelo cliente nessa operação foi de",
+   "resolucao": "Para N = 100: D = 100 × 0,04 × 5 = 20, e o cliente recebe A = 80. Os R$ 20 de juros incidem sobre os 80 que ele recebeu: 20 ÷ 80 = 25% em 5 meses, ou seja, 5% ao mês.",
+   "topico": "Taxa efetiva do desconto comercial",
+   "conceito": "No comercial, a taxa cobrada incide sobre o nominal, mas o cliente só recebe o valor atual. A taxa efetiva (juros sobre o que recebeu) é maior: i = d ÷ (1 − d × n).",
+   "alternativas": {
+    "A": "3,20%.",
+    "B": "4,00%.",
+    "C": "4,17%.",
+    "D": "4,80%.",
+    "E": "5,00%."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Multiplicou 4% por 0,8 em vez de dividir.",
+    "B": "Essa é a taxa de desconto, não a taxa efetiva de juros. A banca adora essa troca.",
+    "C": "Essa seria a efetiva se o prazo fosse de 1 mês (4 ÷ 0,96).",
+    "D": "Multiplicou 4% por 1,2.",
+    "E": "Certa: Para N = 100: D = 100 × 0,04 × 5 = 20, e o cliente recebe A = 80. Os R$ 20 de juros incidem sobre os 80 que ele recebeu: 20 ÷ 80 = 25% em 5 meses, ou seja, 5% ao mês."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "taxa efetiva desconto comercial simples FCC",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Uma empresa descontou um título 3 meses antes do vencimento, em operação de desconto comercial simples à taxa de 3% ao mês, e recebeu R$ 9.100,00 líquidos. O valor nominal do título era",
+   "resolucao": "Comercial simples: A = N × (1 − d × n) → R$ 9.100,00 = N × 0,91 → N = R$ 10.000,00.",
+   "topico": "Desconto comercial simples: achar o nominal",
+   "conceito": "Volte ao nominal dividindo o líquido por (1 − d × n). Não some a taxa sobre o líquido: no comercial ela incide sobre o nominal.",
+   "alternativas": {
+    "A": "R$ 819,00.",
+    "B": "R$ 9.373,00.",
+    "C": "R$ 9.919,00.",
+    "D": "R$ 10.000,00.",
+    "E": "R$ 10.900,00."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Calculou 9% do líquido: nem é o desconto (que é R$ 900,00).",
+    "B": "Somou só um mês (3%) ao líquido.",
+    "C": "Somou 9% sobre o líquido, como se fosse juro. No comercial a taxa incide sobre o nominal.",
+    "D": "Certa: Comercial simples: A = N × (1 − d × n) → R$ 9.100,00 = N × 0,91 → N = R$ 10.000,00.",
+    "E": "Somou o desconto ao nominal."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "desconto comercial simples calcular valor nominal",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "O desconto racional simples de um título, descontado 4 meses antes do vencimento à taxa de 2,5% ao mês, foi de R$ 500,00. Se a operação fosse feita com desconto comercial simples, nas mesmas condições, o desconto seria de",
+   "resolucao": "Dc = Dr × (1 + i × n) = R$ 500,00 × 1,10 = R$ 550,00. Conferindo: N = R$ 5.500,00; Dc = 5.500 × 0,10 = R$ 550,00; Dr = 5.500 − 5.500 ÷ 1,1 = R$ 500,00.",
+   "topico": "Relação entre desconto comercial e racional",
+   "conceito": "No simples, o comercial é o racional multiplicado por (1 + i × n). O comercial é sempre o maior.",
+   "alternativas": {
+    "A": "R$ 450,00.",
+    "B": "R$ 454,55.",
+    "C": "R$ 500,00.",
+    "D": "R$ 512,50.",
+    "E": "R$ 550,00."
+   },
+   "gabarito": "E",
+   "comentarios": {
+    "A": "Tirou 10% do racional: o comercial é MAIOR que o racional.",
+    "B": "Dividiu por 1,1 em vez de multiplicar.",
+    "C": "Achou que os dois descontos são iguais.",
+    "D": "Usou só um mês (2,5%).",
+    "E": "Certa: Dc = Dr × (1 + i × n) = R$ 500,00 × 1,10 = R$ 550,00. Conferindo: N = R$ 5.500,00; Dc = 5.500 × 0,10 = R$ 550,00; Dr = 5.500 − 5.500 ÷ 1,1 = R$ 500,00."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "relação desconto comercial racional simples Dc = Dr(1+in)",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um título de R$ 20.000,00 foi descontado em um banco, em operação de desconto comercial simples à taxa de 3% ao mês, e o valor líquido recebido foi de R$ 17.600,00. O título foi descontado quantos meses antes do vencimento?",
+   "resolucao": "D = R$ 20.000,00 − R$ 17.600,00 = R$ 2.400,00. D = N × d × n → 2.400 = 20.000 × 0,03 × n = 600 × n → n = 4 meses.",
+   "topico": "Desconto comercial simples: achar o prazo",
+   "conceito": "Ache o desconto (N − A) e divida pelo desconto de um mês (N × d).",
+   "alternativas": {
+    "A": "3.",
+    "B": "4.",
+    "C": "4,5.",
+    "D": "5.",
+    "E": "6."
+   },
+   "gabarito": "B",
+   "comentarios": {
+    "A": "Em 3 meses o desconto seria R$ 1.800,00.",
+    "B": "Certa: D = R$ 20.000,00 − R$ 17.600,00 = R$ 2.400,00. D = N × d × n → 2.400 = 20.000 × 0,03 × n = 600 × n → n = 4 meses.",
+    "C": "Perto do que daria no desconto racional (cerca de 4,55 meses). O enunciado diz comercial.",
+    "D": "Em 5 meses o desconto seria R$ 3.000,00.",
+    "E": "Em 6 meses o desconto seria R$ 3.600,00."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "desconto comercial simples calcular prazo",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um título de valor nominal R$ 6.000,00, descontado 5 meses antes do vencimento com desconto racional simples, teve valor atual de R$ 5.000,00. A taxa mensal utilizada foi de",
+   "resolucao": "Racional simples: 5.000 = 6.000 ÷ (1 + 5i) → 1 + 5i = 1,2 → i = 4% ao mês.",
+   "topico": "Desconto racional simples: achar a taxa",
+   "conceito": "No racional, o desconto (R$ 1.000,00) é juro sobre o valor atual: 1.000 ÷ 5.000 = 20% em 5 meses.",
+   "alternativas": {
+    "A": "3,33%.",
+    "B": "3,58%.",
+    "C": "3,71%.",
+    "D": "4,00%.",
+    "E": "20,00%."
+   },
+   "gabarito": "D",
+   "comentarios": {
+    "A": "Essa é a taxa do desconto COMERCIAL (1.000 ÷ 6.000 ÷ 5): calculou sobre o nominal.",
+    "B": "Essa seria a taxa do comercial composto.",
+    "C": "Essa seria a taxa do racional composto.",
+    "D": "Certa: Racional simples: 5.000 = 6.000 ÷ (1 + 5i) → 1 + 5i = 1,2 → i = 4% ao mês.",
+    "E": "Essa é a taxa do período inteiro (5 meses), não a mensal."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "desconto racional simples calcular taxa",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Um título de R$ 10.400,00 foi descontado 2 meses antes do vencimento à taxa de 2% ao mês. A diferença entre o desconto comercial simples e o desconto racional simples desse título é de",
+   "resolucao": "Comercial: Dc = 10.400 × 0,04 = R$ 416,00. Racional: A = 10.400 ÷ 1,04 = R$ 10.000,00, então Dr = R$ 400,00. Diferença: R$ 16,00.",
+   "topico": "Diferença entre desconto comercial e racional",
+   "conceito": "A diferença é o juro do racional sobre o próprio desconto racional: Dc − Dr = Dr × i × n = 400 × 0,04 = 16.",
+   "alternativas": {
+    "A": "R$ 16,00.",
+    "B": "R$ 32,00.",
+    "C": "R$ 400,00.",
+    "D": "R$ 416,00.",
+    "E": "R$ 816,00."
+   },
+   "gabarito": "A",
+   "comentarios": {
+    "A": "Certa: Comercial: Dc = 10.400 × 0,04 = R$ 416,00. Racional: A = 10.400 ÷ 1,04 = R$ 10.000,00, então Dr = R$ 400,00. Diferença: R$ 16,00.",
+    "B": "Dobrou a diferença.",
+    "C": "Esse é só o desconto racional.",
+    "D": "Esse é só o desconto comercial.",
+    "E": "Somou os dois descontos."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "diferença desconto comercial racional simples",
+    "canais": []
+   }
+  },
+  {
+   "enunciado": "Uma duplicata de R$ 5.000,00 foi descontada 60 dias antes do vencimento, com desconto comercial simples à taxa de 3% ao mês. O banco cobrou ainda, no ato da operação, uma tarifa de 2% sobre o valor nominal. O valor líquido creditado ao cliente foi de",
+   "resolucao": "60 dias = 2 meses: desconto = 5.000 × 0,03 × 2 = R$ 300,00. Tarifa = 2% × 5.000 = R$ 100,00 (cobrada uma vez). Líquido = 5.000 − 300 − 100 = R$ 4.600,00.",
+   "topico": "Desconto comercial com tarifa",
+   "conceito": "Tarifa cobrada \"no ato\" incide uma vez só, sobre a base que o enunciado disser (aqui, o nominal).",
+   "alternativas": {
+    "A": "R$ 4.450,00.",
+    "B": "R$ 4.500,00.",
+    "C": "R$ 4.600,00.",
+    "D": "R$ 4.606,00.",
+    "E": "R$ 4.700,00."
+   },
+   "gabarito": "C",
+   "comentarios": {
+    "A": "Contou 3 meses em vez de 2.",
+    "B": "Cobrou a tarifa por mês (2 × 2%). Ela é cobrada uma vez.",
+    "C": "Certa: 60 dias = 2 meses: desconto = 5.000 × 0,03 × 2 = R$ 300,00. Tarifa = 2% × 5.000 = R$ 100,00 (cobrada uma vez). Líquido = 5.000 − 300 − 100 = R$ 4.600,00.",
+    "D": "Calculou a tarifa sobre o líquido. O enunciado diz sobre o nominal.",
+    "E": "Esqueceu a tarifa."
+   },
+   "materia": "Matemática Financeira",
+   "habilidade": "resolver problema",
+   "videoaula": {
+    "busca": "desconto comercial simples com tarifa bancária",
+    "canais": []
+   }
+  }
+ ]
+}

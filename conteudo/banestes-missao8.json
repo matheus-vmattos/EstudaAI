@@ -1,0 +1,33 @@
+{
+ "de": "2026-12-31",
+ "ate": "2027-01-23",
+ "frase": "Reta final: um tópico fraco do mapa por dia até a véspera da prova, do peso maior para o menor. Cada dia: explique, leia a anotação, faça o treino e mande o placar para o Claude corrigir os erros com você. Os próximos dias entram nesta missão um a um.",
+ "tarefas": [
+  {
+   "id": "d01-explicar-desconto",
+   "tipo": "explicar",
+   "titulo": "Dia 1 (31/12): explique comercial × racional",
+   "detalhe": "Antes de ler a anotação",
+   "pontos": 30,
+   "topico": "Desconto simples",
+   "pergunta": "Qual a diferença entre desconto comercial (por fora) e racional (por dentro)? Qual deles dá o desconto maior e por quê?"
+  },
+  {
+   "id": "d01-notas-desconto",
+   "tipo": "anotacoes",
+   "titulo": "Dia 1: ler o roteiro de descontos",
+   "detalhe": "Comercial × racional em 3 passos",
+   "pontos": 20,
+   "item": "banestes-pacote1-mf-anotacoes-v1"
+  },
+  {
+   "id": "d01-treino-desconto",
+   "tipo": "simulado",
+   "titulo": "Dia 1: treino de desconto simples (10 questões FCC)",
+   "detalhe": "Marque \"p/ revisar\" o que for chute · depois mande o placar ao Claude",
+   "pontos": 60,
+   "item": "banestes-dia01-desconto-simples-v1",
+   "tema": "Dia 1: desconto simples, comercial × racional"
+  }
+ ]
+}
