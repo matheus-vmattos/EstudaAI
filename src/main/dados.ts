@@ -50,9 +50,13 @@ export function precisouRecuperar(): boolean {
 
 function recuperar(): Dados {
   recuperou = true
+  if (!existsSync(copia())) return structuredClone(DADOS_VAZIOS)
+  // cópia presa por outro programa: o erro sobe e a tela tenta de novo.
+  // Começar vazio aqui faria a próxima edição passar por cima dela.
+  const texto = lerTexto(copia())
   let dados: Dados
   try {
-    dados = lerJson(lerTexto(copia()))
+    dados = lerJson(texto)
   } catch {
     return structuredClone(DADOS_VAZIOS)
   }

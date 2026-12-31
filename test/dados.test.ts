@@ -61,6 +61,24 @@ describe('ler os dados do PC', () => {
     expect(lerDados().materias.map((m) => m.nome)).toEqual(['Vendas'])
   })
 
+  it('a CÓPIA está presa: avisa com erro para tentar de novo, nunca começa vazio', async () => {
+    writeFileSync(arquivo(), 'lixo')
+    mkdirSync(`${arquivo()}.bak`) // ler uma pasta como arquivo sempre falha
+    const { lerDados } = await import('../src/main/dados')
+    expect(() => lerDados()).toThrow()
+    // soltou: a tentativa seguinte acha tudo
+    rmSync(`${arquivo()}.bak`, { recursive: true })
+    writeFileSync(`${arquivo()}.bak`, JSON.stringify(comMateria('Bancários')))
+    expect(lerDados().materias.map((m) => m.nome)).toEqual(['Bancários'])
+  })
+
+  it('cópia também corrompida: começa vazio, sem travar', async () => {
+    writeFileSync(arquivo(), 'lixo')
+    writeFileSync(`${arquivo()}.bak`, 'lixo também')
+    const { lerDados } = await import('../src/main/dados')
+    expect(lerDados().materias).toEqual([])
+  })
+
   it('não conseguiu LER (arquivo preso): avisa com erro, nunca renomeia nem mostra vazio', async () => {
     mkdirSync(arquivo()) // ler uma pasta como arquivo sempre falha
     const { lerDados } = await import('../src/main/dados')
