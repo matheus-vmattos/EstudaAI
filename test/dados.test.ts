@@ -47,6 +47,13 @@ describe('ler os dados do PC', () => {
     expect(precisouRecuperar()).toBe(false)
   })
 
+  it('recuperou, mas não dá para gravar (disco cheio): mostra os dados assim mesmo', async () => {
+    writeFileSync(`${arquivo()}.bak`, JSON.stringify(comMateria('Ética')))
+    mkdirSync(`${arquivo()}.tmp`) // gravar o temporário falha
+    const { lerDados } = await import('../src/main/dados')
+    expect(lerDados().materias.map((m) => m.nome)).toEqual(['Ética'])
+  })
+
   it('arquivo sumiu, mas há cópia: recupera; sem nada (primeira vez), começa vazio', async () => {
     const { lerDados } = await import('../src/main/dados')
     expect(lerDados().materias).toEqual([])

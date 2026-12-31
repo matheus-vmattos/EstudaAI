@@ -56,8 +56,11 @@ function recuperar(): Dados {
   } catch {
     return structuredClone(DADOS_VAZIOS)
   }
-  // volta para o lugar: sem isto, a leitura seguinte não acharia arquivo nenhum
-  salvarDados(dados)
+  try {
+    salvarDados(dados) // volta para o lugar
+  } catch {
+    // disco cheio: a cópia continua lá e a próxima leitura tenta de novo
+  }
   return dados
 }
 
