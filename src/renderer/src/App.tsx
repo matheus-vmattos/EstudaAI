@@ -43,7 +43,7 @@ export type AlvoDaRevisao = {
 }
 
 export function App() {
-  const { dados, mudar, erroAoSalvar } = useDados()
+  const { dados, mudar, erroAoSalvar, erroAoLer } = useDados()
   const [tela, setTela] = useState<Tela>('anotacoes')
   const [assuntoAberto, setAssuntoAberto] = useState<Id | null>(null)
   const [simuladoAberto, setSimuladoAberto] = useState<Id | null>(null)
@@ -133,7 +133,12 @@ export function App() {
     if (dados.edital) setTela('edital')
   }, [dados])
 
-  if (!dados) return null
+  if (!dados)
+    return erroAoLer ? (
+      <div className="vazio" role="alert">
+        <p>Outro programa está usando o arquivo dos seus dados. Tentando abrir de novo…</p>
+      </div>
+    ) : null
 
   const simulado = dados.simulados.find((s) => s.id === simuladoAberto)
   // simulado e revisão ocupam a tela toda: modo foco, sem menu

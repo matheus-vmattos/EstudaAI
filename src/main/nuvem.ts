@@ -3,7 +3,13 @@ import { existsSync, readFileSync } from 'fs'
 import { hostname } from 'os'
 import { join } from 'path'
 import { app } from 'electron'
-import { gravarArquivoSeguro, guardarCopia, lerDados, salvarDados } from './dados'
+import {
+  gravarArquivoSeguro,
+  guardarCopia,
+  lerDados,
+  precisouRecuperar,
+  salvarDados
+} from './dados'
 import {
   dadosVazios,
   decidir,
@@ -42,6 +48,9 @@ interface Remoto {
   atualizado_em: string
 }
 
+// folga para subir alguns MB numa conexão lenta
+const PRAZO_MS = 90_000
+
 class SemInternet extends Error {}
 class SessaoPerdida extends Error {}
 class Conflito extends Error {}
@@ -64,6 +73,23 @@ function lerMemoria(): void {
 }
 const gravarMemoria = (): void => {
   if (memoria) gravarArquivoSeguro(caminho(), JSON.stringify(memoria))
+}
+
+/** Os dados deste PC. Se o arquivo corrompeu e eles vieram da cópia, a base
+ *  da nuvem deixa de valer: senão o app subiria o velho (ou o vazio) por cima
+ *  do que já está lá. Com -1, `decidir` baixa se estava tudo sincronizado e
+ *  pergunta se havia mudança só aqui; com 0 e vazio, baixa. */
+export function lerDadosDaqui(): Dados {
+  const dados = lerDados()
+  if (precisouRecuperar() && memoria?.userId) {
+    memoria.base = dadosVazios(dados) ? 0 : -1
+    try {
+      gravarMemoria()
+    } catch {
+      // disco cheio: vale na memória, e o importante é os dados abrirem
+    }
+  }
+  return dados
 }
 
 const tokenGuardado = (m: Memoria): string =>
@@ -90,7 +116,9 @@ async function pedir(rota: string, init: RequestInit = {}, comToken = true): Pro
   }
   if (comToken) headers['Authorization'] = `Bearer ${await token()}`
   try {
-    return await net.fetch(URL_NUVEM + rota, { ...init, headers })
+    // sem prazo, um Wi-Fi que não responde prenderia a fila para sempre
+    const signal = AbortSignal.timeout(PRAZO_MS)
+    return await net.fetch(URL_NUVEM + rota, { ...init, headers, signal })
   } catch {
     throw new SemInternet()
   }
@@ -179,8 +207,9 @@ async function enviar(dados: Dados, versaoDaNuvem: number | null): Promise<void>
   if (r.status === 409) throw new Conflito()
   if (!r.ok) throw new Error(`HTTP ${r.status}`)
   if (((await r.json()) as unknown[]).length === 0) throw new Conflito()
-  memoria!.base = nova
-  memoria!.alterado = edicoes !== contagem
+  if (!memoria) return // saiu da conta enquanto subia
+  memoria.base = nova
+  memoria.alterado = edicoes !== contagem
   gravarMemoria()
 }
 
@@ -220,7 +249,7 @@ function aplicarTroca(): boolean {
   const t = trocaPendente
   trocaPendente = null
   if (!t || !memoria || edicoes !== t.contagem) return false
-  const local = lerDados()
+  const local = lerDadosDaqui()
   if (!dadosVazios(local)) guardarCopia(local, 'antes-da-nuvem')
   salvarDados(t.remoto.dados)
   memoria.base = t.remoto.versao
@@ -248,9 +277,10 @@ async function umCiclo(soConferir: boolean): Promise<void> {
   // edições do PC daqui em diante invalidam um "baixar" (ver aplicarTroca)
   const contagem = edicoes
   const versao = await puxarVersao()
-  const decisao = decidir(memoria, dadosVazios(lerDados()), versao)
-  if (decisao === 'enviar')
-    return soConferir ? undefined : enviar(lerDados(), versao?.versao ?? null)
+  if (!memoria) return // saiu da conta enquanto esperava
+  const daqui = lerDadosDaqui()
+  const decisao = decidir(memoria, dadosVazios(daqui), versao)
+  if (decisao === 'enviar') return soConferir ? undefined : enviar(daqui, versao?.versao ?? null)
   if (decisao === 'nada') return
   const remoto = await puxarDados()
   if (decisao === 'baixar') {
@@ -264,7 +294,7 @@ async function umCiclo(soConferir: boolean): Promise<void> {
   })
   if (escolha === 'este') {
     guardarCopia(remoto.dados, 'da-nuvem')
-    return enviar(lerDados(), remoto.versao)
+    return enviar(lerDadosDaqui(), remoto.versao)
   }
   // escolheu o outro PC: vale o que estava aqui no momento da escolha
   if (escolha === 'outro' && (await baixar(remoto, edicoes))) return
@@ -281,44 +311,49 @@ let ultimaTentativa = 0
 
 /** um ciclo por vez; conflito de versão (alguém gravou no meio) tenta de novo */
 export function sincronizar(soConferir = false): Promise<void> {
-  fila = fila.then(async () => {
-    if (!memoria?.renovar) return emitir({ situacao: 'desconectado', email: '' })
-    if (!telaPronta) return
-    ultimaTentativa = Date.now()
-    emitir({ situacao: 'sincronizando', email: memoria.email, mensagem: '' })
-    try {
+  // um ciclo que deu errado nunca impede os próximos
+  fila = fila
+    .catch(() => undefined)
+    .then(async () => {
+      if (!memoria?.renovar) return emitir({ situacao: 'desconectado', email: '' })
+      if (!telaPronta) return
+      ultimaTentativa = Date.now()
+      emitir({ situacao: 'sincronizando', email: memoria.email, mensagem: '' })
       try {
-        await umCiclo(soConferir)
-      } catch (e) {
-        if (!(e instanceof Conflito)) throw e
-        await umCiclo(soConferir)
-      }
-      memoria.ultimaSync = Date.now()
-      gravarMemoria()
-      emitir({ situacao: 'ok', ultimaSync: memoria.ultimaSync })
-    } catch (e) {
-      if (e instanceof SemInternet)
-        emitir({
-          situacao: 'semInternet',
-          mensagem: 'Sem internet: salvo neste PC, sobe quando voltar.'
-        })
-      else if (e instanceof SessaoPerdida) {
-        memoria.renovar = ''
-        acesso = null
+        try {
+          await umCiclo(soConferir)
+        } catch (e) {
+          if (!(e instanceof Conflito)) throw e
+          await umCiclo(soConferir)
+        }
+        if (!memoria) return // saiu da conta no meio: a tela já mostra isso
+        memoria.ultimaSync = Date.now()
         gravarMemoria()
-        emitir({ situacao: 'desconectado', mensagem: 'A sessão expirou. Entre de novo.' })
-      } else if ((e as Error).message === 'escolha')
-        emitir({
-          situacao: 'erro',
-          mensagem: 'Os dois PCs mudaram. Clique em Sincronizar agora para escolher qual fica.'
-        })
-      else
-        emitir({
-          situacao: 'erro',
-          mensagem: 'Não consegui sincronizar agora. Tento de novo em instantes.'
-        })
-    }
-  })
+        emitir({ situacao: 'ok', ultimaSync: memoria.ultimaSync })
+      } catch (e) {
+        if (!memoria) return
+        if (e instanceof SemInternet)
+          emitir({
+            situacao: 'semInternet',
+            mensagem: 'Sem internet: salvo neste PC, sobe quando voltar.'
+          })
+        else if (e instanceof SessaoPerdida) {
+          memoria.renovar = ''
+          acesso = null
+          gravarMemoria()
+          emitir({ situacao: 'desconectado', mensagem: 'A sessão expirou. Entre de novo.' })
+        } else if ((e as Error).message === 'escolha')
+          emitir({
+            situacao: 'erro',
+            mensagem: 'Os dois PCs mudaram. Clique em Sincronizar agora para escolher qual fica.'
+          })
+        else
+          emitir({
+            situacao: 'erro',
+            mensagem: 'Não consegui sincronizar agora. Tento de novo em instantes.'
+          })
+      }
+    })
   return fila
 }
 

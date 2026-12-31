@@ -5,7 +5,8 @@ import {
   lerRespostaDaIa,
   montarPrompt,
   refazerEmbaralhado,
-  resolucaoPorLetra
+  resolucaoPorLetra,
+  tempoQueConta
 } from '../src/shared/questoes'
 import type { ConfigDoSimulado } from '../src/shared/tipos'
 
@@ -257,5 +258,14 @@ describe('refazer embaralhado', () => {
     expect(novo.respostas).toEqual([null, null, null, null])
     expect(novo.entregueEm).toBeNull()
     expect(original.questoes.map((q) => q.enunciado)).toEqual(['Q1', 'Q2', 'Q3', 'Q4'])
+  })
+})
+
+describe('relógio do simulado', () => {
+  it('PC que dormiu não gasta o tempo da prova; janela escondida gasta', () => {
+    expect(tempoQueConta(250)).toBe(250)
+    expect(tempoQueConta(60_000)).toBe(60_000) // escondida: 1 tique por minuto
+    expect(tempoQueConta(3 * 3600_000)).toBe(0) // dormiu 3 horas
+    expect(tempoQueConta(-5)).toBe(0)
   })
 })

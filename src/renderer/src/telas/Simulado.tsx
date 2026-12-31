@@ -14,7 +14,8 @@ import {
   acertos,
   formatarTempo,
   refazerEmbaralhado,
-  resolucaoPorLetra
+  resolucaoPorLetra,
+  tempoQueConta
 } from '../../../shared/questoes'
 import type { Dados, Id, Simulado as TipoSimulado } from '../../../shared/tipos'
 import { EstudarErros } from './EstudarErros'
@@ -143,7 +144,7 @@ function Prova({
     if (pausado) return
     const id = window.setInterval(() => {
       const agora = performance.now()
-      const delta = agora - ultimoTique.current
+      const delta = tempoQueConta(agora - ultimoTique.current)
       ultimoTique.current = agora
       decorrido.current += delta
       if (!parado.current) naQuestao.current += delta
