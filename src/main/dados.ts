@@ -19,20 +19,67 @@ import { DADOS_VAZIOS, type Dados } from '../shared/tipos'
 const pasta = (): string => app.getPath('userData')
 const arquivo = (): string => join(pasta(), 'estudaai.json')
 
-export function lerDados(): Dados {
-  const caminho = arquivo()
-  if (!existsSync(caminho)) return structuredClone(DADOS_VAZIOS)
+const copia = (): string => `${arquivo()}.bak`
+
+/** antivírus ou backup podem prender o arquivo por um instante: tenta de
+ *  novo antes de desistir. Falha de LEITURA não é arquivo corrompido. */
+function lerTexto(caminho: string): string {
+  for (let tentativa = 1; ; tentativa++) {
+    try {
+      return readFileSync(caminho, 'utf-8')
+    } catch (e) {
+      if (tentativa === 5) throw e
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 100)
+    }
+  }
+}
+const lerJson = (texto: string): Dados => {
+  const d = JSON.parse(texto) as unknown
+  if (!d || typeof d !== 'object' || Array.isArray(d)) throw new Error('formato')
+  return { ...structuredClone(DADOS_VAZIOS), ...(d as Dados) }
+}
+
+let recuperou = false
+/** o arquivo sumiu ou corrompeu e estes dados vieram da cópia (ou vazios):
+ *  a nuvem não pode tratá-los como os que ela conhecia. Avisa uma vez só. */
+export function precisouRecuperar(): boolean {
+  const r = recuperou
+  recuperou = false
+  return r
+}
+
+function recuperar(): Dados {
+  recuperou = true
+  let dados: Dados
   try {
-    const dados = JSON.parse(readFileSync(caminho, 'utf-8')) as Dados
-    // cópia do último arquivo que abriu bem: se um dia o principal
-    // corromper, o .bak tem tudo até a abertura anterior
-    copyFileSync(caminho, `${caminho}.bak`)
-    return { ...structuredClone(DADOS_VAZIOS), ...dados }
+    dados = lerJson(lerTexto(copia()))
   } catch {
-    // nunca sobrescreve um arquivo que não conseguiu ler: guarda à parte
-    renameSync(caminho, `${caminho}.ilegivel-${Date.now()}`)
     return structuredClone(DADOS_VAZIOS)
   }
+  // volta para o lugar: sem isto, a leitura seguinte não acharia arquivo nenhum
+  salvarDados(dados)
+  return dados
+}
+
+export function lerDados(): Dados {
+  const caminho = arquivo()
+  if (!existsSync(caminho)) return recuperar()
+  const texto = lerTexto(caminho)
+  let dados: Dados
+  try {
+    dados = lerJson(texto)
+  } catch {
+    // nunca sobrescreve um arquivo que não conseguiu entender: guarda à parte
+    renameSync(caminho, `${caminho}.ilegivel-${Date.now()}`)
+    return recuperar()
+  }
+  try {
+    // cópia do último arquivo que abriu bem, para o dia em que o principal corromper
+    copyFileSync(caminho, copia())
+  } catch {
+    // disco cheio ou cópia presa: o arquivo principal está bom, segue com ele
+  }
+  return dados
 }
 
 /** grava num temporário e troca o nome: desligar no meio nunca deixa o

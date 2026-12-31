@@ -3,8 +3,8 @@ import { existsSync, readFileSync } from 'fs'
 import { join } from 'path'
 import { app } from 'electron'
 import { is } from '@electron-toolkit/utils'
-import { gravarArquivoSeguro, lerDados, salvarDados } from './dados'
-import { salvouNoPc } from './nuvem'
+import { gravarArquivoSeguro, salvarDados } from './dados'
+import { lerDadosDaqui, salvouNoPc } from './nuvem'
 import { aplicarOps, lerNotasDoBloco } from '../shared/bloco'
 import type { ConfigDoBloco, NotaDoBloco } from '../shared/tipos'
 
@@ -33,13 +33,13 @@ const vigiadas = new WeakSet<BrowserWindow>()
 /** sem a janela principal (fechando), as operações vão direto para o arquivo */
 function aplicarNoArquivo(ops: unknown): void {
   try {
-    const d = lerDados()
+    const d = lerDadosDaqui()
     d.blocoDeNotas = aplicarOps(d.blocoDeNotas ?? [], ops)
     salvarDados(d)
     salvouNoPc()
     ultimas = d.blocoDeNotas
   } catch {
-    // arquivo ilegível: lerDados já trata; aqui não há o que salvar
+    // não conseguiu ler nem gravar: nada a fazer aqui
   }
 }
 
@@ -162,7 +162,7 @@ export function iniciarBloco(principal: () => BrowserWindow | null): void {
   ipcMain.handle('bloco:ler', () => {
     const sel = selecionarAoAbrir
     selecionarAoAbrir = null
-    return { notas: ultimas ?? lerDados().blocoDeNotas ?? [], selecionar: sel }
+    return { notas: ultimas ?? lerDadosDaqui().blocoDeNotas ?? [], selecionar: sel }
   })
   // da janelinha: operações (salvar/apagar uma nota), nunca a lista inteira.
   // Vão para a principal (a dona do estado); sem a principal, direto no arquivo.

@@ -1,11 +1,11 @@
 import { app, BrowserWindow, clipboard, ipcMain, shell } from 'electron'
 import { join } from 'path'
 import { is } from '@electron-toolkit/utils'
-import { fazerBackup, lerDados, pastaDosDados, salvarDados } from './dados'
+import { fazerBackup, pastaDosDados, salvarDados } from './dados'
 import { iniciarAtualizador } from './atualizador'
 import { iniciarCaixa } from './caixa'
 import { iniciarBloco } from './bloco'
-import { antesDeFechar, iniciarNuvem, precisaSubir, salvouNoPc } from './nuvem'
+import { antesDeFechar, iniciarNuvem, lerDadosDaqui, precisaSubir, salvouNoPc } from './nuvem'
 import type { Dados } from '../shared/tipos'
 
 /** só link de verdade: fica de fora file:, javascript: e protocolos do
@@ -73,7 +73,7 @@ app.on('second-instance', () => {
 })
 
 app.whenReady().then(() => {
-  ipcMain.handle('dados:ler', () => lerDados())
+  ipcMain.handle('dados:ler', () => lerDadosDaqui())
   ipcMain.handle('dados:salvar', (_e, dados: Dados) => {
     salvarDados(dados)
     salvouNoPc()

@@ -303,6 +303,13 @@ export function tempoDoColado(tempoMin: number, pedidas: number, vieram: number)
   return Math.max(1, Math.round((tempoMin / pedidas) * vieram))
 }
 
+/** Quanto do intervalo entre dois tiques conta como prova. O relógio bate 4
+ *  vezes por segundo (até 1 vez por minuto com a janela escondida); um salto
+ *  maior que isso é o PC que dormiu, e esse tempo não é seu. */
+const SALTO_DO_PC_MS = 2 * 60_000
+export const tempoQueConta = (delta: number): number =>
+  delta > 0 && delta <= SALTO_DO_PC_MS ? delta : 0
+
 /** 3725000 → "01:02:05" */
 export function formatarTempo(ms: number): string {
   const total = Math.max(0, Math.round(ms / 1000))
