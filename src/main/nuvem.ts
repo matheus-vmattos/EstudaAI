@@ -83,7 +83,11 @@ export function lerDadosDaqui(): Dados {
   const dados = lerDados()
   if (precisouRecuperar() && memoria?.userId) {
     memoria.base = dadosVazios(dados) ? 0 : -1
-    gravarMemoria()
+    try {
+      gravarMemoria()
+    } catch {
+      // disco cheio: vale na memória, e o importante é os dados abrirem
+    }
   }
   return dados
 }

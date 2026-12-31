@@ -28,9 +28,15 @@ export function decidir(
   return 'enviar'
 }
 
-/** sem matéria, cartão, link nem simulado: nada a perder */
+/** nada que a pessoa fez ou importou: trocar pelos da nuvem não perde nada */
 export const dadosVazios = (d: Dados): boolean =>
-  !d.materias.length && !d.cartoes.length && !d.links.length && !d.simulados.length
+  !d.materias.length &&
+  !d.cartoes.length &&
+  !d.links.length &&
+  !d.simulados.length &&
+  !d.blocoDeNotas?.length &&
+  !d.explicacoes?.length &&
+  !d.edital
 
 export type SituacaoDaNuvem = 'desconectado' | 'sincronizando' | 'ok' | 'semInternet' | 'erro'
 

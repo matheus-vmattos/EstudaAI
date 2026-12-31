@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'fs'
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'fs'
 import { tmpdir } from 'os'
 import { join } from 'path'
 import { DADOS_VAZIOS } from '../src/shared/tipos'
@@ -132,6 +132,44 @@ describe('sincronizar', () => {
     await chamar('nuvem:sincronizar')
     expect(metodos).not.toContain('PATCH')
     expect(readFileSync(join(pasta, 'estudaai.json'), 'utf-8')).toContain('da nuvem')
+  })
+
+  it('disco cheio de vez: os dados recuperados abrem mesmo sem gravar a memória da nuvem', async () => {
+    conectado()
+    writeFileSync(join(pasta, 'estudaai.json.bak'), JSON.stringify(dados('minha')))
+    mkdirSync(join(pasta, 'estudaai.json.tmp')) // nenhum dos dois arquivos grava
+    mkdirSync(join(pasta, 'nuvem.json.tmp'))
+    const m = await ligar()
+    expect(m.lerDadosDaqui().materias.map((x) => x.nome)).toEqual(['minha'])
+  })
+
+  it('recuperou só notas do bloco, com mudança que não subiu: pergunta, não troca calado', async () => {
+    conectado({ alterado: true })
+    writeFileSync(join(pasta, 'estudaai.json'), 'lixo')
+    writeFileSync(
+      join(pasta, 'estudaai.json.bak'),
+      JSON.stringify({
+        ...structuredClone(DADOS_VAZIOS),
+        blocoDeNotas: [
+          { id: 'n', titulo: 'Dúvida', texto: 'minha nota', criadoEm: 1, atualizadoEm: 1 }
+        ]
+      })
+    )
+    responder = async (u) =>
+      u.includes('/auth/')
+        ? json(sessao)
+        : json([
+            {
+              dados: dados('da nuvem'),
+              versao: 5,
+              aparelho: 'x',
+              atualizado_em: new Date().toISOString()
+            }
+          ])
+    await ligar()
+    await chamar('nuvem:sincronizar')
+    expect(enviados.map((e) => e.canal)).toContain('nuvem:conflito')
+    expect(readFileSync(join(pasta, 'estudaai.json'), 'utf-8')).toContain('minha nota')
   })
 
   it('internet que não responde: o pedido tem prazo', async () => {
