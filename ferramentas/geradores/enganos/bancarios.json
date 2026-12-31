@@ -1,0 +1,687 @@
+{
+ "materia": "Conhecimentos Bancários",
+ "regra": "Só letras erradas; rótulo de até 8 palavras; o mesmo engano sempre com o mesmo texto (o app compara sem acento, caixa e pontuação). Letra errada sem engano claro fica de fora. Base: os comentarios de cada alternativa.",
+ "vocabulario": {
+  "Banco Central: objetivos e competências": [
+   "confundiu as atribuições dos órgãos do SFN",
+   "confundiu objetivo fundamental do BC com secundário",
+   "errou as regras da autonomia do BC"
+  ],
+  "CDC: custos e informação": [
+   "errou a validade mínima da oferta de crédito",
+   "errou as informações obrigatórias da oferta de crédito",
+   "errou as vedações na oferta de crédito",
+   "errou o teto da multa de mora"
+  ],
+  "CDC: o produto": [
+   "confundiu garantia pessoal com real",
+   "confundiu instituição de pagamento com financeira",
+   "confundiu o produto bancário com outro",
+   "errou a natureza e a captação das financeiras",
+   "errou as regras da alienação fiduciária"
+  ],
+  "CDC: quitação antecipada": [
+   "capitalizou em vez de descontar",
+   "errou os direitos na quitação antecipada",
+   "usou o mesmo prazo para todas as parcelas"
+  ],
+  "Cartão de crédito: fatura": [
+   "errou as regras da fatura do cartão"
+  ],
+  "Cartão de crédito: rotativo e parcelamento": [
+   "errou as regras do parcelamento da fatura",
+   "errou o prazo do rotativo do cartão",
+   "errou o teto legal de juros"
+  ],
+  "Cartão de crédito: tarifas": [
+   "errou as tarifas do cartão (Res. 3.919)",
+   "errou o aviso de aumento de tarifa"
+  ],
+  "Cartão de débito": [
+   "confundiu o produto bancário com outro",
+   "errou as tarifas do cartão (Res. 3.919)",
+   "errou o preço diferenciado por meio de pagamento"
+  ],
+  "Cheque": [
+   "contou o prazo do marco errado",
+   "errou as regras do cheque (Lei 7.357)",
+   "errou os prazos do cheque"
+  ],
+  "Consórcio": [
+   "confundiu as atribuições dos órgãos do SFN",
+   "confundiu o produto bancário com outro",
+   "errou as regras do consórcio (Lei 11.795)"
+  ],
+  "Copom: estrutura e reuniões": [
+   "errou como o Copom vota e divulga",
+   "errou os prazos e o calendário do Copom",
+   "trocou o papel do Copom e do CMN"
+  ],
+  "Crédito: cheque especial e cartão": [
+   "confundiu o produto bancário com outro",
+   "errou as regras do parcelamento da fatura",
+   "errou o prazo do rotativo do cartão",
+   "errou o teto legal de juros",
+   "trocou taxa ao mês por ao ano"
+  ],
+  "FGC: garantia de depósitos": [
+   "errou o limite de garantia do FGC",
+   "errou quais aplicações o FGC cobre"
+  ],
+  "Fintechs de crédito: SCD × SEP": [
+   "achou que fintech de crédito não é IF",
+   "errou as regras de SCD ou SEP"
+  ],
+  "Fundo Garantidor de Créditos": [
+   "errou o limite de garantia do FGC",
+   "errou quais aplicações o FGC cobre"
+  ],
+  "Garantias": [
+   "achou permitido o aval parcial",
+   "errou a eficácia da cessão perante o devedor",
+   "errou as regras da alienação fiduciária",
+   "errou as regras da fiança"
+  ],
+  "Garantias do crédito": [
+   "achou permitido o aval parcial",
+   "confundiu garantia pessoal com real",
+   "errou as regras da fiança"
+  ],
+  "Instituições de pagamento": [
+   "confundiu instituição de pagamento com financeira",
+   "errou o que a instituição de pagamento faz"
+  ],
+  "Investimentos: LCI, LCA e ações": [
+   "confundiu o produto bancário com outro",
+   "errou as regras das ações (Lei 6.404)",
+   "errou o imposto de renda do investimento"
+  ],
+  "Lavagem de dinheiro e COAF": [
+   "achou que o cliente é avisado do Coaf",
+   "confundiu comunicação por suspeita e por valor",
+   "contou o prazo do marco errado",
+   "errou o destinatário da comunicação (Coaf)",
+   "errou o valor de referência do Coaf",
+   "errou os prazos da prevenção à lavagem"
+  ],
+  "Meios de pagamento: Pix": [
+   "errou as regras do Pix"
+  ],
+  "Mercado aberto: como o BC leva a Selic à meta": [
+   "achou que o Tesouro opera a Selic",
+   "confundiu a Selic com taxa de CDB",
+   "confundiu ajuste diário com mudança da meta",
+   "inverteu o efeito de comprar e vender títulos",
+   "trocou o papel do Copom e do CMN",
+   "trocou quem decide e quem opera a Selic"
+  ],
+  "Mercado de capitais": [
+   "confundiu as atribuições dos órgãos do SFN",
+   "errou o que é valor mobiliário"
+  ],
+  "Pix": [
+   "errou as regras do Pix"
+  ],
+  "Poupança": [
+   "errou o cálculo do rendimento da poupança",
+   "trocou as duas regras da poupança",
+   "trocou taxa ao mês por ao ano"
+  ],
+  "Poupança: quanto rende (regra da lei)": [
+   "errou o cálculo do rendimento da poupança",
+   "trocou as duas regras da poupança",
+   "trocou taxa ao mês por ao ano"
+  ],
+  "Prevenção à lavagem de dinheiro": [
+   "achou que o cliente é avisado do Coaf",
+   "confundiu comunicação por suspeita e por valor",
+   "errou as sanções da Lei de Lavagem",
+   "errou quem é pessoa exposta politicamente"
+  ],
+  "Previdência complementar": [
+   "errou a forma jurídica da previdência complementar",
+   "trocou entidade aberta com fechada"
+  ],
+  "Previdência: dedução e tabela regressiva": [
+   "errou o imposto de renda do investimento"
+  ],
+  "Produtos bancários": [
+   "errou as finalidades do crédito rural"
+  ],
+  "SFN: estrutura e órgãos": [
+   "pôs membro estranho na composição do CMN",
+   "trocou quem preside o CMN"
+  ],
+  "Seguros: Sistema Nacional de Seguros Privados": [
+   "confundiu as atribuições dos órgãos do SFN"
+  ],
+  "Sigilo bancário": [
+   "errou o consentimento que afasta o sigilo",
+   "inventou exceção ao sigilo bancário"
+  ],
+  "Sistema Financeiro Nacional": [
+   "errou a definição de instituição financeira",
+   "pôs membro estranho na composição do CMN",
+   "trocou quem preside o CMN"
+  ]
+ },
+ "questoes": {
+  "banestes-bancarios-p2#1": {
+   "A": "confundiu objetivo fundamental do BC com secundário",
+   "E": "confundiu objetivo fundamental do BC com secundário"
+  },
+  "banestes-bancarios-p2#2": {
+   "C": "confundiu objetivo fundamental do BC com secundário",
+   "D": "confundiu as atribuições dos órgãos do SFN",
+   "E": "confundiu as atribuições dos órgãos do SFN"
+  },
+  "banestes-bancarios-p2#3": {
+   "A": "errou as regras da autonomia do BC",
+   "C": "errou as regras da autonomia do BC",
+   "D": "errou as regras da autonomia do BC",
+   "E": "errou as regras da autonomia do BC"
+  },
+  "banestes-bancarios-p2#4": {
+   "A": "errou as regras da autonomia do BC",
+   "B": "errou as regras da autonomia do BC",
+   "E": "errou as regras da autonomia do BC"
+  },
+  "banestes-bancarios-p2#5": {
+   "A": "errou as regras da autonomia do BC",
+   "B": "errou as regras da autonomia do BC",
+   "C": "errou as regras da autonomia do BC",
+   "D": "errou as regras da autonomia do BC"
+  },
+  "banestes-bancarios-p2#6": {
+   "A": "confundiu as atribuições dos órgãos do SFN",
+   "C": "confundiu as atribuições dos órgãos do SFN",
+   "D": "confundiu as atribuições dos órgãos do SFN",
+   "E": "confundiu as atribuições dos órgãos do SFN"
+  },
+  "banestes-bancarios-p2#7": {
+   "B": "confundiu o produto bancário com outro",
+   "C": "confundiu o produto bancário com outro",
+   "D": "confundiu o produto bancário com outro",
+   "E": "confundiu o produto bancário com outro"
+  },
+  "banestes-bancarios-p2#8": {
+   "A": "errou as regras do consórcio (Lei 11.795)",
+   "B": "errou as regras do consórcio (Lei 11.795)",
+   "C": "errou as regras do consórcio (Lei 11.795)",
+   "E": "errou as regras do consórcio (Lei 11.795)"
+  },
+  "banestes-bancarios-p2#9": {
+   "A": "confundiu as atribuições dos órgãos do SFN",
+   "B": "confundiu as atribuições dos órgãos do SFN",
+   "D": "confundiu as atribuições dos órgãos do SFN",
+   "E": "confundiu as atribuições dos órgãos do SFN"
+  },
+  "banestes-bancarios-p2#10": {
+   "A": "confundiu o produto bancário com outro",
+   "B": "errou as regras do consórcio (Lei 11.795)",
+   "C": "errou as regras do consórcio (Lei 11.795)",
+   "D": "errou as regras do consórcio (Lei 11.795)"
+  },
+  "banestes-bancarios-p2#11": {
+   "A": "trocou entidade aberta com fechada",
+   "C": "errou a forma jurídica da previdência complementar",
+   "D": "errou a forma jurídica da previdência complementar",
+   "E": "trocou entidade aberta com fechada"
+  },
+  "banestes-bancarios-p2#12": {
+   "B": "trocou entidade aberta com fechada",
+   "C": "errou a forma jurídica da previdência complementar",
+   "D": "trocou entidade aberta com fechada",
+   "E": "trocou entidade aberta com fechada"
+  },
+  "banestes-bancarios-p2#13": {
+   "A": "confundiu as atribuições dos órgãos do SFN",
+   "B": "confundiu as atribuições dos órgãos do SFN",
+   "C": "confundiu as atribuições dos órgãos do SFN",
+   "E": "confundiu as atribuições dos órgãos do SFN"
+  },
+  "banestes-bancarios-p2#14": {
+   "A": "inventou exceção ao sigilo bancário",
+   "B": "inventou exceção ao sigilo bancário",
+   "D": "inventou exceção ao sigilo bancário",
+   "E": "inventou exceção ao sigilo bancário"
+  },
+  "banestes-bancarios-p2#15": {
+   "A": "errou o consentimento que afasta o sigilo",
+   "B": "errou o consentimento que afasta o sigilo",
+   "C": "inventou exceção ao sigilo bancário",
+   "D": "errou o consentimento que afasta o sigilo"
+  },
+  "banestes-bancarios-p3#1": {
+   "A": "errou o teto legal de juros",
+   "B": "errou o teto legal de juros",
+   "D": "errou o teto legal de juros",
+   "E": "trocou taxa ao mês por ao ano"
+  },
+  "banestes-bancarios-p3#2": {
+   "B": "confundiu o produto bancário com outro",
+   "D": "confundiu o produto bancário com outro"
+  },
+  "banestes-bancarios-p3#3": {
+   "A": "errou o prazo do rotativo do cartão",
+   "B": "errou o prazo do rotativo do cartão",
+   "C": "errou as regras do parcelamento da fatura"
+  },
+  "banestes-bancarios-p3#4": {
+   "A": "errou o prazo do rotativo do cartão",
+   "D": "errou as regras do parcelamento da fatura",
+   "E": "errou as regras do parcelamento da fatura"
+  },
+  "banestes-bancarios-p3#5": {
+   "A": "errou as regras do Pix",
+   "B": "errou as regras do Pix",
+   "C": "errou as regras do Pix"
+  },
+  "banestes-bancarios-p3#6": {
+   "B": "trocou taxa ao mês por ao ano",
+   "C": "trocou as duas regras da poupança",
+   "E": "errou o cálculo do rendimento da poupança"
+  },
+  "banestes-bancarios-p3#7": {
+   "A": "trocou as duas regras da poupança",
+   "B": "errou o cálculo do rendimento da poupança",
+   "C": "errou o cálculo do rendimento da poupança"
+  },
+  "banestes-bancarios-p3#8": {
+   "A": "errou o cálculo do rendimento da poupança",
+   "C": "errou o cálculo do rendimento da poupança",
+   "D": "errou o cálculo do rendimento da poupança",
+   "E": "errou o cálculo do rendimento da poupança"
+  },
+  "banestes-bancarios-p3#9": {
+   "A": "errou o imposto de renda do investimento",
+   "B": "errou o imposto de renda do investimento",
+   "D": "errou o imposto de renda do investimento",
+   "E": "errou o imposto de renda do investimento"
+  },
+  "banestes-bancarios-p3#10": {
+   "A": "confundiu o produto bancário com outro",
+   "B": "errou as regras das ações (Lei 6.404)",
+   "C": "errou as regras das ações (Lei 6.404)"
+  },
+  "banestes-bancarios-p3#11": {
+   "A": "errou as regras das ações (Lei 6.404)",
+   "B": "errou as regras das ações (Lei 6.404)",
+   "C": "errou as regras das ações (Lei 6.404)",
+   "E": "errou as regras das ações (Lei 6.404)"
+  },
+  "banestes-bancarios-p3#12": {
+   "A": "errou o imposto de renda do investimento",
+   "C": "errou o imposto de renda do investimento",
+   "D": "errou o imposto de renda do investimento",
+   "E": "errou o imposto de renda do investimento"
+  },
+  "banestes-bancarios-p3#13": {
+   "B": "errou o imposto de renda do investimento",
+   "C": "errou o imposto de renda do investimento",
+   "D": "errou o imposto de renda do investimento",
+   "E": "errou o imposto de renda do investimento"
+  },
+  "banestes-bancarios-p3#14": {
+   "A": "errou o imposto de renda do investimento",
+   "B": "errou o imposto de renda do investimento",
+   "C": "errou o imposto de renda do investimento",
+   "D": "errou o imposto de renda do investimento"
+  },
+  "banestes-bancarios-p3#15": {
+   "A": "errou o teto legal de juros",
+   "B": "errou o teto legal de juros",
+   "D": "errou o teto legal de juros"
+  },
+  "banestes-missao5-bancarios#1": {
+   "A": "trocou quem preside o CMN",
+   "C": "pôs membro estranho na composição do CMN",
+   "D": "pôs membro estranho na composição do CMN",
+   "E": "trocou quem preside o CMN"
+  },
+  "banestes-missao5-bancarios#2": {
+   "B": "achou que o cliente é avisado do Coaf",
+   "C": "errou os prazos da prevenção à lavagem",
+   "D": "errou os prazos da prevenção à lavagem",
+   "E": "achou que o cliente é avisado do Coaf"
+  },
+  "banestes-missao5-bancarios#3": {
+   "A": "errou os prazos da prevenção à lavagem",
+   "B": "contou o prazo do marco errado",
+   "C": "errou os prazos da prevenção à lavagem",
+   "E": "errou os prazos da prevenção à lavagem"
+  },
+  "banestes-missao5-bancarios#4": {
+   "A": "errou o valor de referência do Coaf",
+   "B": "errou os prazos da prevenção à lavagem",
+   "C": "confundiu comunicação por suspeita e por valor",
+   "D": "achou que o cliente é avisado do Coaf"
+  },
+  "banestes-missao5-bancarios#5": {
+   "A": "errou o valor de referência do Coaf",
+   "D": "errou o valor de referência do Coaf",
+   "E": "errou o valor de referência do Coaf"
+  },
+  "banestes-missao5-bancarios#6": {
+   "A": "errou o limite de garantia do FGC",
+   "C": "errou o limite de garantia do FGC",
+   "D": "errou o limite de garantia do FGC",
+   "E": "errou o limite de garantia do FGC"
+  },
+  "banestes-missao5-bancarios#7": {
+   "B": "errou quais aplicações o FGC cobre",
+   "C": "errou quais aplicações o FGC cobre",
+   "D": "errou o limite de garantia do FGC",
+   "E": "errou o limite de garantia do FGC"
+  },
+  "banestes-missao5-bancarios#8": {
+   "A": "errou quais aplicações o FGC cobre",
+   "B": "errou quais aplicações o FGC cobre",
+   "C": "errou quais aplicações o FGC cobre",
+   "E": "errou quais aplicações o FGC cobre"
+  },
+  "banestes-missao5-bancarios#9": {
+   "A": "errou quais aplicações o FGC cobre",
+   "B": "errou quais aplicações o FGC cobre",
+   "C": "errou quais aplicações o FGC cobre",
+   "D": "errou quais aplicações o FGC cobre"
+  },
+  "banestes-missao5-bancarios#10": {
+   "A": "errou os prazos do cheque",
+   "C": "errou os prazos do cheque",
+   "D": "errou os prazos do cheque",
+   "E": "contou o prazo do marco errado"
+  },
+  "banestes-missao5-bancarios#11": {
+   "A": "contou o prazo do marco errado",
+   "B": "errou os prazos do cheque",
+   "D": "errou os prazos do cheque",
+   "E": "errou os prazos do cheque"
+  },
+  "banestes-missao5-bancarios#12": {
+   "B": "errou as regras do cheque (Lei 7.357)",
+   "C": "errou as regras do cheque (Lei 7.357)",
+   "D": "errou as regras do cheque (Lei 7.357)",
+   "E": "errou as regras do cheque (Lei 7.357)"
+  },
+  "banestes-missao5-bancarios#13": {
+   "A": "errou as regras do cheque (Lei 7.357)",
+   "B": "errou as regras do cheque (Lei 7.357)",
+   "C": "errou as regras do cheque (Lei 7.357)",
+   "D": "errou as regras do cheque (Lei 7.357)"
+  },
+  "banestes-missao5-bancarios#14": {
+   "A": "errou as regras da fiança",
+   "B": "achou permitido o aval parcial",
+   "D": "confundiu garantia pessoal com real"
+  },
+  "banestes-missao5-bancarios#15": {
+   "A": "errou o valor de referência do Coaf",
+   "C": "confundiu comunicação por suspeita e por valor",
+   "E": "errou o destinatário da comunicação (Coaf)"
+  },
+  "banestes-mix-copom-cdc-cartoes#1": {
+   "A": "errou as tarifas do cartão (Res. 3.919)",
+   "B": "confundiu o produto bancário com outro",
+   "C": "confundiu o produto bancário com outro",
+   "D": "confundiu o produto bancário com outro"
+  },
+  "banestes-mix-copom-cdc-cartoes#2": {
+   "A": "trocou o papel do Copom e do CMN",
+   "B": "errou como o Copom vota e divulga",
+   "C": "errou como o Copom vota e divulga",
+   "E": "errou como o Copom vota e divulga"
+  },
+  "banestes-mix-copom-cdc-cartoes#3": {
+   "B": "errou as regras do parcelamento da fatura",
+   "C": "errou as regras do parcelamento da fatura",
+   "E": "errou o prazo do rotativo do cartão"
+  },
+  "banestes-mix-copom-cdc-cartoes#4": {
+   "A": "errou os prazos e o calendário do Copom",
+   "B": "errou os prazos e o calendário do Copom",
+   "C": "errou os prazos e o calendário do Copom",
+   "D": "errou os prazos e o calendário do Copom"
+  },
+  "banestes-mix-copom-cdc-cartoes#5": {
+   "A": "errou o teto da multa de mora",
+   "C": "errou o teto da multa de mora",
+   "D": "errou o teto da multa de mora",
+   "E": "errou o teto da multa de mora"
+  },
+  "banestes-mix-copom-cdc-cartoes#6": {
+   "A": "errou as tarifas do cartão (Res. 3.919)",
+   "B": "errou as tarifas do cartão (Res. 3.919)",
+   "C": "errou as tarifas do cartão (Res. 3.919)",
+   "E": "errou o aviso de aumento de tarifa"
+  },
+  "banestes-mix-copom-cdc-cartoes#7": {
+   "C": "errou as regras do parcelamento da fatura",
+   "E": "errou o prazo do rotativo do cartão"
+  },
+  "banestes-mix-copom-cdc-cartoes#8": {
+   "B": "confundiu ajuste diário com mudança da meta",
+   "C": "inverteu o efeito de comprar e vender títulos",
+   "D": "inverteu o efeito de comprar e vender títulos",
+   "E": "achou que o Tesouro opera a Selic"
+  },
+  "banestes-mix-copom-cdc-cartoes#9": {
+   "A": "errou as regras da fatura do cartão",
+   "D": "errou as regras da fatura do cartão",
+   "E": "errou as regras da fatura do cartão"
+  },
+  "banestes-mix-copom-cdc-cartoes#10": {
+   "A": "errou as tarifas do cartão (Res. 3.919)",
+   "C": "errou as tarifas do cartão (Res. 3.919)",
+   "D": "errou as tarifas do cartão (Res. 3.919)"
+  },
+  "banestes-mix-copom-cdc-cartoes#11": {
+   "A": "errou o teto legal de juros",
+   "B": "errou o teto legal de juros",
+   "D": "errou o teto legal de juros"
+  },
+  "banestes-mix-copom-cdc-cartoes#12": {
+   "A": "errou como o Copom vota e divulga",
+   "B": "errou como o Copom vota e divulga",
+   "C": "errou os prazos e o calendário do Copom",
+   "D": "errou como o Copom vota e divulga"
+  },
+  "banestes-mix-copom-cdc-cartoes#13": {
+   "A": "usou o mesmo prazo para todas as parcelas",
+   "C": "usou o mesmo prazo para todas as parcelas",
+   "D": "errou os direitos na quitação antecipada",
+   "E": "capitalizou em vez de descontar"
+  },
+  "banestes-mix-copom-cdc-cartoes#14": {
+   "A": "errou a natureza e a captação das financeiras",
+   "B": "errou a natureza e a captação das financeiras",
+   "C": "confundiu instituição de pagamento com financeira",
+   "E": "errou a natureza e a captação das financeiras"
+  },
+  "banestes-mix-copom-cdc-cartoes#15": {
+   "D": "confundiu o produto bancário com outro"
+  },
+  "banestes-mix-copom-cdc-cartoes#16": {
+   "A": "errou as regras da fatura do cartão",
+   "B": "errou as regras da fatura do cartão",
+   "C": "errou as regras da fatura do cartão",
+   "D": "errou as regras da fatura do cartão"
+  },
+  "banestes-mix-copom-cdc-cartoes#17": {
+   "A": "errou as regras da alienação fiduciária",
+   "C": "errou as regras da alienação fiduciária",
+   "D": "confundiu garantia pessoal com real",
+   "E": "errou as regras da alienação fiduciária"
+  },
+  "banestes-mix-copom-cdc-cartoes#18": {
+   "A": "errou os prazos e o calendário do Copom",
+   "B": "errou os prazos e o calendário do Copom",
+   "C": "errou os prazos e o calendário do Copom"
+  },
+  "banestes-mix-copom-cdc-cartoes#19": {
+   "A": "errou as regras da fatura do cartão",
+   "C": "errou as regras da fatura do cartão",
+   "D": "errou as regras da fatura do cartão",
+   "E": "errou as regras da fatura do cartão"
+  },
+  "banestes-mix-copom-cdc-cartoes#20": {
+   "A": "errou o aviso de aumento de tarifa",
+   "B": "errou o aviso de aumento de tarifa",
+   "C": "errou o aviso de aumento de tarifa",
+   "E": "errou o aviso de aumento de tarifa"
+  },
+  "banestes-mix-copom-cdc-cartoes#21": {
+   "B": "trocou o papel do Copom e do CMN",
+   "C": "errou os prazos e o calendário do Copom",
+   "D": "errou os prazos e o calendário do Copom",
+   "E": "errou os prazos e o calendário do Copom"
+  },
+  "banestes-mix-copom-cdc-cartoes#22": {
+   "A": "errou as tarifas do cartão (Res. 3.919)",
+   "B": "errou as tarifas do cartão (Res. 3.919)",
+   "D": "errou as tarifas do cartão (Res. 3.919)",
+   "E": "errou as tarifas do cartão (Res. 3.919)"
+  },
+  "banestes-mix-copom-cdc-cartoes#23": {
+   "A": "errou os direitos na quitação antecipada",
+   "B": "errou os direitos na quitação antecipada",
+   "D": "errou os direitos na quitação antecipada",
+   "E": "errou os direitos na quitação antecipada"
+  },
+  "banestes-mix-copom-cdc-cartoes#24": {
+   "B": "errou o preço diferenciado por meio de pagamento",
+   "C": "errou o preço diferenciado por meio de pagamento",
+   "D": "errou o preço diferenciado por meio de pagamento",
+   "E": "errou o preço diferenciado por meio de pagamento"
+  },
+  "banestes-mix-copom-cdc-cartoes#25": {
+   "A": "errou as informações obrigatórias da oferta de crédito",
+   "B": "errou as informações obrigatórias da oferta de crédito",
+   "C": "errou as vedações na oferta de crédito",
+   "D": "errou a validade mínima da oferta de crédito"
+  },
+  "banestes-pacote1-simulado#1": {
+   "B": "trocou o papel do Copom e do CMN",
+   "C": "trocou quem decide e quem opera a Selic",
+   "D": "confundiu a Selic com taxa de CDB",
+   "E": "trocou o papel do Copom e do CMN"
+  },
+  "banestes-pacote1-simulado#3": {
+   "A": "trocou o papel do Copom e do CMN",
+   "B": "confundiu ajuste diário com mudança da meta",
+   "C": "achou que o Tesouro opera a Selic",
+   "E": "inverteu o efeito de comprar e vender títulos"
+  },
+  "banestes-pacote1-simulado#9": {
+   "A": "trocou as duas regras da poupança",
+   "B": "errou o cálculo do rendimento da poupança",
+   "E": "trocou taxa ao mês por ao ano"
+  },
+  "banestes-pacote1-simulado#11": {
+   "A": "achou que fintech de crédito não é IF",
+   "B": "errou as regras de SCD ou SEP",
+   "C": "errou as regras de SCD ou SEP",
+   "D": "errou as regras de SCD ou SEP"
+  },
+  "banestes-pacote1-simulado#12": {
+   "B": "achou que fintech de crédito não é IF",
+   "C": "errou as regras de SCD ou SEP",
+   "D": "errou as regras de SCD ou SEP",
+   "E": "errou as regras de SCD ou SEP"
+  },
+  "banestes-pacote1-simulado#16": {
+   "A": "confundiu ajuste diário com mudança da meta",
+   "B": "inverteu o efeito de comprar e vender títulos",
+   "C": "inverteu o efeito de comprar e vender títulos",
+   "E": "inverteu o efeito de comprar e vender títulos"
+  },
+  "banestes-prova1#31": {
+   "A": "errou a definição de instituição financeira",
+   "C": "errou a definição de instituição financeira",
+   "D": "errou a definição de instituição financeira",
+   "E": "errou a definição de instituição financeira"
+  },
+  "banestes-prova1#32": {
+   "A": "trocou quem preside o CMN",
+   "B": "pôs membro estranho na composição do CMN",
+   "C": "pôs membro estranho na composição do CMN",
+   "D": "pôs membro estranho na composição do CMN"
+  },
+  "banestes-prova1#33": {
+   "A": "errou o que é valor mobiliário",
+   "B": "errou o que é valor mobiliário",
+   "C": "errou o que é valor mobiliário",
+   "D": "errou o que é valor mobiliário"
+  },
+  "banestes-prova1#34": {
+   "A": "confundiu as atribuições dos órgãos do SFN",
+   "B": "confundiu as atribuições dos órgãos do SFN",
+   "C": "confundiu as atribuições dos órgãos do SFN",
+   "E": "confundiu as atribuições dos órgãos do SFN"
+  },
+  "banestes-prova1#35": {
+   "A": "errou quais aplicações o FGC cobre",
+   "B": "errou quais aplicações o FGC cobre",
+   "C": "errou quais aplicações o FGC cobre",
+   "E": "errou quais aplicações o FGC cobre"
+  },
+  "banestes-prova1#36": {
+   "C": "errou o limite de garantia do FGC",
+   "D": "errou o limite de garantia do FGC",
+   "E": "errou o limite de garantia do FGC"
+  },
+  "banestes-prova1#37": {
+   "A": "errou quem é pessoa exposta politicamente",
+   "B": "errou quem é pessoa exposta politicamente",
+   "C": "errou quem é pessoa exposta politicamente",
+   "D": "errou quem é pessoa exposta politicamente"
+  },
+  "banestes-prova1#38": {
+   "A": "errou as sanções da Lei de Lavagem",
+   "B": "errou as sanções da Lei de Lavagem",
+   "C": "errou as sanções da Lei de Lavagem",
+   "D": "errou as sanções da Lei de Lavagem"
+  },
+  "banestes-prova1#39": {
+   "A": "achou que o cliente é avisado do Coaf",
+   "C": "achou que o cliente é avisado do Coaf",
+   "E": "confundiu comunicação por suspeita e por valor"
+  },
+  "banestes-prova1#40": {
+   "A": "achou permitido o aval parcial",
+   "B": "errou as regras da alienação fiduciária",
+   "C": "errou as regras da fiança",
+   "D": "errou a eficácia da cessão perante o devedor"
+  },
+  "banestes-prova1#41": {
+   "A": "errou a eficácia da cessão perante o devedor",
+   "B": "errou a eficácia da cessão perante o devedor",
+   "C": "errou a eficácia da cessão perante o devedor",
+   "D": "errou a eficácia da cessão perante o devedor"
+  },
+  "banestes-prova1#42": {
+   "B": "errou as finalidades do crédito rural",
+   "C": "errou as finalidades do crédito rural",
+   "D": "errou as finalidades do crédito rural",
+   "E": "errou as finalidades do crédito rural"
+  },
+  "banestes-prova1#43": {
+   "A": "errou o que a instituição de pagamento faz",
+   "B": "confundiu instituição de pagamento com financeira",
+   "C": "errou o que a instituição de pagamento faz",
+   "D": "errou o que a instituição de pagamento faz"
+  },
+  "banestes-prova1#44": {
+   "B": "inventou exceção ao sigilo bancário",
+   "C": "inventou exceção ao sigilo bancário",
+   "D": "errou o consentimento que afasta o sigilo",
+   "E": "inventou exceção ao sigilo bancário"
+  },
+  "banestes-prova1#45": {
+   "A": "errou as regras do Pix",
+   "B": "errou as regras do Pix",
+   "D": "errou as regras do Pix",
+   "E": "errou as regras do Pix"
+  }
+ }
+}

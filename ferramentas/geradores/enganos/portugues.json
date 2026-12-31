@@ -1,0 +1,113 @@
+{
+ "materia": "Português",
+ "regra": "Só letras erradas; rótulo de até 8 palavras; o mesmo engano sempre com o mesmo texto (o app compara sem acento, caixa e pontuação). Letra errada sem engano claro fica de fora. Base: os comentarios de cada alternativa.",
+ "vocabulario": {
+  "Coesão e conectores": [
+   "errou a relação de sentido do conectivo",
+   "errou o referente do pronome",
+   "inverteu causa e consequência"
+  ],
+  "Conectivos": [
+   "errou a relação de sentido do conectivo",
+   "errou o modo verbal exigido pelo conectivo",
+   "inverteu causa e consequência"
+  ],
+  "Interpretação de texto": [
+   "escolheu o que contradiz o texto",
+   "extrapolou o que o texto diz"
+  ],
+  "Ortografia (Acordo Ortográfico)": [
+   "acentuou ditongo aberto de paroxítona",
+   "errou a regra do trema",
+   "errou o hífen com prefixo",
+   "manteve o circunflexo abolido (voo, leem)"
+  ],
+  "Sentido das palavras": [
+   "confundiu o sentido da palavra no contexto"
+  ]
+ },
+ "questoes": {
+  "banestes-pacote1-simulado#5": {
+   "B": "errou a relação de sentido do conectivo",
+   "C": "inverteu causa e consequência",
+   "D": "errou a relação de sentido do conectivo",
+   "E": "errou a relação de sentido do conectivo"
+  },
+  "banestes-pacote1-simulado#8": {
+   "A": "errou a relação de sentido do conectivo",
+   "B": "errou a relação de sentido do conectivo",
+   "C": "errou a relação de sentido do conectivo",
+   "D": "errou a relação de sentido do conectivo"
+  },
+  "banestes-pacote1-simulado#14": {
+   "A": "errou o modo verbal exigido pelo conectivo",
+   "B": "errou a relação de sentido do conectivo",
+   "C": "errou a relação de sentido do conectivo",
+   "D": "errou a relação de sentido do conectivo"
+  },
+  "banestes-pacote1-simulado#15": {
+   "B": "errou a relação de sentido do conectivo",
+   "C": "errou o modo verbal exigido pelo conectivo",
+   "D": "errou a relação de sentido do conectivo",
+   "E": "errou a relação de sentido do conectivo"
+  },
+  "banestes-prova1#1": {
+   "A": "escolheu o que contradiz o texto",
+   "B": "escolheu o que contradiz o texto",
+   "C": "escolheu o que contradiz o texto",
+   "D": "escolheu o que contradiz o texto"
+  },
+  "banestes-prova1#2": {
+   "A": "extrapolou o que o texto diz",
+   "B": "escolheu o que contradiz o texto",
+   "C": "extrapolou o que o texto diz",
+   "E": "extrapolou o que o texto diz"
+  },
+  "banestes-prova1#3": {
+   "A": "confundiu o sentido da palavra no contexto",
+   "B": "confundiu o sentido da palavra no contexto",
+   "E": "confundiu o sentido da palavra no contexto"
+  },
+  "banestes-prova1#4": {
+   "A": "errou a relação de sentido do conectivo",
+   "B": "errou a relação de sentido do conectivo",
+   "D": "errou a relação de sentido do conectivo",
+   "E": "errou a relação de sentido do conectivo"
+  },
+  "banestes-prova1#5": {
+   "B": "errou o referente do pronome",
+   "C": "errou o referente do pronome",
+   "D": "errou o referente do pronome",
+   "E": "errou o referente do pronome"
+  },
+  "banestes-prova1#6": {
+   "A": "errou a relação de sentido do conectivo",
+   "C": "errou a relação de sentido do conectivo",
+   "D": "inverteu causa e consequência",
+   "E": "errou a relação de sentido do conectivo"
+  },
+  "banestes-prova1#7": {
+   "B": "manteve o circunflexo abolido (voo, leem)",
+   "C": "acentuou ditongo aberto de paroxítona",
+   "D": "acentuou ditongo aberto de paroxítona",
+   "E": "manteve o circunflexo abolido (voo, leem)"
+  },
+  "banestes-prova1#8": {
+   "A": "errou o hífen com prefixo",
+   "B": "errou o hífen com prefixo",
+   "E": "errou o hífen com prefixo"
+  },
+  "banestes-prova1#9": {
+   "A": "errou a regra do trema",
+   "B": "errou a regra do trema",
+   "C": "errou a regra do trema",
+   "E": "errou a regra do trema"
+  },
+  "banestes-prova1#10": {
+   "A": "acentuou ditongo aberto de paroxítona",
+   "B": "manteve o circunflexo abolido (voo, leem)",
+   "D": "acentuou ditongo aberto de paroxítona",
+   "E": "manteve o circunflexo abolido (voo, leem)"
+  }
+ }
+}

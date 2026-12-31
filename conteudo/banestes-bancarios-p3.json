@@ -20,6 +20,12 @@
     "D": "Acima do limite: a norma fixa no máximo 8% ao mês.",
     "E": "É 8% ao MÊS, não ao ano."
    },
+   "enganos": {
+    "A": "errou o teto legal de juros",
+    "B": "errou o teto legal de juros",
+    "D": "errou o teto legal de juros",
+    "E": "trocou taxa ao mês por ao ano"
+   },
    "topico": "Crédito: cheque especial e cartão",
    "conceito": "Cheque especial: crédito rotativo ligado à conta corrente, com juros de no máximo 8% ao mês.",
    "explicar": "Explique as regras do cheque especial e do rotativo do cartão que protegem o cliente: o que é limitado e por quanto tempo o rotativo pode durar?",
@@ -41,6 +47,10 @@
     "C": "Não é a definição do art. 1º.",
     "D": "Isso descreve consignado, não cheque especial.",
     "E": "Não é a definição do art. 1º."
+   },
+   "enganos": {
+    "B": "confundiu o produto bancário com outro",
+    "D": "confundiu o produto bancário com outro"
    },
    "topico": "Crédito: cheque especial e cartão",
    "conceito": "Cheque especial = limite de crédito rotativo na conta corrente.",
@@ -64,6 +74,11 @@
     "C": "Depois do prazo, a norma permite parcelamento em condições mais vantajosas (art. 2º).",
     "D": "Não há essa previsão."
    },
+   "enganos": {
+    "A": "errou o prazo do rotativo do cartão",
+    "B": "errou o prazo do rotativo do cartão",
+    "C": "errou as regras do parcelamento da fatura"
+   },
    "topico": "Crédito: cheque especial e cartão",
    "conceito": "Rotativo do cartão: no máximo até a próxima fatura; depois, só parcelamento em condições mais vantajosas.",
    "explicar": "Explique as regras do cheque especial e do rotativo do cartão que protegem o cliente: o que é limitado e por quanto tempo o rotativo pode durar?",
@@ -85,6 +100,11 @@
     "C": "Não há essa previsão.",
     "D": "As condições têm de ser MAIS vantajosas que as do rotativo.",
     "E": "A norma prevê o parcelamento."
+   },
+   "enganos": {
+    "A": "errou o prazo do rotativo do cartão",
+    "D": "errou as regras do parcelamento da fatura",
+    "E": "errou as regras do parcelamento da fatura"
    },
    "topico": "Crédito: cheque especial e cartão",
    "conceito": "Depois do rotativo, só parcelado e mais barato.",
@@ -108,6 +128,11 @@
     "C": "Não há exceção para feriados: \"todos os dias no ano\".",
     "E": "Não há essa condição na definição."
    },
+   "enganos": {
+    "A": "errou as regras do Pix",
+    "B": "errou as regras do Pix",
+    "C": "errou as regras do Pix"
+   },
    "topico": "Meios de pagamento: Pix",
    "conceito": "Pix: tempo real, 24 horas por dia, todos os dias do ano.",
    "explicar": "O que torna o Pix um \"pagamento instantâneo\"? Explique com as palavras do regulamento.",
@@ -129,6 +154,11 @@
     "C": "Essa regra vale quando a meta Selic é igual ou inferior a 8,5% ao ano.",
     "D": "Não há essa regra na lei.",
     "E": "8,5% é o gatilho da meta Selic, não a remuneração."
+   },
+   "enganos": {
+    "B": "trocou taxa ao mês por ao ano",
+    "C": "trocou as duas regras da poupança",
+    "E": "errou o cálculo do rendimento da poupança"
    },
    "topico": "Poupança",
    "conceito": "Poupança (parte adicional): Selic acima de 8,5% a.a. → 0,5% ao mês; Selic até 8,5% → 70% da Selic.",
@@ -152,6 +182,11 @@
     "C": "São 70%, mensalizados.",
     "D": "A referência é a meta Selic, não a inflação."
    },
+   "enganos": {
+    "A": "trocou as duas regras da poupança",
+    "B": "errou o cálculo do rendimento da poupança",
+    "C": "errou o cálculo do rendimento da poupança"
+   },
    "topico": "Poupança",
    "conceito": "Selic baixa (até 8,5% a.a.): a poupança paga 70% dela (mais a remuneração básica).",
    "explicar": "Como a poupança rende: qual parte depende da meta Selic, qual é a regra quando a Selic está acima e abaixo de 8,5% ao ano, e sobre qual saldo se calcula?",
@@ -173,6 +208,12 @@
     "C": "É sobre o menor saldo, e o crédito é mensal.",
     "D": "O período conta da data de aniversário da conta.",
     "E": "O crédito é mensal, no aniversário."
+   },
+   "enganos": {
+    "A": "errou o cálculo do rendimento da poupança",
+    "C": "errou o cálculo do rendimento da poupança",
+    "D": "errou o cálculo do rendimento da poupança",
+    "E": "errou o cálculo do rendimento da poupança"
    },
    "topico": "Poupança",
    "conceito": "Sacou antes do aniversário? Perde o rendimento daquele dinheiro no período (conta o menor saldo).",
@@ -196,6 +237,12 @@
     "D": "Não há essa condição.",
     "E": "As duas estão no art. 3º (incisos II e IV)."
    },
+   "enganos": {
+    "A": "errou o imposto de renda do investimento",
+    "B": "errou o imposto de renda do investimento",
+    "D": "errou o imposto de renda do investimento",
+    "E": "errou o imposto de renda do investimento"
+   },
    "topico": "Investimentos: LCI, LCA e ações",
    "conceito": "LCI e LCA: isentas de IR para pessoa física; e são cobertas pelo FGC (Res. CMN 4.222).",
    "explicar": "Por que LCI e LCA atraem a pessoa física? E qual a diferença entre ação ordinária e preferencial?",
@@ -217,6 +264,11 @@
     "B": "Essas não são as espécies do art. 15.",
     "C": "Falta a de fruição.",
     "E": "Não são as espécies do art. 15."
+   },
+   "enganos": {
+    "A": "confundiu o produto bancário com outro",
+    "B": "errou as regras das ações (Lei 6.404)",
+    "C": "errou as regras das ações (Lei 6.404)"
    },
    "topico": "Investimentos: LCI, LCA e ações",
    "conceito": "Espécies de ação: ordinária (voto), preferencial (vantagem, pode não ter voto) e de fruição.",
@@ -240,6 +292,12 @@
     "C": "O limite é 50%.",
     "E": "O limite é 50% do total."
    },
+   "enganos": {
+    "A": "errou as regras das ações (Lei 6.404)",
+    "B": "errou as regras das ações (Lei 6.404)",
+    "C": "errou as regras das ações (Lei 6.404)",
+    "E": "errou as regras das ações (Lei 6.404)"
+   },
    "topico": "Investimentos: LCI, LCA e ações",
    "conceito": "Preferenciais sem voto: no máximo 50% do total (era 2/3 antes de 2001).",
    "explicar": "Por que LCI e LCA atraem a pessoa física? E qual a diferença entre ação ordinária e preferencial?",
@@ -261,6 +319,12 @@
     "C": "Há limite: 12%.",
     "D": "A lei condiciona ao recolhimento também para o regime geral (ou próprio).",
     "E": "A lei permite a dedução, com limite."
+   },
+   "enganos": {
+    "A": "errou o imposto de renda do investimento",
+    "C": "errou o imposto de renda do investimento",
+    "D": "errou o imposto de renda do investimento",
+    "E": "errou o imposto de renda do investimento"
    },
    "topico": "Previdência: dedução e tabela regressiva",
    "conceito": "Dedução de contribuições à previdência privada: até 12% da renda tributável, e só para quem também contribui para o regime geral ou o próprio.",
@@ -284,6 +348,12 @@
     "D": "22,5% não é faixa da tabela da Lei 11.053.",
     "E": "35% é para até 2 anos: o mais caro."
    },
+   "enganos": {
+    "B": "errou o imposto de renda do investimento",
+    "C": "errou o imposto de renda do investimento",
+    "D": "errou o imposto de renda do investimento",
+    "E": "errou o imposto de renda do investimento"
+   },
    "topico": "Previdência: dedução e tabela regressiva",
    "conceito": "Tabela regressiva: começa em 35% e cai 5 pontos a cada 2 anos, até 10% depois de 10 anos.",
    "explicar": "Explique para um cliente a dedução de até 12% das contribuições à previdência privada e como a tabela regressiva premia quem deixa o dinheiro mais tempo.",
@@ -306,6 +376,12 @@
     "C": "De 4 a 6 anos.",
     "D": "Até 2 anos; 3 anos já passou dessa faixa."
    },
+   "enganos": {
+    "A": "errou o imposto de renda do investimento",
+    "B": "errou o imposto de renda do investimento",
+    "C": "errou o imposto de renda do investimento",
+    "D": "errou o imposto de renda do investimento"
+   },
    "topico": "Previdência: dedução e tabela regressiva",
    "conceito": "Faixas de 2 em 2 anos: 35, 30, 25, 20, 15, 10.",
    "explicar": "Explique para um cliente a dedução de até 12% das contribuições à previdência privada e como a tabela regressiva premia quem deixa o dinheiro mais tempo.",
@@ -327,6 +403,11 @@
     "B": "A lei fixou um teto supletivo.",
     "D": "O teto é o valor original da dívida (100%).",
     "E": "Não há essa previsão."
+   },
+   "enganos": {
+    "A": "errou o teto legal de juros",
+    "B": "errou o teto legal de juros",
+    "D": "errou o teto legal de juros"
    },
    "topico": "Crédito: cheque especial e cartão",
    "conceito": "Cartão: juros e encargos do rotativo/parcelado limitados ao valor original da dívida (não dobra mais).",

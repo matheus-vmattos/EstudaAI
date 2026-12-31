@@ -20,6 +20,12 @@
     "D": "Contradiz: \"a tecnologia, sozinha, não protege ninguém\".",
     "E": "Certa: \"trouxe conforto, mas também um desafio […] a confiança\"; o cliente deve desconfiar e conferir."
    },
+   "enganos": {
+    "A": "escolheu o que contradiz o texto",
+    "B": "escolheu o que contradiz o texto",
+    "C": "escolheu o que contradiz o texto",
+    "D": "escolheu o que contradiz o texto"
+   },
    "topico": "Interpretação de texto",
    "habilidade": "interpretar texto",
    "materia": "Português"
@@ -41,6 +47,12 @@
     "C": "O texto não relaciona educação financeira a vendas.",
     "D": "Certa: \"um cliente bem informado é a primeira barreira contra a fraude\".",
     "E": "O texto não diz que ela substitui a tecnologia; diz que a tecnologia sozinha não basta."
+   },
+   "enganos": {
+    "A": "extrapolou o que o texto diz",
+    "B": "escolheu o que contradiz o texto",
+    "C": "extrapolou o que o texto diz",
+    "E": "extrapolou o que o texto diz"
    },
    "topico": "Interpretação de texto",
    "habilidade": "interpretar texto",
@@ -64,6 +76,11 @@
     "D": "Certa: vencer um desafio = superá-lo.",
     "E": "Identificar é perceber, não superar."
    },
+   "enganos": {
+    "A": "confundiu o sentido da palavra no contexto",
+    "B": "confundiu o sentido da palavra no contexto",
+    "E": "confundiu o sentido da palavra no contexto"
+   },
    "topico": "Sentido das palavras",
    "habilidade": "interpretar texto",
    "materia": "Português"
@@ -85,6 +102,12 @@
     "C": "Certa: \"por isso\" retoma a ação dos golpistas e tira dela uma conclusão.",
     "D": "Finalidade seria \"para que\", \"a fim de que\".",
     "E": "Concessão seria \"embora\", \"ainda que\"."
+   },
+   "enganos": {
+    "A": "errou a relação de sentido do conectivo",
+    "B": "errou a relação de sentido do conectivo",
+    "D": "errou a relação de sentido do conectivo",
+    "E": "errou a relação de sentido do conectivo"
    },
    "topico": "Coesão e conectores",
    "habilidade": "interpretar texto",
@@ -108,6 +131,12 @@
     "D": "A fraude não é lugar de atendimento.",
     "E": "\"Onde\" retoma lugar; o cliente não é lugar."
    },
+   "enganos": {
+    "B": "errou o referente do pronome",
+    "C": "errou o referente do pronome",
+    "D": "errou o referente do pronome",
+    "E": "errou o referente do pronome"
+   },
    "topico": "Coesão e conectores",
    "habilidade": "interpretar texto",
    "materia": "Português"
@@ -129,6 +158,12 @@
     "C": "\"Caso\" é condicional.",
     "D": "\"Portanto\" é conclusivo; inverteria a relação.",
     "E": "\"Contudo\" é adversativo."
+   },
+   "enganos": {
+    "A": "errou a relação de sentido do conectivo",
+    "C": "errou a relação de sentido do conectivo",
+    "D": "inverteu causa e consequência",
+    "E": "errou a relação de sentido do conectivo"
    },
    "topico": "Coesão e conectores",
    "habilidade": "interpretar texto",
@@ -152,6 +187,12 @@
     "D": "Pela Base IX, 3, perdeu o acento: assembleia.",
     "E": "Pela Base IX, 7, perdeu o circunflexo: leem."
    },
+   "enganos": {
+    "B": "manteve o circunflexo abolido (voo, leem)",
+    "C": "acentuou ditongo aberto de paroxítona",
+    "D": "acentuou ditongo aberto de paroxítona",
+    "E": "manteve o circunflexo abolido (voo, leem)"
+   },
    "topico": "Ortografia (Acordo Ortográfico)",
    "habilidade": "lembrar conceito",
    "materia": "Português"
@@ -173,6 +214,11 @@
     "C": "As três estão erradas: antirreligioso, micro-ondas, autoestrada.",
     "D": "Certa: prefixo em vogal + \"r\" dobra o r; mesma vogal leva hífen; vogais diferentes juntam (Base XVI).",
     "E": "Antes de \"r\", o prefixo em vogal junta e DOBRA a consoante: antirreligioso."
+   },
+   "enganos": {
+    "A": "errou o hífen com prefixo",
+    "B": "errou o hífen com prefixo",
+    "E": "errou o hífen com prefixo"
    },
    "topico": "Ortografia (Acordo Ortográfico)",
    "habilidade": "lembrar conceito",
@@ -196,6 +242,12 @@
     "D": "Certa: Base XIV e sua observação.",
     "E": "Mesmo com o \"u\" pronunciado, o trema caiu: tranquilo."
    },
+   "enganos": {
+    "A": "errou a regra do trema",
+    "B": "errou a regra do trema",
+    "C": "errou a regra do trema",
+    "E": "errou a regra do trema"
+   },
    "topico": "Ortografia (Acordo Ortográfico)",
    "habilidade": "lembrar conceito",
    "materia": "Português"
@@ -218,6 +270,12 @@
     "D": "Assembléia perdeu o acento: assembleia.",
     "E": "Lêem perdeu o circunflexo: leem."
    },
+   "enganos": {
+    "A": "acentuou ditongo aberto de paroxítona",
+    "B": "manteve o circunflexo abolido (voo, leem)",
+    "D": "acentuou ditongo aberto de paroxítona",
+    "E": "manteve o circunflexo abolido (voo, leem)"
+   },
    "topico": "Ortografia (Acordo Ortográfico)",
    "habilidade": "lembrar conceito",
    "materia": "Português"
@@ -239,6 +297,10 @@
     "C": "Os 20% de desconto incidem sobre um valor maior; não se anulam.",
     "D": "O resultado é menor que o inicial.",
     "E": "O sinal está trocado: 0,96 é 4% a MENOS."
+   },
+   "enganos": {
+    "C": "achou que aumento e desconto iguais se anulam",
+    "E": "trocou o sinal do resultado"
    },
    "topico": "Porcentagem",
    "habilidade": "aplicar regra",
@@ -263,6 +325,10 @@
     "D": "É a metade do total, não a parte proporcional a 4.",
     "E": "Seria 2/3 do total."
    },
+   "enganos": {
+    "A": "respondeu outra grandeza, não a pedida",
+    "D": "dividiu ao meio, sem a proporção"
+   },
    "topico": "Razão e proporção",
    "habilidade": "aplicar regra",
    "materia": "Matemática e Raciocínio Lógico"
@@ -285,6 +351,9 @@
     "D": "Não fecha: 2.700 × 1/2 = 1.350.",
     "E": "Tirou 1/3 da dívida inteira, e não do que restava."
    },
+   "enganos": {
+    "E": "aplicou a fração ao todo, não ao resto"
+   },
    "topico": "Problemas com frações",
    "habilidade": "aplicar regra",
    "materia": "Matemática e Raciocínio Lógico"
@@ -306,6 +375,12 @@
     "C": "Esqueceu de reduzir pelas horas (de 8 para 6).",
     "D": "Esqueceu de reduzir pelos atendentes (de 6 para 4).",
     "E": "Só aplicou os dias; menos atendentes e menos horas atendem MENOS."
+   },
+   "enganos": {
+    "A": "esqueceu uma das grandezas da composta",
+    "C": "esqueceu uma das grandezas da composta",
+    "D": "esqueceu uma das grandezas da composta",
+    "E": "esqueceu uma das grandezas da composta"
    },
    "topico": "Regra de três composta",
    "habilidade": "aplicar regra",
@@ -330,6 +405,11 @@
     "D": "Certa: basta um que não tenha lido para negar o \"todos\".",
     "E": "Muda o sentido; não é negação."
    },
+   "enganos": {
+    "A": "errou a negação de \"todo\"",
+    "B": "errou a negação de \"todo\"",
+    "C": "errou a negação de \"todo\""
+   },
    "topico": "Negação e quantificadores",
    "habilidade": "identificar exceção ou pegadinha",
    "materia": "Matemática e Raciocínio Lógico",
@@ -352,6 +432,11 @@
     "C": "Com \"não q\", conclui-se \"não p\" (modus tollens).",
     "D": "Se fosse aprovado, o produto teria sido enviado: contradiz a 2ª premissa.",
     "E": "Contradiz a 1ª premissa."
+   },
+   "enganos": {
+    "C": "não viu o modus tollens",
+    "D": "concluiu o que contradiz as premissas",
+    "E": "concluiu o que contradiz as premissas"
    },
    "topico": "Argumentos válidos",
    "habilidade": "aplicar regra",
@@ -376,6 +461,9 @@
     "D": "Seria 5!, sem relação com a escolha.",
     "E": "É o arranjo 7 × 6 × 5: contaria a ordem, que aqui não importa."
    },
+   "enganos": {
+    "E": "usou arranjo onde a ordem não importa"
+   },
    "topico": "Contagem",
    "habilidade": "aplicar regra",
    "materia": "Matemática e Raciocínio Lógico",
@@ -399,6 +487,9 @@
     "D": "Certa: cada termo é o anterior × 2 + 1 (63 × 2 + 1 = 127).",
     "E": "Dobrou e somou 2."
    },
+   "enganos": {
+    "A": "repetiu a última diferença"
+   },
    "topico": "Sequências",
    "habilidade": "aplicar regra",
    "materia": "Matemática e Raciocínio Lógico"
@@ -420,6 +511,12 @@
     "C": "Não é múltiplo de 18.",
     "D": "Certa: MMC(12, 18, 30) = 2² × 3² × 5 = 180.",
     "E": "É múltiplo comum, mas não o MENOR."
+   },
+   "enganos": {
+    "A": "deixou um dos números de fora",
+    "B": "deixou um dos números de fora",
+    "C": "pegou múltiplo de só um dos números",
+    "E": "achou múltiplo comum, mas não o menor"
    },
    "topico": "MDC e MMC",
    "habilidade": "aplicar regra",
@@ -443,6 +540,12 @@
     "C": "É a parte dos que têm cartão, não do total.",
     "D": "É a parte que tem cartão.",
     "E": "Somou as porcentagens."
+   },
+   "enganos": {
+    "B": "não fez porcentagem de porcentagem",
+    "C": "usou a base errada da porcentagem",
+    "D": "respondeu outra grandeza, não a pedida",
+    "E": "não fez porcentagem de porcentagem"
    },
    "topico": "Porcentagem",
    "habilidade": "aplicar regra",
@@ -689,6 +792,12 @@
     "D": "Manter conta não é atividade de intermediação financeira.",
     "E": "O art. 17 fala em atividade principal OU acessória, de forma ampla."
    },
+   "enganos": {
+    "A": "errou a definição de instituição financeira",
+    "C": "errou a definição de instituição financeira",
+    "D": "errou a definição de instituição financeira",
+    "E": "errou a definição de instituição financeira"
+   },
    "topico": "Sistema Financeiro Nacional",
    "habilidade": "lembrar conceito",
    "materia": "Conhecimentos Bancários"
@@ -710,6 +819,12 @@
     "C": "BNDES e Banco do Brasil não integram o CMN.",
     "D": "A CVM não integra o CMN.",
     "E": "Certa: art. 8º (redação da Lei 14.600/2023)."
+   },
+   "enganos": {
+    "A": "trocou quem preside o CMN",
+    "B": "pôs membro estranho na composição do CMN",
+    "C": "pôs membro estranho na composição do CMN",
+    "D": "pôs membro estranho na composição do CMN"
    },
    "topico": "Sistema Financeiro Nacional",
    "habilidade": "lembrar conceito",
@@ -733,6 +848,12 @@
     "D": "São valores mobiliários (art. 2º, I).",
     "E": "Certa: art. 2º, § 1º, I (excluídos do regime)."
    },
+   "enganos": {
+    "A": "errou o que é valor mobiliário",
+    "B": "errou o que é valor mobiliário",
+    "C": "errou o que é valor mobiliário",
+    "D": "errou o que é valor mobiliário"
+   },
    "topico": "Mercado de capitais",
    "habilidade": "identificar exceção ou pegadinha",
    "materia": "Conhecimentos Bancários"
@@ -754,6 +875,12 @@
     "C": "Não está no art. 1º; emitir moeda é com o BCB (Lei 4.595, art. 10).",
     "D": "Certa: art. 1º, VII.",
     "E": "Não está no art. 1º da Lei 6.385."
+   },
+   "enganos": {
+    "A": "confundiu as atribuições dos órgãos do SFN",
+    "B": "confundiu as atribuições dos órgãos do SFN",
+    "C": "confundiu as atribuições dos órgãos do SFN",
+    "E": "confundiu as atribuições dos órgãos do SFN"
    },
    "topico": "Mercado de capitais",
    "habilidade": "lembrar conceito",
@@ -777,6 +904,12 @@
     "D": "Certa: § 2º do art. 2º exclui as cotas de fundos de investimento.",
     "E": "Coberta (art. 2º, VIII)."
    },
+   "enganos": {
+    "A": "errou quais aplicações o FGC cobre",
+    "B": "errou quais aplicações o FGC cobre",
+    "C": "errou quais aplicações o FGC cobre",
+    "E": "errou quais aplicações o FGC cobre"
+   },
    "topico": "Fundo Garantidor de Créditos",
    "habilidade": "identificar exceção ou pegadinha",
    "materia": "Conhecimentos Bancários"
@@ -798,6 +931,11 @@
     "C": "É o saldo dividido por 3, sem aplicar o limite.",
     "D": "É o limite inteiro; na conta conjunta ele é dividido entre os titulares.",
     "E": "O FGC não garante o saldo inteiro: há limite."
+   },
+   "enganos": {
+    "C": "errou o limite de garantia do FGC",
+    "D": "errou o limite de garantia do FGC",
+    "E": "errou o limite de garantia do FGC"
    },
    "topico": "Fundo Garantidor de Créditos",
    "habilidade": "aplicar regra",
@@ -821,6 +959,12 @@
     "D": "Não está no rol do art. 27.",
     "E": "Certa: art. 27, § 1º, VIII."
    },
+   "enganos": {
+    "A": "errou quem é pessoa exposta politicamente",
+    "B": "errou quem é pessoa exposta politicamente",
+    "C": "errou quem é pessoa exposta politicamente",
+    "D": "errou quem é pessoa exposta politicamente"
+   },
    "topico": "Prevenção à lavagem de dinheiro",
    "habilidade": "identificar exceção ou pegadinha",
    "materia": "Conhecimentos Bancários"
@@ -842,6 +986,12 @@
     "C": "Não há essa sanção no art. 12.",
     "D": "A multa tem limites (art. 12, II).",
     "E": "Certa: art. 12, I a IV."
+   },
+   "enganos": {
+    "A": "errou as sanções da Lei de Lavagem",
+    "B": "errou as sanções da Lei de Lavagem",
+    "C": "errou as sanções da Lei de Lavagem",
+    "D": "errou as sanções da Lei de Lavagem"
    },
    "topico": "Prevenção à lavagem de dinheiro",
    "habilidade": "lembrar conceito",
@@ -865,6 +1015,11 @@
     "D": "Certa: art. 11, II.",
     "E": "A comunicação por suspeita não depende de valor mínimo."
    },
+   "enganos": {
+    "A": "achou que o cliente é avisado do Coaf",
+    "C": "achou que o cliente é avisado do Coaf",
+    "E": "confundiu comunicação por suspeita e por valor"
+   },
    "topico": "Prevenção à lavagem de dinheiro",
    "habilidade": "lembrar conceito",
    "materia": "Conhecimentos Bancários"
@@ -886,6 +1041,12 @@
     "C": "Pode ser inferior (art. 823).",
     "D": "Sem notificação, não tem eficácia em relação ao devedor (art. 290).",
     "E": "Certa: art. 823."
+   },
+   "enganos": {
+    "A": "achou permitido o aval parcial",
+    "B": "errou as regras da alienação fiduciária",
+    "C": "errou as regras da fiança",
+    "D": "errou a eficácia da cessão perante o devedor"
    },
    "topico": "Garantias",
    "habilidade": "identificar exceção ou pegadinha",
@@ -909,6 +1070,12 @@
     "D": "A liberação decorre da lei, sem juiz.",
     "E": "Certa: art. 292."
    },
+   "enganos": {
+    "A": "errou a eficácia da cessão perante o devedor",
+    "B": "errou a eficácia da cessão perante o devedor",
+    "C": "errou a eficácia da cessão perante o devedor",
+    "D": "errou a eficácia da cessão perante o devedor"
+   },
    "topico": "Garantias",
    "habilidade": "aplicar regra",
    "materia": "Conhecimentos Bancários"
@@ -930,6 +1097,12 @@
     "C": "Empresas urbanas não são objeto do crédito rural.",
     "D": "Faltam custeio e industrialização.",
     "E": "Consumo pessoal, exportação e seguro não estão no art. 9º."
+   },
+   "enganos": {
+    "B": "errou as finalidades do crédito rural",
+    "C": "errou as finalidades do crédito rural",
+    "D": "errou as finalidades do crédito rural",
+    "E": "errou as finalidades do crédito rural"
    },
    "topico": "Produtos bancários",
    "habilidade": "lembrar conceito",
@@ -953,6 +1126,12 @@
     "D": "Por definição, aderem a um ou mais arranjos (art. 6º, III).",
     "E": "Certa: art. 6º, § 2º."
    },
+   "enganos": {
+    "A": "errou o que a instituição de pagamento faz",
+    "B": "confundiu instituição de pagamento com financeira",
+    "C": "errou o que a instituição de pagamento faz",
+    "D": "errou o que a instituição de pagamento faz"
+   },
    "topico": "Instituições de pagamento",
    "habilidade": "lembrar conceito",
    "materia": "Conhecimentos Bancários"
@@ -974,6 +1153,12 @@
     "C": "Não é hipótese do § 3º.",
     "D": "O consentimento tem de ser EXPRESSO.",
     "E": "Não é hipótese do § 3º."
+   },
+   "enganos": {
+    "B": "inventou exceção ao sigilo bancário",
+    "C": "inventou exceção ao sigilo bancário",
+    "D": "errou o consentimento que afasta o sigilo",
+    "E": "inventou exceção ao sigilo bancário"
    },
    "topico": "Sigilo bancário",
    "habilidade": "identificar exceção ou pegadinha",
@@ -997,6 +1182,12 @@
     "D": "O art. 87-D não faz essa distinção.",
     "E": "O regulamento admite tarifas, com regras de quem paga."
    },
+   "enganos": {
+    "A": "errou as regras do Pix",
+    "B": "errou as regras do Pix",
+    "D": "errou as regras do Pix",
+    "E": "errou as regras do Pix"
+   },
    "topico": "Pix",
    "habilidade": "lembrar conceito",
    "materia": "Conhecimentos Bancários"
@@ -1018,6 +1209,10 @@
     "C": "É o montante a juros COMPOSTOS.",
     "D": "Usou 2% ao mês.",
     "E": "Sem relação com a taxa dada."
+   },
+   "enganos": {
+    "A": "usou só 1 período do prazo",
+    "C": "usou juros compostos no lugar de simples"
    },
    "topico": "Juros simples",
    "habilidade": "aplicar regra",
@@ -1042,6 +1237,11 @@
     "D": "São 4 meses de capitalização.",
     "E": "Usou 2% × 6."
    },
+   "enganos": {
+    "A": "usou só 1 período do prazo",
+    "B": "usou juros simples no lugar de compostos",
+    "D": "contou períodos a mais ou a menos"
+   },
    "topico": "Juros compostos",
    "habilidade": "aplicar regra",
    "materia": "Matemática Financeira"
@@ -1063,6 +1263,11 @@
     "C": "Multiplicou por 2: isso é juros simples (taxa proporcional).",
     "D": "Certa: (1,10)² − 1 = 0,21.",
     "E": "Não sai da conta."
+   },
+   "enganos": {
+    "A": "converteu a taxa no sentido errado",
+    "B": "usou a taxa sem converter o período",
+    "C": "usou taxa proporcional no lugar da equivalente"
    },
    "topico": "Taxas equivalentes",
    "habilidade": "aplicar regra",
@@ -1087,6 +1292,11 @@
     "D": "Descontou só 1 mês.",
     "E": "Somou o desconto em vez de subtrair."
    },
+   "enganos": {
+    "C": "contou períodos a mais ou a menos",
+    "D": "usou só 1 período do prazo",
+    "E": "somou o desconto em vez de subtrair"
+   },
    "topico": "Desconto",
    "habilidade": "aplicar regra",
    "materia": "Matemática Financeira"
@@ -1108,6 +1318,10 @@
     "C": "Certa: 3.000 de amortização + 240 de juros (2% de 12.000).",
     "D": "Juros de 3%.",
     "E": "Juros de 4%."
+   },
+   "enganos": {
+    "A": "deu só a amortização, sem os juros",
+    "B": "calculou juros sobre a amortização"
    },
    "topico": "Sistemas de amortização",
    "habilidade": "aplicar regra",
@@ -1355,6 +1569,12 @@
     "D": "Certa: art. 2º.",
     "E": "Não são os princípios do art. 2º."
    },
+   "enganos": {
+    "A": "trocou os princípios da Res. 4.949",
+    "B": "trocou os princípios da Res. 4.949",
+    "C": "trocou os princípios da Res. 4.949",
+    "E": "trocou os princípios da Res. 4.949"
+   },
    "topico": "Relacionamento com o cliente (Res. CMN 4.949)",
    "habilidade": "lembrar conceito",
    "materia": "Vendas, Negociação e Atendimento"
@@ -1376,6 +1596,12 @@
     "C": "O art. 3º manda considerar perfis e vulnerabilidades.",
     "D": "Contraria o tratamento justo e equitativo.",
     "E": "Contraria o tratamento justo e a vedação de restringir o presencial (art. 5º)."
+   },
+   "enganos": {
+    "B": "pôs a meta do banco acima do cliente",
+    "C": "errou o tratamento justo e equitativo",
+    "D": "errou o tratamento justo e equitativo",
+    "E": "errou o tratamento justo e equitativo"
    },
    "topico": "Relacionamento com o cliente (Res. CMN 4.949)",
    "habilidade": "aplicar regra",
@@ -1399,6 +1625,11 @@
     "D": "Certa: art. 4º, I.",
     "E": "A comissão não justifica produto inadequado."
    },
+   "enganos": {
+    "A": "ignorou a adequação ao perfil do cliente",
+    "C": "achou que a concordância do cliente legitima",
+    "E": "pôs a meta do banco acima do cliente"
+   },
    "topico": "Adequação dos produtos (Res. CMN 4.949)",
    "habilidade": "aplicar regra",
    "materia": "Vendas, Negociação e Atendimento"
@@ -1420,6 +1651,12 @@
     "C": "O mínimo é de 2 dias.",
     "D": "7 dias é o prazo de arrependimento (art. 49), outra regra.",
     "E": "O mínimo é de 2 dias."
+   },
+   "enganos": {
+    "A": "errou a validade mínima da oferta de crédito",
+    "C": "errou a validade mínima da oferta de crédito",
+    "D": "errou a validade mínima da oferta de crédito",
+    "E": "errou a validade mínima da oferta de crédito"
    },
    "topico": "Oferta de crédito (CDC)",
    "habilidade": "lembrar conceito",
@@ -1465,6 +1702,12 @@
     "D": "Informar o CET não autoriza o assédio.",
     "E": "Certa: art. 54-C, IV."
    },
+   "enganos": {
+    "A": "errou as vedações na oferta de crédito",
+    "B": "errou as vedações na oferta de crédito",
+    "C": "achou que a proteção vale só para idosos",
+    "D": "errou as vedações na oferta de crédito"
+   },
    "topico": "Oferta de crédito (CDC)",
    "habilidade": "aplicar regra",
    "materia": "Vendas, Negociação e Atendimento"
@@ -1486,6 +1729,12 @@
     "C": "Certa: art. 54-C, II.",
     "D": "A vedação vale para a oferta publicitária ou não.",
     "E": "O art. 54-C, II veda essa indicação."
+   },
+   "enganos": {
+    "A": "errou as vedações na oferta de crédito",
+    "B": "errou as vedações na oferta de crédito",
+    "D": "errou as vedações na oferta de crédito",
+    "E": "errou as vedações na oferta de crédito"
    },
    "topico": "Oferta de crédito (CDC)",
    "habilidade": "aplicar regra",
@@ -1509,6 +1758,12 @@
     "D": "É obrigação legal (Lei 10.048).",
     "E": "Oferecer opções não é abusivo."
    },
+   "enganos": {
+    "A": "errou o que é prática abusiva (CDC)",
+    "B": "errou o que é prática abusiva (CDC)",
+    "D": "errou o que é prática abusiva (CDC)",
+    "E": "errou o que é prática abusiva (CDC)"
+   },
    "topico": "Práticas abusivas (CDC)",
    "habilidade": "aplicar regra",
    "materia": "Vendas, Negociação e Atendimento"
@@ -1531,6 +1786,12 @@
     "D": "Prioridade legal não depende de renda.",
     "E": "O art. 1º lista vários grupos."
    },
+   "enganos": {
+    "B": "errou quem tem atendimento prioritário",
+    "C": "errou quem tem atendimento prioritário",
+    "D": "errou quem tem atendimento prioritário",
+    "E": "errou quem tem atendimento prioritário"
+   },
    "topico": "Atendimento prioritário",
    "habilidade": "lembrar conceito",
    "materia": "Vendas, Negociação e Atendimento"
@@ -1552,6 +1813,9 @@
     "C": "Não é direito básico do art. 6º.",
     "D": "Ao contrário: o art. 54-C veda anunciar crédito sem consulta.",
     "E": "Não existe esse direito."
+   },
+   "enganos": {
+    "D": "errou as vedações na oferta de crédito"
    },
    "topico": "Crédito responsável (CDC)",
    "habilidade": "lembrar conceito",

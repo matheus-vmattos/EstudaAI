@@ -20,6 +20,12 @@
     "D": "54 é múltiplo de 6 (54 ÷ 6 = 9), mas não de 4 (54 ÷ 4 deixa resto 2).",
     "C": "52 é múltiplo de 4 (52 ÷ 4 = 13), mas não de 6 (52 ÷ 6 deixa resto 4)."
    },
+   "enganos": {
+    "A": "pegou múltiplo de só um dos números",
+    "C": "pegou múltiplo de só um dos números",
+    "D": "pegou múltiplo de só um dos números",
+    "E": "pegou múltiplo de só um dos números"
+   },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
    "explicar": "Explique por que todo múltiplo comum de 4 e 6 é múltiplo de 12.",
@@ -41,6 +47,12 @@
     "A": "15 é múltiplo de 15 (15 ÷ 15 = 1), mas não de 20 (15 ÷ 20 deixa resto 15).",
     "D": "330 é múltiplo de 15 (330 ÷ 15 = 22), mas não de 20 (330 ÷ 20 deixa resto 10).",
     "E": "340 é múltiplo de 20 (340 ÷ 20 = 17), mas não de 15 (340 ÷ 15 deixa resto 10)."
+   },
+   "enganos": {
+    "A": "pegou múltiplo de só um dos números",
+    "B": "pegou múltiplo de só um dos números",
+    "D": "pegou múltiplo de só um dos números",
+    "E": "pegou múltiplo de só um dos números"
    },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
@@ -64,6 +76,12 @@
     "B": "50 é múltiplo de 10 (50 ÷ 10 = 5), mas não de 15 (50 ÷ 15 deixa resto 5).",
     "C": "105 é múltiplo de 15 (105 ÷ 15 = 7), mas não de 10 (105 ÷ 10 deixa resto 5)."
    },
+   "enganos": {
+    "B": "pegou múltiplo de só um dos números",
+    "C": "pegou múltiplo de só um dos números",
+    "D": "pegou múltiplo de só um dos números",
+    "E": "pegou múltiplo de só um dos números"
+   },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
    "explicar": "Explique por que todo múltiplo comum de 10 e 15 é múltiplo de 30.",
@@ -85,6 +103,12 @@
     "E": "176 é múltiplo de 8 (176 ÷ 8 = 22), mas não de 12 (176 ÷ 12 deixa resto 8).",
     "C": "108 é múltiplo de 12 (108 ÷ 12 = 9), mas não de 8 (108 ÷ 8 deixa resto 4).",
     "D": "128 é múltiplo de 8 (128 ÷ 8 = 16), mas não de 12 (128 ÷ 12 deixa resto 8)."
+   },
+   "enganos": {
+    "A": "pegou múltiplo de só um dos números",
+    "C": "pegou múltiplo de só um dos números",
+    "D": "pegou múltiplo de só um dos números",
+    "E": "pegou múltiplo de só um dos números"
    },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
@@ -108,6 +132,10 @@
     "E": "15 não divide nenhum dos dois.",
     "D": "12 divide 24, mas não 18 (18 ÷ 12 deixa resto 6)."
    },
+   "enganos": {
+    "C": "pegou divisor de só um dos números",
+    "D": "pegou divisor de só um dos números"
+   },
    "topico": "MDC",
    "conceito": "MDC (máximo divisor comum): o MAIOR número que divide os dois sem sobra. Pela fatoração: os primos que aparecem nos dois, com o MENOR expoente.",
    "explicar": "Explique por que todo divisor comum de 24 e 18 também divide 6.",
@@ -129,6 +157,10 @@
     "A": "10 divide 90, mas não 126 (126 ÷ 10 deixa resto 6).",
     "D": "63 divide 126, mas não 90 (90 ÷ 63 deixa resto 27).",
     "E": "95 não divide nenhum dos dois."
+   },
+   "enganos": {
+    "A": "pegou divisor de só um dos números",
+    "D": "pegou divisor de só um dos números"
    },
    "topico": "MDC",
    "conceito": "MDC (máximo divisor comum): o MAIOR número que divide os dois sem sobra. Pela fatoração: os primos que aparecem nos dois, com o MENOR expoente.",
@@ -152,6 +184,12 @@
     "E": "378 é o MMC (o menor MÚLTIPLO comum), não o maior DIVISOR.",
     "D": "72: a diferença dos números não é o MDC."
    },
+   "enganos": {
+    "A": "achou divisor comum, mas não o maior",
+    "B": "achou divisor comum, mas não o maior",
+    "D": "usou a diferença dos números",
+    "E": "confundiu MDC com MMC"
+   },
    "topico": "MDC",
    "conceito": "MDC (máximo divisor comum): o MAIOR número que divide os dois sem sobra. Pela fatoração: os primos que aparecem nos dois, com o MENOR expoente.",
    "explicar": "Explique como achar o MDC de 54 e 126 e por que ele é 18.",
@@ -173,6 +211,12 @@
     "B": "Divide os dois, mas não é o maior.",
     "E": "280 é o MMC (o menor MÚLTIPLO comum), não o maior DIVISOR.",
     "D": "100: a diferença dos números não é o MDC."
+   },
+   "enganos": {
+    "A": "achou divisor comum, mas não o maior",
+    "B": "achou divisor comum, mas não o maior",
+    "D": "usou a diferença dos números",
+    "E": "confundiu MDC com MMC"
    },
    "topico": "MDC",
    "conceito": "MDC (máximo divisor comum): o MAIOR número que divide os dois sem sobra. Pela fatoração: os primos que aparecem nos dois, com o MENOR expoente.",
@@ -196,6 +240,11 @@
     "D": "96 não divide 168.",
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 24."
    },
+   "enganos": {
+    "C": "usou a diferença dos números",
+    "D": "pegou divisor de só um dos números",
+    "E": "confundiu MDC com MMC"
+   },
    "topico": "MDC",
    "conceito": "MDC (máximo divisor comum): o MAIOR número que divide os dois sem sobra. Pela fatoração: os primos que aparecem nos dois, com o MENOR expoente.",
    "explicar": "Explique como achar o MDC de 96 e 168 e por que ele é 24.",
@@ -217,6 +266,11 @@
     "B": "Divide os dois, mas não é o maior.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 14.",
     "E": "140 é o MMC (o menor MÚLTIPLO comum), não o maior DIVISOR."
+   },
+   "enganos": {
+    "A": "achou divisor comum, mas não o maior",
+    "B": "achou divisor comum, mas não o maior",
+    "E": "confundiu MDC com MMC"
    },
    "topico": "MDC",
    "conceito": "MDC (máximo divisor comum): o MAIOR número que divide os dois sem sobra. Pela fatoração: os primos que aparecem nos dois, com o MENOR expoente.",
@@ -240,6 +294,11 @@
     "D": "60 é múltiplo comum, mas não o menor.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 30."
    },
+   "enganos": {
+    "A": "confundiu MDC com MMC",
+    "D": "achou múltiplo comum, mas não o menor",
+    "E": "achou múltiplo comum, mas não o menor"
+   },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
    "explicar": "Explique por que o MMC de 10 e 15 é 30, e não 10 × 15 = 150.",
@@ -261,6 +320,12 @@
     "C": "20 + 30: soma não é múltiplo comum.",
     "B": "30 não é múltiplo de 20.",
     "E": "20 × 30 = 600 é múltiplo comum, mas não o MENOR: como 20 e 30 têm o fator 10 em comum, o MMC é 600 ÷ 10 = 60."
+   },
+   "enganos": {
+    "A": "confundiu MDC com MMC",
+    "B": "pegou múltiplo de só um dos números",
+    "C": "somou os números em vez de achar MDC/MMC",
+    "E": "achou múltiplo comum, mas não o menor"
    },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
@@ -284,6 +349,11 @@
     "B": "20 não é múltiplo de 15.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 60."
    },
+   "enganos": {
+    "A": "confundiu MDC com MMC",
+    "B": "pegou múltiplo de só um dos números",
+    "C": "somou os números em vez de achar MDC/MMC"
+   },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
    "explicar": "Explique por que o MMC de 15 e 20 é 60, e não 15 × 20 = 300.",
@@ -305,6 +375,12 @@
     "C": "6 + 8: soma não é múltiplo comum.",
     "B": "8 não é múltiplo de 6.",
     "E": "6 × 8 = 48 é múltiplo comum, mas não o MENOR: como 6 e 8 têm o fator 2 em comum, o MMC é 48 ÷ 2 = 24."
+   },
+   "enganos": {
+    "A": "confundiu MDC com MMC",
+    "B": "pegou múltiplo de só um dos números",
+    "C": "somou os números em vez de achar MDC/MMC",
+    "E": "achou múltiplo comum, mas não o menor"
    },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
@@ -328,6 +404,11 @@
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 18 cm.",
     "E": "360 é o MMC: um pedaço de 360 cm nem cabe nas fitas!"
    },
+   "enganos": {
+    "A": "achou divisor comum, mas não o maior",
+    "B": "respondeu outra grandeza, não a pedida",
+    "E": "confundiu MDC com MMC"
+   },
    "topico": "MDC",
    "conceito": "MDC (máximo divisor comum): o MAIOR número que divide os dois sem sobra. Pela fatoração: os primos que aparecem nos dois, com o MENOR expoente.",
    "explicar": "Explique por que o tamanho do pedaço é o MDC(72, 90) = 18, e não o MMC.",
@@ -349,6 +430,11 @@
     "D": "60 não divide 210 sem sobra.",
     "C": "Metade da menor medida não divide as duas sem sobra.",
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 30 cm."
+   },
+   "enganos": {
+    "C": "pegou divisor de só um dos números",
+    "D": "pegou divisor de só um dos números",
+    "E": "confundiu MDC com MMC"
    },
    "topico": "MDC",
    "conceito": "MDC (máximo divisor comum): o MAIOR número que divide os dois sem sobra. Pela fatoração: os primos que aparecem nos dois, com o MENOR expoente.",
@@ -372,6 +458,11 @@
     "D": "Metade da menor medida não divide as duas sem sobra.",
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 15 m."
    },
+   "enganos": {
+    "C": "pegou divisor de só um dos números",
+    "D": "pegou divisor de só um dos números",
+    "E": "confundiu MDC com MMC"
+   },
    "topico": "MDC",
    "conceito": "MDC (máximo divisor comum): o MAIOR número que divide os dois sem sobra. Pela fatoração: os primos que aparecem nos dois, com o MENOR expoente.",
    "explicar": "Explique por que o tamanho do pedaço é o MDC(75, 105) = 15, e não o MMC.",
@@ -393,6 +484,11 @@
     "A": "3 são só os pedaços da barra de 18 cm; faltam os 7 da outra.",
     "C": "7 são só os pedaços da barra de 42 cm; faltam os 3 da outra.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 10."
+   },
+   "enganos": {
+    "A": "contou os pedaços de uma barra só",
+    "B": "respondeu outra grandeza, não a pedida",
+    "C": "contou os pedaços de uma barra só"
    },
    "topico": "MDC",
    "conceito": "MDC (máximo divisor comum): o MAIOR número que divide os dois sem sobra. Pela fatoração: os primos que aparecem nos dois, com o MENOR expoente.",
@@ -416,6 +512,11 @@
     "B": "5 são só os pedaços da barra de 30 cm; faltam os 3 da outra.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 8."
    },
+   "enganos": {
+    "A": "contou os pedaços de uma barra só",
+    "B": "contou os pedaços de uma barra só",
+    "C": "respondeu outra grandeza, não a pedida"
+   },
    "topico": "MDC",
    "conceito": "MDC (máximo divisor comum): o MAIOR número que divide os dois sem sobra. Pela fatoração: os primos que aparecem nos dois, com o MENOR expoente.",
    "explicar": "Explique as duas etapas desta questão: por que primeiro o MDC e depois as divisões 18 ÷ 6 e 30 ÷ 6.",
@@ -437,6 +538,11 @@
     "D": "24 cm é o TAMANHO de cada pedaço; a pergunta é QUANTOS pedaços.",
     "E": "Cortou em pedaços de 2 cm: sem sobra, mas não é o maior tamanho; dá pedaços demais.",
     "C": "O dobro do certo: 4 + 5 = 9."
+   },
+   "enganos": {
+    "A": "contou os pedaços de uma barra só",
+    "D": "respondeu outra grandeza, não a pedida",
+    "E": "achou divisor comum, mas não o maior"
    },
    "topico": "MDC",
    "conceito": "MDC (máximo divisor comum): o MAIOR número que divide os dois sem sobra. Pela fatoração: os primos que aparecem nos dois, com o MENOR expoente.",
@@ -460,6 +566,12 @@
     "C": "11 é o total de itens de cada kit.",
     "E": "Usou 2 kits: sem sobra, mas não é o maior número de kits."
    },
+   "enganos": {
+    "B": "respondeu outra grandeza, não a pedida",
+    "C": "respondeu outra grandeza, não a pedida",
+    "D": "respondeu outra grandeza, não a pedida",
+    "E": "achou divisor comum, mas não o maior"
+   },
    "topico": "MDC",
    "conceito": "MDC (máximo divisor comum): o MAIOR número que divide os dois sem sobra. Pela fatoração: os primos que aparecem nos dois, com o MENOR expoente.",
    "explicar": "Explique por que cada kit tem 64 ÷ 16 = 4 canetas.",
@@ -481,6 +593,11 @@
     "B": "5 é o número de BLOCOS em cada kit.",
     "E": "120 é o MMC; o número de kits tem que dividir 24 e 40.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 8."
+   },
+   "enganos": {
+    "A": "respondeu outra grandeza, não a pedida",
+    "B": "respondeu outra grandeza, não a pedida",
+    "E": "confundiu MDC com MMC"
    },
    "topico": "MDC",
    "conceito": "MDC (máximo divisor comum): o MAIOR número que divide os dois sem sobra. Pela fatoração: os primos que aparecem nos dois, com o MENOR expoente.",
@@ -504,6 +621,11 @@
     "D": "Usou 2 kits: sem sobra, mas não é o maior número de kits.",
     "E": "36 são todas as canetas."
    },
+   "enganos": {
+    "B": "respondeu outra grandeza, não a pedida",
+    "C": "respondeu outra grandeza, não a pedida",
+    "D": "achou divisor comum, mas não o maior"
+   },
    "topico": "MDC",
    "conceito": "MDC (máximo divisor comum): o MAIOR número que divide os dois sem sobra. Pela fatoração: os primos que aparecem nos dois, com o MENOR expoente.",
    "explicar": "Explique por que cada kit tem 36 ÷ 12 = 3 canetas.",
@@ -525,6 +647,12 @@
     "B": "4 é o número de BLOCOS em cada kit.",
     "A": "2 kits funciona, mas não é o MAIOR número possível.",
     "D": "9 são os itens de cada kit."
+   },
+   "enganos": {
+    "A": "achou divisor comum, mas não o maior",
+    "B": "respondeu outra grandeza, não a pedida",
+    "C": "respondeu outra grandeza, não a pedida",
+    "D": "respondeu outra grandeza, não a pedida"
    },
    "topico": "MDC",
    "conceito": "MDC (máximo divisor comum): o MAIOR número que divide os dois sem sobra. Pela fatoração: os primos que aparecem nos dois, com o MENOR expoente.",
@@ -548,6 +676,11 @@
     "E": "10 × 12 = 120: também coincidem aí, mas não é a PRIMEIRA vez. Como 10 e 12 têm o fator 2 em comum, a primeira é 120 ÷ 2 = 60.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 60 segundos."
    },
+   "enganos": {
+    "A": "confundiu MDC com MMC",
+    "B": "somou os números em vez de achar MDC/MMC",
+    "E": "achou múltiplo comum, mas não o menor"
+   },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
    "explicar": "Explique por que eles coincidem pela primeira vez em 60 e não em 10 × 12 = 120.",
@@ -569,6 +702,11 @@
     "C": "8 + 12 = 20 não é múltiplo de 8 nem de 12.",
     "B": "Em 12 só o de 12 completou o ciclo.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 24 horas."
+   },
+   "enganos": {
+    "A": "confundiu MDC com MMC",
+    "B": "pegou múltiplo de só um dos números",
+    "C": "somou os números em vez de achar MDC/MMC"
    },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
@@ -592,6 +730,12 @@
     "B": "Em 10 só o de 10 completou o ciclo.",
     "E": "8 × 10 = 80: também coincidem aí, mas não é a PRIMEIRA vez. Como 8 e 10 têm o fator 2 em comum, a primeira é 80 ÷ 2 = 40."
    },
+   "enganos": {
+    "A": "confundiu MDC com MMC",
+    "B": "pegou múltiplo de só um dos números",
+    "C": "somou os números em vez de achar MDC/MMC",
+    "E": "achou múltiplo comum, mas não o menor"
+   },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
    "explicar": "Explique por que eles coincidem pela primeira vez em 40 e não em 8 × 10 = 80.",
@@ -613,6 +757,11 @@
     "E": "18 × 24 = 432: também coincidem aí, mas não é a PRIMEIRA vez. Como 18 e 24 têm o fator 6 em comum, a primeira é 432 ÷ 6 = 72.",
     "D": "Coincidem em 144 também, mas antes já coincidiram em 72.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 72 minutos."
+   },
+   "enganos": {
+    "A": "confundiu MDC com MMC",
+    "D": "achou múltiplo comum, mas não o menor",
+    "E": "achou múltiplo comum, mas não o menor"
    },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
@@ -636,6 +785,12 @@
     "B": "Em 30 min só sai o trem de 30 em 30.",
     "E": "Somou 20 × 30 = 600 min: é um múltiplo comum, mas não o primeiro (o MMC é 60)."
    },
+   "enganos": {
+    "A": "confundiu MDC com MMC",
+    "B": "pegou múltiplo de só um dos números",
+    "C": "somou os números em vez de achar MDC/MMC",
+    "E": "achou múltiplo comum, mas não o menor"
+   },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
    "explicar": "Explique como saiu o horário 9h00: qual conta dá os 60 minutos e por quê.",
@@ -657,6 +812,11 @@
     "E": "Somou 10 × 15 = 150 min: é um múltiplo comum, mas não o primeiro (o MMC é 30).",
     "D": "Em 60 min também coincidem, mas já tinham coincidido em 30 min.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 14h30."
+   },
+   "enganos": {
+    "A": "somou os números em vez de achar MDC/MMC",
+    "D": "achou múltiplo comum, mas não o menor",
+    "E": "achou múltiplo comum, mas não o menor"
    },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
@@ -680,6 +840,11 @@
     "B": "Em 24 min só sai o trem de 24 em 24.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 14h48."
    },
+   "enganos": {
+    "A": "confundiu MDC com MMC",
+    "B": "pegou múltiplo de só um dos números",
+    "D": "somou os números em vez de achar MDC/MMC"
+   },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
    "explicar": "Explique como saiu o horário 14h48: qual conta dá os 48 minutos e por quê.",
@@ -701,6 +866,11 @@
     "A": "Somou o MDC (6 min); o pedido é quando coincidem: MMC.",
     "B": "Em 18 min só sai o trem de 18 em 18.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 6h36."
+   },
+   "enganos": {
+    "A": "confundiu MDC com MMC",
+    "B": "pegou múltiplo de só um dos números",
+    "D": "somou os números em vez de achar MDC/MMC"
    },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
@@ -724,6 +894,12 @@
     "A": "8 não é múltiplo dos três.",
     "E": "5 × 6 × 8 = 240: coincidem aí, mas não pela primeira vez (há fatores comuns)."
    },
+   "enganos": {
+    "A": "pegou múltiplo de só um dos números",
+    "B": "somou os números em vez de achar MDC/MMC",
+    "C": "deixou um dos números de fora",
+    "E": "achou múltiplo comum, mas não o menor"
+   },
    "topico": "MMC",
    "conceito": "MMC (mínimo múltiplo comum): o MENOR número que é múltiplo dos dois. Pela fatoração: todos os primos, com o MAIOR expoente. Multiplicar a × b só dá o MMC quando eles não têm fator comum.",
    "explicar": "Explique como achar o MMC de 5, 6 e 8 pela fatoração.",
@@ -745,6 +921,11 @@
     "C": "Somar as quantidades não divide nem faz ciclos coincidirem.",
     "D": "12 × 18 = 216 não é o pedido: é múltiplo comum, mas não o menor (MMC = 36).",
     "E": "A diferença 6 não é o critério de nenhum dos dois casos (aqui, por acaso, MDC = 6)."
+   },
+   "enganos": {
+    "C": "somou os números em vez de achar MDC/MMC",
+    "D": "achou múltiplo comum, mas não o menor",
+    "E": "usou a diferença dos números"
    },
    "topico": "MDC ou MMC?",
    "conceito": "MDC divide (o resultado é ≤ os números); MMC multiplica (o resultado é ≥ os números).",
@@ -768,6 +949,11 @@
     "D": "16 × 40 = 640 não é o pedido: nem divide 16.",
     "E": "A diferença 24 não é o critério de nenhum dos dois casos."
    },
+   "enganos": {
+    "A": "confundiu MDC com MMC",
+    "C": "somou os números em vez de achar MDC/MMC",
+    "E": "usou a diferença dos números"
+   },
    "topico": "MDC ou MMC?",
    "conceito": "MDC divide (o resultado é ≤ os números); MMC multiplica (o resultado é ≥ os números).",
    "explicar": "Explique como decidir entre MDC e MMC nesta situação, com as palavras-chave do enunciado.",
@@ -789,6 +975,11 @@
     "B": "A média não tem relação com dividir em partes iguais nem com coincidir ciclos.",
     "C": "24 × 36 = 864 não é o pedido: é múltiplo comum, mas não o menor (MMC = 72).",
     "D": "A diferença 12 não é o critério de nenhum dos dois casos (aqui, por acaso, MDC = 12)."
+   },
+   "enganos": {
+    "A": "confundiu MDC com MMC",
+    "C": "achou múltiplo comum, mas não o menor",
+    "D": "usou a diferença dos números"
    },
    "topico": "MDC ou MMC?",
    "conceito": "MDC divide (o resultado é ≤ os números); MMC multiplica (o resultado é ≥ os números).",
@@ -812,6 +1003,11 @@
     "C": "A média não tem relação com dividir em partes iguais nem com coincidir ciclos.",
     "E": "Aqui se procura o primeiro momento em que os dois ciclos coincidem: isso é MMC. MDC é para dividir em partes iguais, as maiores possíveis."
    },
+   "enganos": {
+    "A": "achou múltiplo comum, mas não o menor",
+    "B": "usou a diferença dos números",
+    "E": "confundiu MDC com MMC"
+   },
    "topico": "MDC ou MMC?",
    "conceito": "MDC divide (o resultado é ≤ os números); MMC multiplica (o resultado é ≥ os números).",
    "explicar": "Explique como decidir entre MDC e MMC nesta situação, com as palavras-chave do enunciado.",
@@ -833,6 +1029,10 @@
     "E": "Multiplicou pelo MDC; o certo é dividir: 375 ÷ 5.",
     "C": "Quase: 375 ÷ 5 = 75.",
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 75."
+   },
+   "enganos": {
+    "D": "parou no produto, sem dividir pelo MDC",
+    "E": "multiplicou pelo MDC em vez de dividir"
    },
    "topico": "MMC",
    "conceito": "Para dois números a e b: MDC(a, b) × MMC(a, b) = a × b.",
@@ -856,6 +1056,10 @@
     "D": "1792 é o produto; o MMC é o produto dividido pelo MDC.",
     "E": "Multiplicou pelo MDC; o certo é dividir: 1792 ÷ 8."
    },
+   "enganos": {
+    "D": "parou no produto, sem dividir pelo MDC",
+    "E": "multiplicou pelo MDC em vez de dividir"
+   },
    "topico": "MMC",
    "conceito": "Para dois números a e b: MDC(a, b) × MMC(a, b) = a × b.",
    "explicar": "Explique, com 56 e 32, por que MDC × MMC = 56 × 32.",
@@ -877,6 +1081,10 @@
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 105.",
     "D": "315 é o produto; o MMC é o produto dividido pelo MDC.",
     "E": "Multiplicou pelo MDC; o certo é dividir: 315 ÷ 3."
+   },
+   "enganos": {
+    "D": "parou no produto, sem dividir pelo MDC",
+    "E": "multiplicou pelo MDC em vez de dividir"
    },
    "topico": "MMC",
    "conceito": "Para dois números a e b: MDC(a, b) × MMC(a, b) = a × b.",

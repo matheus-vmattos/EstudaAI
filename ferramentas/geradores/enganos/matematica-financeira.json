@@ -1,0 +1,429 @@
+{
+ "materia": "Matemática Financeira",
+ "regra": "Só letras erradas; rótulo de até 8 palavras; o mesmo engano sempre com o mesmo texto (o app compara sem acento, caixa e pontuação). Letra errada sem engano claro fica de fora. Base: os comentarios de cada alternativa.",
+ "vocabulario": {
+  "Achar qualquer prestação (até a última)": [
+   "calculou juros sobre a dívida inteira",
+   "deu só a amortização, sem os juros",
+   "errou a posição da parcela pedida",
+   "usou o saldo depois da parcela"
+  ],
+  "Comercial × racional: o roteiro": [
+   "confundiu desconto comercial com racional",
+   "deu o desconto em vez do valor atual",
+   "deu o valor atual em vez do desconto",
+   "não voltou primeiro ao valor nominal",
+   "parou no valor nominal, sem descontar",
+   "usou a taxa sem converter o período",
+   "usou desconto simples no lugar do composto",
+   "usou só 1 período do prazo"
+  ],
+  "Desconto": [
+   "contou períodos a mais ou a menos",
+   "somou o desconto em vez de subtrair",
+   "usou só 1 período do prazo"
+  ],
+  "Desconto simples": [
+   "confundiu desconto comercial com racional",
+   "deu o desconto em vez do valor atual",
+   "deu o valor atual em vez do desconto",
+   "parou no valor nominal, sem descontar",
+   "usou só 1 período do prazo"
+  ],
+  "Desconto simples: comercial x racional": [
+   "confundiu desconto comercial com racional",
+   "contou períodos a mais ou a menos",
+   "deu o desconto em vez do valor atual",
+   "deu o valor atual em vez do desconto",
+   "parou no valor nominal, sem descontar",
+   "usou só 1 período do prazo"
+  ],
+  "Juros compostos": [
+   "contou períodos a mais ou a menos",
+   "deu o montante em vez do capital",
+   "deu os juros em vez do montante",
+   "subtraiu juros do montante em vez de dividir",
+   "usou juros simples no lugar de compostos",
+   "usou só 1 período do prazo"
+  ],
+  "Juros simples": [
+   "contou períodos a mais ou a menos",
+   "deu a taxa do período todo, não mensal",
+   "deu o montante em vez dos juros",
+   "errou a vírgula da porcentagem",
+   "usou juros compostos no lugar de simples",
+   "usou o montante como se fosse juros",
+   "usou só 1 período do prazo"
+  ],
+  "Sistemas de amortização": [
+   "calculou juros sobre a amortização",
+   "calculou juros sobre a dívida inteira",
+   "deu a prestação inteira, não a parte pedida",
+   "deu só a amortização, sem os juros",
+   "dividiu a dívida por n, sem juros",
+   "multiplicou pelo fator em vez de dividir",
+   "pôs só 1 mês de juros na parcela",
+   "usou o saldo depois da parcela"
+  ],
+  "Sistemas de amortização: Price": [
+   "confundiu amortização da Price com a do SAC",
+   "deu a prestação inteira, não a parte pedida",
+   "dividiu a dívida por n, sem juros",
+   "pôs só 1 mês de juros na parcela",
+   "usou o saldo depois da parcela"
+  ],
+  "Sistemas de amortização: SAC": [
+   "abateu a prestação inteira do saldo",
+   "calculou juros sobre a amortização",
+   "calculou juros sobre a dívida inteira",
+   "deu só a amortização, sem os juros",
+   "errou a posição da parcela pedida",
+   "usou o saldo depois da parcela"
+  ],
+  "Taxas equivalentes": [
+   "converteu a taxa no sentido errado",
+   "usou a taxa sem converter o período",
+   "usou taxa proporcional no lugar da equivalente"
+  ],
+  "Taxas: proporcional, equivalente, nominal e real": [
+   "deu a inflação como taxa real",
+   "deu a taxa aparente como real",
+   "errou quantos períodos cabem no ano",
+   "somou a inflação em vez de descontar",
+   "subtraiu a inflação em vez de dividir",
+   "usou a taxa sem converter o período",
+   "usou taxa proporcional no lugar da equivalente"
+  ],
+  "Valor presente e equivalência": [
+   "contou períodos a mais ou a menos",
+   "descapitalizou em vez de capitalizar",
+   "ignorou o valor do dinheiro no tempo",
+   "subtraiu juros do montante em vez de dividir",
+   "usou juros simples no lugar de compostos",
+   "usou só 1 período do prazo"
+  ]
+ },
+ "questoes": {
+  "banestes-lacunas1#2": {
+   "B": "dividiu a dívida por n, sem juros",
+   "C": "pôs só 1 mês de juros na parcela",
+   "E": "pôs só 1 mês de juros na parcela"
+  },
+  "banestes-lacunas1#6": {
+   "B": "errou a posição da parcela pedida",
+   "C": "calculou juros sobre a dívida inteira",
+   "E": "deu só a amortização, sem os juros"
+  },
+  "banestes-lacunas1#8": {
+   "A": "confundiu desconto comercial com racional",
+   "B": "confundiu desconto comercial com racional",
+   "C": "confundiu desconto comercial com racional",
+   "D": "confundiu desconto comercial com racional"
+  },
+  "banestes-lacunas1#9": {
+   "B": "subtraiu juros do montante em vez de dividir",
+   "D": "usou juros simples no lugar de compostos",
+   "E": "usou só 1 período do prazo"
+  },
+  "banestes-lacunas1#10": {
+   "B": "usou o saldo depois da parcela",
+   "C": "confundiu amortização da Price com a do SAC",
+   "D": "deu a prestação inteira, não a parte pedida"
+  },
+  "banestes-lacunas1#12": {
+   "B": "deu só a amortização, sem os juros",
+   "C": "calculou juros sobre a amortização",
+   "D": "usou o saldo depois da parcela"
+  },
+  "banestes-lacunas1#13": {
+   "B": "confundiu desconto comercial com racional",
+   "C": "usou só 1 período do prazo",
+   "D": "parou no valor nominal, sem descontar"
+  },
+  "banestes-lacunas1#18": {
+   "A": "deu o desconto em vez do valor atual",
+   "B": "confundiu desconto comercial com racional",
+   "D": "usou só 1 período do prazo",
+   "E": "parou no valor nominal, sem descontar"
+  },
+  "banestes-lacunas1#20": {
+   "A": "abateu a prestação inteira do saldo",
+   "C": "errou a posição da parcela pedida"
+  },
+  "banestes-lacunas1#21": {
+   "A": "ignorou o valor do dinheiro no tempo",
+   "B": "ignorou o valor do dinheiro no tempo",
+   "C": "ignorou o valor do dinheiro no tempo",
+   "D": "ignorou o valor do dinheiro no tempo"
+  },
+  "banestes-lacunas1#23": {
+   "A": "confundiu desconto comercial com racional",
+   "C": "contou períodos a mais ou a menos",
+   "E": "deu o valor atual em vez do desconto"
+  },
+  "banestes-lacunas1#25": {
+   "A": "usou só 1 período do prazo",
+   "E": "confundiu desconto comercial com racional"
+  },
+  "banestes-mf-treino1#1": {
+   "A": "calculou juros sobre a amortização",
+   "B": "usou o saldo depois da parcela",
+   "E": "calculou juros sobre a dívida inteira"
+  },
+  "banestes-mf-treino1#2": {
+   "A": "usou só 1 período do prazo",
+   "D": "usou juros compostos no lugar de simples",
+   "E": "deu o montante em vez dos juros"
+  },
+  "banestes-mf-treino1#3": {
+   "A": "ignorou o valor do dinheiro no tempo",
+   "B": "usou juros simples no lugar de compostos",
+   "E": "contou períodos a mais ou a menos"
+  },
+  "banestes-mf-treino1#4": {
+   "A": "deu o desconto em vez do valor atual",
+   "C": "confundiu desconto comercial com racional",
+   "E": "parou no valor nominal, sem descontar"
+  },
+  "banestes-mf-treino1#5": {
+   "B": "confundiu desconto comercial com racional",
+   "D": "usou só 1 período do prazo",
+   "E": "parou no valor nominal, sem descontar"
+  },
+  "banestes-mf-treino1#6": {
+   "A": "deu os juros em vez do montante",
+   "B": "usou só 1 período do prazo",
+   "C": "usou juros simples no lugar de compostos"
+  },
+  "banestes-mf-treino1#7": {
+   "C": "errou quantos períodos cabem no ano",
+   "D": "errou quantos períodos cabem no ano",
+   "E": "usou a taxa sem converter o período"
+  },
+  "banestes-mf-treino1#8": {
+   "A": "subtraiu juros do montante em vez de dividir",
+   "D": "usou só 1 período do prazo",
+   "E": "deu o montante em vez do capital"
+  },
+  "banestes-mf-treino1#9": {
+   "C": "errou quantos períodos cabem no ano",
+   "D": "errou quantos períodos cabem no ano",
+   "E": "usou a taxa sem converter o período"
+  },
+  "banestes-mf-treino1#10": {
+   "C": "errou quantos períodos cabem no ano",
+   "D": "errou quantos períodos cabem no ano",
+   "E": "usou a taxa sem converter o período"
+  },
+  "banestes-mf-treino1#11": {
+   "A": "usou só 1 período do prazo",
+   "C": "confundiu desconto comercial com racional",
+   "E": "deu o valor atual em vez do desconto"
+  },
+  "banestes-mf-treino1#12": {
+   "B": "subtraiu a inflação em vez de dividir",
+   "D": "deu a taxa aparente como real",
+   "E": "somou a inflação em vez de descontar"
+  },
+  "banestes-mf-treino1#13": {
+   "A": "calculou juros sobre a amortização",
+   "B": "usou o saldo depois da parcela",
+   "E": "calculou juros sobre a dívida inteira"
+  },
+  "banestes-mf-treino1#14": {
+   "A": "errou quantos períodos cabem no ano",
+   "D": "errou quantos períodos cabem no ano",
+   "E": "usou a taxa sem converter o período"
+  },
+  "banestes-mf-treino1#15": {
+   "A": "calculou juros sobre a amortização",
+   "B": "usou o saldo depois da parcela",
+   "D": "calculou juros sobre a dívida inteira",
+   "E": "deu a prestação inteira, não a parte pedida"
+  },
+  "banestes-mf-treino1#16": {
+   "A": "deu só a amortização, sem os juros",
+   "B": "calculou juros sobre a amortização",
+   "D": "usou o saldo depois da parcela"
+  },
+  "banestes-mf-treino1#17": {
+   "A": "deu os juros em vez do montante",
+   "B": "usou juros simples no lugar de compostos",
+   "E": "contou períodos a mais ou a menos"
+  },
+  "banestes-mf-treino1#18": {
+   "D": "contou períodos a mais ou a menos",
+   "E": "deu a taxa do período todo, não mensal"
+  },
+  "banestes-mf-treino1#19": {
+   "B": "subtraiu a inflação em vez de dividir",
+   "D": "deu a taxa aparente como real",
+   "E": "somou a inflação em vez de descontar"
+  },
+  "banestes-mf-treino1#20": {
+   "A": "deu o desconto em vez do valor atual",
+   "B": "confundiu desconto comercial com racional",
+   "D": "usou só 1 período do prazo",
+   "E": "parou no valor nominal, sem descontar"
+  },
+  "banestes-mf-treino1#21": {
+   "A": "confundiu desconto comercial com racional",
+   "D": "deu o valor atual em vez do desconto",
+   "E": "parou no valor nominal, sem descontar"
+  },
+  "banestes-mf-treino1#22": {
+   "A": "multiplicou pelo fator em vez de dividir",
+   "B": "dividiu a dívida por n, sem juros",
+   "C": "pôs só 1 mês de juros na parcela"
+  },
+  "banestes-mf-treino1#23": {
+   "A": "usou a taxa sem converter o período",
+   "B": "usou taxa proporcional no lugar da equivalente"
+  },
+  "banestes-mf-treino1#24": {
+   "A": "usou só 1 período do prazo",
+   "C": "confundiu desconto comercial com racional",
+   "E": "deu o valor atual em vez do desconto"
+  },
+  "banestes-mf-treino1#25": {
+   "A": "ignorou o valor do dinheiro no tempo",
+   "D": "contou períodos a mais ou a menos",
+   "E": "contou períodos a mais ou a menos"
+  },
+  "banestes-mf-treino1#26": {
+   "A": "deu a inflação como taxa real",
+   "D": "subtraiu a inflação em vez de dividir",
+   "E": "deu a taxa aparente como real"
+  },
+  "banestes-mf-treino1#27": {
+   "B": "subtraiu juros do montante em vez de dividir",
+   "D": "usou só 1 período do prazo",
+   "E": "deu o montante em vez do capital"
+  },
+  "banestes-mf-treino1#28": {
+   "A": "usou o montante como se fosse juros",
+   "D": "contou períodos a mais ou a menos",
+   "E": "deu a taxa do período todo, não mensal"
+  },
+  "banestes-mf-treino1#29": {
+   "A": "deu os juros em vez do montante",
+   "B": "usou juros simples no lugar de compostos",
+   "E": "contou períodos a mais ou a menos"
+  },
+  "banestes-mf-treino1#30": {
+   "B": "subtraiu a inflação em vez de dividir",
+   "C": "deu a inflação como taxa real",
+   "D": "deu a taxa aparente como real",
+   "E": "somou a inflação em vez de descontar"
+  },
+  "banestes-mf-treino1#31": {
+   "A": "deu os juros em vez do montante",
+   "B": "usou só 1 período do prazo",
+   "D": "usou juros simples no lugar de compostos"
+  },
+  "banestes-mf-treino1#32": {
+   "B": "descapitalizou em vez de capitalizar",
+   "C": "ignorou o valor do dinheiro no tempo",
+   "D": "usou juros simples no lugar de compostos"
+  },
+  "banestes-mf-treino1#33": {
+   "A": "multiplicou pelo fator em vez de dividir",
+   "B": "dividiu a dívida por n, sem juros",
+   "C": "pôs só 1 mês de juros na parcela"
+  },
+  "banestes-mf-treino1#34": {
+   "A": "usou só 1 período do prazo",
+   "D": "usou juros compostos no lugar de simples",
+   "E": "deu o montante em vez dos juros"
+  },
+  "banestes-mf-treino1#35": {
+   "A": "errou a vírgula da porcentagem",
+   "B": "usou só 1 período do prazo",
+   "E": "deu o montante em vez dos juros"
+  },
+  "banestes-mf-treino1#36": {
+   "A": "multiplicou pelo fator em vez de dividir",
+   "C": "dividiu a dívida por n, sem juros",
+   "D": "pôs só 1 mês de juros na parcela"
+  },
+  "banestes-mf-treino1#37": {
+   "A": "confundiu desconto comercial com racional",
+   "D": "usou só 1 período do prazo",
+   "E": "parou no valor nominal, sem descontar"
+  },
+  "banestes-mf-treino1#38": {
+   "A": "confundiu desconto comercial com racional",
+   "D": "usou só 1 período do prazo",
+   "E": "parou no valor nominal, sem descontar"
+  },
+  "banestes-mf-treino1#39": {
+   "B": "descapitalizou em vez de capitalizar",
+   "C": "ignorou o valor do dinheiro no tempo",
+   "E": "contou períodos a mais ou a menos"
+  },
+  "banestes-mf-treino1#40": {
+   "A": "multiplicou pelo fator em vez de dividir",
+   "B": "dividiu a dívida por n, sem juros",
+   "D": "pôs só 1 mês de juros na parcela"
+  },
+  "banestes-pacote1-simulado#2": {
+   "A": "usou só 1 período do prazo",
+   "C": "confundiu desconto comercial com racional",
+   "D": "deu o valor atual em vez do desconto",
+   "E": "deu o valor atual em vez do desconto"
+  },
+  "banestes-pacote1-simulado#4": {
+   "A": "deu só a amortização, sem os juros",
+   "C": "calculou juros sobre a dívida inteira",
+   "D": "errou a posição da parcela pedida",
+   "E": "calculou juros sobre a dívida inteira"
+  },
+  "banestes-pacote1-simulado#6": {
+   "A": "deu o desconto em vez do valor atual",
+   "B": "usou a taxa sem converter o período",
+   "D": "confundiu desconto comercial com racional",
+   "E": "usou só 1 período do prazo"
+  },
+  "banestes-pacote1-simulado#7": {
+   "A": "deu só a amortização, sem os juros",
+   "B": "usou o saldo depois da parcela",
+   "D": "errou a posição da parcela pedida",
+   "E": "calculou juros sobre a dívida inteira"
+  },
+  "banestes-pacote1-simulado#10": {
+   "A": "não voltou primeiro ao valor nominal",
+   "C": "usou desconto simples no lugar do composto",
+   "D": "não voltou primeiro ao valor nominal",
+   "E": "parou no valor nominal, sem descontar"
+  },
+  "banestes-pacote1-simulado#13": {
+   "A": "deu o desconto em vez do valor atual",
+   "B": "usou desconto simples no lugar do composto",
+   "D": "confundiu desconto comercial com racional",
+   "E": "confundiu desconto comercial com racional"
+  },
+  "banestes-prova1#46": {
+   "A": "usou só 1 período do prazo",
+   "C": "usou juros compostos no lugar de simples"
+  },
+  "banestes-prova1#47": {
+   "A": "usou só 1 período do prazo",
+   "B": "usou juros simples no lugar de compostos",
+   "D": "contou períodos a mais ou a menos"
+  },
+  "banestes-prova1#48": {
+   "A": "converteu a taxa no sentido errado",
+   "B": "usou a taxa sem converter o período",
+   "C": "usou taxa proporcional no lugar da equivalente"
+  },
+  "banestes-prova1#49": {
+   "C": "contou períodos a mais ou a menos",
+   "D": "usou só 1 período do prazo",
+   "E": "somou o desconto em vez de subtrair"
+  },
+  "banestes-prova1#50": {
+   "A": "deu só a amortização, sem os juros",
+   "B": "calculou juros sobre a amortização"
+  }
+ }
+}

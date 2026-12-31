@@ -20,6 +20,12 @@
     "D": "Dá para saber: o estoque é fixo, então quanto mais animais, menos dias. Pergunte sempre \"se uma sobe, a outra sobe ou desce?\".",
     "E": "Trocou o sentido: aqui o estoque é fixo, então quanto mais animais, menos dias. Se o número de animais sobe, o número de dias desce."
    },
+   "enganos": {
+    "A": "somou a diferença em vez da proporção",
+    "B": "achou que a grandeza fica igual",
+    "D": "não decidiu se sobe ou desce",
+    "E": "trocou direta e inversa"
+   },
    "topico": "Direta ou inversa?",
    "conceito": "Antes de qualquer conta, decida: se uma grandeza sobe, a outra sobe (direta) ou desce (inversa)?",
    "explicar": "Explique por que, nesta situação, quando o número de animais sobe, o número de dias desce.",
@@ -41,6 +47,11 @@
     "C": "O ritmo é constante: nada no enunciado faz a relação mudar de sentido.",
     "D": "Dá para saber: o consumo é fixo, então quanto mais litros, mais quilômetros. Pergunte sempre \"se uma sobe, a outra sobe ou desce?\".",
     "E": "Trocou o sentido: aqui o consumo é fixo, então quanto mais litros, mais quilômetros. Se o número de litros sobe, a distância sobe."
+   },
+   "enganos": {
+    "B": "somou a diferença em vez da proporção",
+    "D": "não decidiu se sobe ou desce",
+    "E": "trocou direta e inversa"
    },
    "topico": "Direta ou inversa?",
    "conceito": "Antes de qualquer conta, decida: se uma grandeza sobe, a outra sobe (direta) ou desce (inversa)?",
@@ -64,6 +75,11 @@
     "D": "Proporção é multiplicação, não soma: o número de pessoas ficou 2 vezes menor, então o valor por pessoa fica 2 vezes maior.",
     "E": "O ritmo é constante: nada no enunciado faz a relação mudar de sentido."
    },
+   "enganos": {
+    "B": "não decidiu se sobe ou desce",
+    "C": "achou que a grandeza fica igual",
+    "D": "somou a diferença em vez da proporção"
+   },
    "topico": "Direta ou inversa?",
    "conceito": "Antes de qualquer conta, decida: se uma grandeza sobe, a outra sobe (direta) ou desce (inversa)?",
    "explicar": "Explique por que, nesta situação, quando o número de pessoas desce, o valor por pessoa sobe.",
@@ -85,6 +101,11 @@
     "B": "Proporção é multiplicação, não soma: o número de atendentes ficou 2 vezes menor, então o tempo fica 2 vezes maior.",
     "C": "Trocou o sentido: aqui a fila é fixa, então quanto mais atendentes, menos tempo. Se o número de atendentes desce, o tempo sobe.",
     "D": "O total fixo é justamente o que faz o tempo mudar: a fila é fixa, então quanto mais atendentes, menos tempo."
+   },
+   "enganos": {
+    "B": "somou a diferença em vez da proporção",
+    "C": "trocou direta e inversa",
+    "D": "achou que a grandeza fica igual"
    },
    "topico": "Direta ou inversa?",
    "conceito": "Antes de qualquer conta, decida: se uma grandeza sobe, a outra sobe (direta) ou desce (inversa)?",
@@ -108,6 +129,11 @@
     "B": "8 + 1: cada operário não \"acrescenta 1 dia\"; o tempo muda na proporção.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 72."
    },
+   "enganos": {
+    "A": "repetiu o valor da situação inicial",
+    "B": "somou a diferença em vez da proporção",
+    "C": "somou os dados em vez de multiplicar"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
    "explicar": "Explique o que é o \"trabalho total\" 9 × 8 = 72 e por que ele não muda quando muda o número de operários.",
@@ -129,6 +155,11 @@
     "C": "2 + 11: somou, mas o trabalho total é 2 × 11.",
     "B": "11 + 1: cada atendente não \"acrescenta 1 hora\"; o tempo muda na proporção.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 22."
+   },
+   "enganos": {
+    "A": "repetiu o valor da situação inicial",
+    "B": "somou a diferença em vez da proporção",
+    "C": "somou os dados em vez de multiplicar"
    },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
@@ -152,6 +183,11 @@
     "B": "14 + 1: cada atendente não \"acrescenta 1 hora\"; o tempo muda na proporção.",
     "E": "O dobro do certo: o trabalho total já é 3 × 14 = 42 \"atendente-horas\"; não há o que dobrar."
    },
+   "enganos": {
+    "A": "repetiu o valor da situação inicial",
+    "B": "somou a diferença em vez da proporção",
+    "C": "somou os dados em vez de multiplicar"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
    "explicar": "Explique o que é o \"trabalho total\" 3 × 14 = 42 e por que ele não muda quando muda o número de atendentes.",
@@ -173,6 +209,12 @@
     "B": "6 horas é o tempo da equipe toda; com menos gente o tempo aumenta.",
     "D": "3 + 6: somou, mas o trabalho total é 3 × 6.",
     "C": "6 + 1: cada atendente não \"acrescenta 1 hora\"; o tempo muda na proporção."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "somou a diferença em vez da proporção",
+    "D": "somou os dados em vez de multiplicar"
    },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
@@ -196,6 +238,10 @@
     "C": "Conta quase certa: refaça a divisão do trabalho total.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 42."
    },
+   "enganos": {
+    "A": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
    "explicar": "Explique por que com 2 operários são 42 dias.",
@@ -217,6 +263,11 @@
     "C": "14 − 4: ajustou pela diferença de operários; proporção é multiplicação, não soma.",
     "D": "14 dias é a situação inicial; com 7 operários o tempo muda.",
     "B": "Conta quase certa: refaça a divisão do trabalho total."
+   },
+   "enganos": {
+    "C": "somou a diferença em vez da proporção",
+    "D": "repetiu o valor da situação inicial",
+    "E": "parou no total fixo, sem dividir"
    },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
@@ -240,6 +291,11 @@
     "E": "10 × 11 = 110 é o trabalho total, não a resposta: falta dividir por 5.",
     "D": "Conta quase certa: refaça a divisão do trabalho total."
    },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
    "explicar": "Explique por que com 5 operários são 22 dias, e não 5,5 (a conta da regra direta).",
@@ -261,6 +317,10 @@
     "E": "9 × 9 ÷ 3: regra de três DIRETA. Mas mais operários dividem o mesmo muro: mais operários, menos dias.",
     "D": "9 dias é a situação inicial; com 9 operários o tempo muda.",
     "C": "Conta quase certa: refaça a divisão do trabalho total."
+   },
+   "enganos": {
+    "D": "repetiu o valor da situação inicial",
+    "E": "trocou direta e inversa"
    },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
@@ -284,6 +344,10 @@
     "C": "Conta quase certa: refaça a divisão do trabalho total.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 20."
    },
+   "enganos": {
+    "A": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
    "explicar": "Explique por que com 6 torneiras são 20 horas.",
@@ -305,6 +369,11 @@
     "C": "18 + 2: ajustou pela diferença de torneiras; proporção é multiplicação, não soma.",
     "B": "18 horas é a situação inicial; com 3 torneiras o tempo muda.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 30."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "somou a diferença em vez da proporção"
    },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
@@ -328,6 +397,11 @@
     "E": "8 × 24 = 192 é o trabalho total, não a resposta: falta dividir por 2.",
     "D": "Conta quase certa: refaça a divisão do trabalho total."
    },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
    "explicar": "Explique por que com 2 torneiras são 96 horas, e não 6 (a conta da regra direta).",
@@ -349,6 +423,11 @@
     "E": "16 × 4 ÷ 2: regra de três DIRETA. Mas mais torneiras despejam mais água por hora no mesmo reservatório: mais torneiras, menos horas.",
     "C": "16 − 2: ajustou pela diferença de torneiras; proporção é multiplicação, não soma.",
     "D": "16 horas é a situação inicial; com 4 torneiras o tempo muda."
+   },
+   "enganos": {
+    "C": "somou a diferença em vez da proporção",
+    "D": "repetiu o valor da situação inicial",
+    "E": "trocou direta e inversa"
    },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
@@ -372,6 +451,11 @@
     "B": "53 minutos é a situação inicial; com 3 atendentes o tempo muda.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 106."
    },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "somou a diferença em vez da proporção"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
    "explicar": "Explique por que com 3 atendentes são 106 minutos, e não 26,5 (a conta da regra direta).",
@@ -393,6 +477,11 @@
     "C": "105 + 2: ajustou pela diferença de atendentes; proporção é multiplicação, não soma.",
     "B": "105 minutos é a situação inicial; com 3 atendentes o tempo muda.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 175."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "somou a diferença em vez da proporção"
    },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
@@ -416,6 +505,11 @@
     "E": "7 × 114 = 798 é o trabalho total, não a resposta: falta dividir por 3.",
     "D": "Conta quase certa: refaça a divisão do trabalho total."
    },
+   "enganos": {
+    "A": "repetiu o valor da situação inicial",
+    "B": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
    "explicar": "Explique por que com 3 atendentes são 266 minutos.",
@@ -437,6 +531,11 @@
     "E": "40 × 5 ÷ 2: regra de três DIRETA. Mas mais atendentes dividem a mesma fila: mais atendentes, menos minutos.",
     "D": "2 × 40 = 80 é o trabalho total, não a resposta: falta dividir por 5.",
     "C": "40 − 3: ajustou pela diferença de atendentes; proporção é multiplicação, não soma."
+   },
+   "enganos": {
+    "C": "somou a diferença em vez da proporção",
+    "D": "parou no total fixo, sem dividir",
+    "E": "trocou direta e inversa"
    },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
@@ -460,6 +559,11 @@
     "D": "Dividiu por 5: mas agora são 25 + 5 = 30 pessoas tomando café, não 5.",
     "E": "25 × 12 = 300 é o total de \"cafés-dia\" do estoque; falta dividir por 30 pessoas."
    },
+   "enganos": {
+    "A": "somou a diferença em vez da proporção",
+    "D": "usou só o acréscimo, não o novo total",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
    "explicar": "Explique por que o estoque dura 10 dias, e não 12 − 5 nem 12 × 30 ÷ 25.",
@@ -481,6 +585,11 @@
     "E": "36 × 46 = 1656 é o total de \"cafés-dia\" do estoque; falta dividir por 46 pessoas.",
     "C": "46 dias era antes; com 46 pessoas o estoque dura menos.",
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 36."
+   },
+   "enganos": {
+    "C": "repetiu o valor da situação inicial",
+    "D": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
    },
    "topico": "Regra de três inversa",
    "conceito": "Inversamente proporcionais: quando uma grandeza dobra, a outra cai pela metade. O produto das duas fica constante (é o \"trabalho total\").",
@@ -504,6 +613,10 @@
     "C": "Quase: 480 ÷ 48 = 10, não 10,5.",
     "D": "O dobro do certo: 480 ÷ 48 = 10."
    },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Com a distância fixa, velocidade × tempo = distância (constante): velocidade e tempo são inversamente proporcionais.",
    "explicar": "Explique por que a 48 km/h a viagem leva 10 h, e não 2,5 h.",
@@ -525,6 +638,10 @@
     "B": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 7,5 horas.",
     "E": "75 × 5 = 375 é a distância em km, não o tempo.",
     "D": "Quase: 375 ÷ 50 = 7,5, não 8."
+   },
+   "enganos": {
+    "A": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
    },
    "topico": "Regra de três inversa",
    "conceito": "Com a distância fixa, velocidade × tempo = distância (constante): velocidade e tempo são inversamente proporcionais.",
@@ -548,6 +665,10 @@
     "B": "Quase: 120 ÷ 48 = 2,5, não 3.",
     "D": "O dobro do certo: 120 ÷ 48 = 2,5."
    },
+   "enganos": {
+    "C": "trocou direta e inversa",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Com a distância fixa, velocidade × tempo = distância (constante): velocidade e tempo são inversamente proporcionais.",
    "explicar": "Explique por que a 48 km/h a viagem leva 2,5 h, e não 3,6 h.",
@@ -569,6 +690,10 @@
     "E": "120 × 3 = 360 é a distância em km, não o tempo.",
     "C": "Quase: 360 ÷ 90 = 4, não 4,5.",
     "D": "O dobro do certo: 360 ÷ 90 = 4."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "E": "parou no total fixo, sem dividir"
    },
    "topico": "Regra de três inversa",
    "conceito": "Com a distância fixa, velocidade × tempo = distância (constante): velocidade e tempo são inversamente proporcionais.",
@@ -592,6 +717,12 @@
     "B": "24 min é o tempo a pé; de bicicleta muda.",
     "E": "6 × 24 = 144 é o produto constante; falta dividir por 3."
    },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Não precisa converter minutos em horas: com a mesma unidade dos dois lados, o produto velocidade × tempo é constante.",
    "explicar": "Explique, sem fazer conta de distância, por que 24 minutos viram 48 minutos.",
@@ -613,6 +744,10 @@
     "E": "6 × 60 = 360 é o produto constante; falta dividir por 4.",
     "D": "Quase: 360 ÷ 4 = 90.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 90 minutos."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "E": "parou no total fixo, sem dividir"
    },
    "topico": "Regra de três inversa",
    "conceito": "Não precisa converter minutos em horas: com a mesma unidade dos dois lados, o produto velocidade × tempo é constante.",
@@ -636,6 +771,12 @@
     "B": "Tirou/somou a diferença de velocidade dos minutos; a relação é de multiplicação.",
     "C": "24 min é o tempo a pé; de bicicleta muda."
    },
+   "enganos": {
+    "B": "somou a diferença em vez da proporção",
+    "C": "repetiu o valor da situação inicial",
+    "D": "trocou direta e inversa",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Não precisa converter minutos em horas: com a mesma unidade dos dois lados, o produto velocidade × tempo é constante.",
    "explicar": "Explique, sem fazer conta de distância, por que 24 minutos viram 9 minutos.",
@@ -657,6 +798,11 @@
     "B": "Tirou/somou a diferença de velocidade dos minutos; a relação é de multiplicação.",
     "E": "6 × 24 = 144 é o produto constante; falta dividir por 4.",
     "D": "Quase: 144 ÷ 4 = 36."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
    },
    "topico": "Regra de três inversa",
    "conceito": "Não precisa converter minutos em horas: com a mesma unidade dos dois lados, o produto velocidade × tempo é constante.",
@@ -680,6 +826,11 @@
     "E": "12 × 6 = 72 é a verba em reais, não a quantidade.",
     "D": "Quase: 72 ÷ 3 = 24."
    },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Verba fixa: preço × quantidade = verba (constante). Preço e quantidade são inversamente proporcionais.",
    "explicar": "Explique por que, com a resma a R$ 3,00, a verba compra 24 resmas.",
@@ -701,6 +852,11 @@
     "A": "49 unidades era com o preço antigo.",
     "C": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 196.",
     "E": "49 × 8 = 392 é a verba em reais, não a quantidade."
+   },
+   "enganos": {
+    "A": "repetiu o valor da situação inicial",
+    "B": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
    },
    "topico": "Regra de três inversa",
    "conceito": "Verba fixa: preço × quantidade = verba (constante). Preço e quantidade são inversamente proporcionais.",
@@ -724,6 +880,12 @@
     "B": "44 unidades era com o preço antigo.",
     "E": "44 × 6 = 264 é a verba em reais, não a quantidade."
    },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Verba fixa: preço × quantidade = verba (constante). Preço e quantidade são inversamente proporcionais.",
    "explicar": "Explique por que, com a resma a R$ 3,00, a verba compra 88 resmas.",
@@ -745,6 +907,12 @@
     "C": "R$ 60 + 3: somou 1 real por desistente; a parte de quem saiu é repartida, não somada assim.",
     "B": "R$ 60,00 era a parte com 8 pessoas.",
     "E": "8 × 60 = 480 é o aluguel inteiro."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
    },
    "topico": "Regra de três inversa",
    "conceito": "Valor fixo dividido: número de pessoas × parte de cada = total (constante).",
@@ -768,6 +936,12 @@
     "B": "R$ 123,00 era a parte com 5 pessoas.",
     "E": "5 × 123 = 615 é o aluguel inteiro."
    },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Regra de três inversa",
    "conceito": "Valor fixo dividido: número de pessoas × parte de cada = total (constante).",
    "explicar": "Explique por que, com 3 pessoas, cada uma paga R$ 205,00.",
@@ -789,6 +963,12 @@
     "C": "R$ 24 + 1: somou 1 real por desistente; a parte de quem saiu é repartida, não somada assim.",
     "B": "R$ 24,00 era a parte com 4 pessoas.",
     "E": "4 × 24 = 96 é o aluguel inteiro."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "somou a diferença em vez da proporção",
+    "E": "parou no total fixo, sem dividir"
    },
    "topico": "Regra de três inversa",
    "conceito": "Valor fixo dividido: número de pessoas × parte de cada = total (constante).",
@@ -812,6 +992,12 @@
     "E": "5 × 560 é o trabalho total; falta dividir por 8.",
     "C": "560 min era com 5 máquinas."
    },
+   "enganos": {
+    "B": "somou a diferença em vez da proporção",
+    "C": "repetiu o valor da situação inicial",
+    "D": "trocou direta e inversa",
+    "E": "parou no total fixo, sem dividir"
+   },
    "topico": "Direta ou inversa?",
    "conceito": "O que fica FIXO decide: tempo fixo e pergunta a produção → direta; serviço fixo e pergunta o tempo → inversa.",
    "explicar": "Explique por que aqui a regra é inversa: o que está fixo no enunciado?",
@@ -833,6 +1019,12 @@
     "B": "330 − 4: proporção é multiplicação.",
     "D": "330 × 2: esqueceu de dividir por 6 (a produção de 6 máquinas, não de 1).",
     "C": "330 era com 6 máquinas."
+   },
+   "enganos": {
+    "B": "somou a diferença em vez da proporção",
+    "C": "repetiu o valor da situação inicial",
+    "D": "multiplicou sem dividir pelo valor inicial",
+    "E": "trocou direta e inversa"
    },
    "topico": "Direta ou inversa?",
    "conceito": "O que fica FIXO decide: tempo fixo e pergunta a produção → direta; serviço fixo e pergunta o tempo → inversa.",
@@ -856,6 +1048,11 @@
     "B": "162 min era com 6 máquinas.",
     "D": "Não sai de nenhuma conta com os dados da questão; a conta certa dá 324."
    },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "somou a diferença em vez da proporção"
+   },
    "topico": "Direta ou inversa?",
    "conceito": "O que fica FIXO decide: tempo fixo e pergunta a produção → direta; serviço fixo e pergunta o tempo → inversa.",
    "explicar": "Explique por que aqui a regra é inversa: o que está fixo no enunciado?",
@@ -877,6 +1074,12 @@
     "C": "364 + 2: proporção é multiplicação.",
     "B": "364 era com 2 máquinas.",
     "E": "364 × 4: esqueceu de dividir por 2 (a produção de 2 máquinas, não de 1)."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "somou a diferença em vez da proporção",
+    "E": "multiplicou sem dividir pelo valor inicial"
    },
    "topico": "Direta ou inversa?",
    "conceito": "O que fica FIXO decide: tempo fixo e pergunta a produção → direta; serviço fixo e pergunta o tempo → inversa.",

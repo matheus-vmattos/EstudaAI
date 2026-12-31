@@ -20,6 +20,12 @@
     "D": "São princípios de segurança da informação, não os do relacionamento com clientes.",
     "E": "São qualidades desejáveis do atendimento, mas não os princípios listados no art. 2º."
    },
+   "enganos": {
+    "A": "trocou os princípios da Res. 4.949",
+    "B": "trocou os princípios da Res. 4.949",
+    "D": "trocou os princípios da Res. 4.949",
+    "E": "trocou os princípios da Res. 4.949"
+   },
    "topico": "Relacionamento com o cliente (Res. CMN 4.949)",
    "conceito": "Os 4 princípios do relacionamento: Ética, Responsabilidade, Transparência e Diligência.",
    "explicar": "Explique, com um exemplo de atendimento na agência, o que é agir com transparência e com diligência.",
@@ -41,6 +47,12 @@
     "C": "O relacionamento continua depois da assinatura: há a fase de pós-contratação.",
     "D": "Abrange as três fases, não só o pós-venda.",
     "E": "A oferta está dentro: é a pré-contratação."
+   },
+   "enganos": {
+    "B": "errou um dever da Res. 4.949",
+    "C": "errou um dever da Res. 4.949",
+    "D": "errou um dever da Res. 4.949",
+    "E": "errou um dever da Res. 4.949"
    },
    "topico": "Relacionamento com o cliente (Res. CMN 4.949)",
    "conceito": "A regra vale antes (oferta), durante (contrato) e depois (pós-venda, cancelamento, reclamação).",
@@ -64,6 +76,12 @@
     "C": "Vender mais produtos não é dever da norma; o dever é a adequação.",
     "D": "O art. 4º, III exige informar riscos, custos e penalidades; não há dispensa."
    },
+   "enganos": {
+    "A": "pôs a meta do banco acima do cliente",
+    "B": "ignorou a adequação ao perfil do cliente",
+    "C": "pôs a meta do banco acima do cliente",
+    "D": "achou dispensável informar custos ou riscos"
+   },
    "topico": "Relacionamento com o cliente (Res. CMN 4.949)",
    "conceito": "Adequação ao perfil: o produto certo é o que serve ao objetivo do cliente (aqui, liquidez), não o que dá mais resultado ao banco.",
    "explicar": "Explique por que oferecer um produto de prazo longo a esse cliente fere a adequação.",
@@ -85,6 +103,11 @@
     "C": "A informação dos riscos é dever da instituição, sem depender de pedido.",
     "D": "Metas internas não são informação exigida pela norma.",
     "E": "Penalidades estão expressamente na lista do art. 4º, III."
+   },
+   "enganos": {
+    "A": "achou dispensável informar custos ou riscos",
+    "C": "achou dispensável informar custos ou riscos",
+    "E": "achou dispensável informar custos ou riscos"
    },
    "topico": "Relacionamento com o cliente (Res. CMN 4.949)",
    "conceito": "Transparência na venda: o cliente decide sabendo custos, penalidades e riscos.",
@@ -108,6 +131,12 @@
     "C": "Ter conta não equivale a pedir o cartão.",
     "E": "A regra vale para qualquer cliente, não só para idosos."
    },
+   "enganos": {
+    "A": "errou um dever da Res. 4.949",
+    "B": "errou um dever da Res. 4.949",
+    "C": "errou um dever da Res. 4.949",
+    "E": "achou que a proteção vale só para idosos"
+   },
    "topico": "Relacionamento com o cliente (Res. CMN 4.949)",
    "conceito": "Cartão, só com pedido ou autorização expressa do cliente.",
    "explicar": "Explique por que mandar um cartão \"de cortesia\" não é uma boa venda, segundo as regras.",
@@ -129,6 +158,12 @@
     "C": "Não há prazo mínimo de permanência na norma.",
     "D": "Limitar o canal é procedimento desarrazoado; a norma exige ausência de barreiras.",
     "E": "A norma fala em ausência de barreiras, não em tarifa de saída."
+   },
+   "enganos": {
+    "B": "errou um dever da Res. 4.949",
+    "C": "errou um dever da Res. 4.949",
+    "D": "errou um dever da Res. 4.949",
+    "E": "errou um dever da Res. 4.949"
    },
    "topico": "Relacionamento com o cliente (Res. CMN 4.949)",
    "conceito": "Fidelizar é merecer o cliente, não prendê-lo: sair e transferir tem que ser simples.",
@@ -152,6 +187,12 @@
     "D": "A regra vale indistintamente para clientes e não clientes (§ 4º).",
     "E": "Não há essa exceção; as exceções são as listadas no § 1º."
    },
+   "enganos": {
+    "A": "aceitou restrição ao atendimento no caixa",
+    "B": "aceitou restrição ao atendimento no caixa",
+    "D": "achou que a regra exclui não clientes",
+    "E": "aceitou restrição ao atendimento no caixa"
+   },
    "topico": "Atendimento presencial e canais",
    "conceito": "O canal digital é opção do cliente, não imposição do banco.",
    "explicar": "Explique como você atenderia esse senhor e, ao mesmo tempo, apresentaria o aplicativo sem impor.",
@@ -173,6 +214,12 @@
     "B": "A regra vale para clientes e não clientes (§ 4º).",
     "C": "A restrição é vedada mesmo havendo outros canais (art. 5º, caput).",
     "D": "A norma também veda restrição de montante máximo ou mínimo, sem esse corte de valor."
+   },
+   "enganos": {
+    "A": "aceitou restrição ao atendimento no caixa",
+    "B": "achou que a regra exclui não clientes",
+    "C": "aceitou restrição ao atendimento no caixa",
+    "D": "aceitou restrição ao atendimento no caixa"
    },
    "topico": "Atendimento presencial e canais",
    "conceito": "No atendimento presencial, não se limita quantidade de documentos por pessoa nem valor.",
@@ -196,6 +243,12 @@
     "D": "Não é o que diz o art. 3º, II.",
     "E": "O tratamento justo vale para todos, considerando vulnerabilidades."
    },
+   "enganos": {
+    "A": "errou o tratamento justo e equitativo",
+    "C": "errou o tratamento justo e equitativo",
+    "D": "errou o tratamento justo e equitativo",
+    "E": "errou o tratamento justo e equitativo"
+   },
    "topico": "Relacionamento com o cliente (Res. CMN 4.949)",
    "conceito": "Justo e equitativo: tratar cada cliente de acordo com o perfil e as fragilidades dele (idoso, pouca familiaridade digital etc.).",
    "explicar": "Explique com um exemplo o que é considerar a vulnerabilidade de um cliente no atendimento.",
@@ -217,6 +270,11 @@
     "B": "A ouvidoria não pode nem ficar vinculada à área de negociação de produtos.",
     "C": "Não é essa a finalidade da ouvidoria da instituição.",
     "E": "Atende os clientes e usuários, não só demandas do Procon."
+   },
+   "enganos": {
+    "A": "errou as regras da ouvidoria (Res. 4.860)",
+    "B": "errou as regras da ouvidoria (Res. 4.860)",
+    "E": "errou as regras da ouvidoria (Res. 4.860)"
    },
    "topico": "Reclamações e ouvidoria (Res. CMN 4.860)",
    "conceito": "Ordem da reclamação: canal primário (agência, SAC) → ouvidoria (última instância).",
@@ -240,6 +298,12 @@
     "D": "A prorrogação é uma única vez, e limitada a 10% das demandas do mês.",
     "E": "O prazo máximo está na própria resolução (art. 6º, § 2º)."
    },
+   "enganos": {
+    "A": "errou as regras da ouvidoria (Res. 4.860)",
+    "C": "errou as regras da ouvidoria (Res. 4.860)",
+    "D": "errou as regras da ouvidoria (Res. 4.860)",
+    "E": "errou as regras da ouvidoria (Res. 4.860)"
+   },
    "topico": "Reclamações e ouvidoria (Res. CMN 4.860)",
    "conceito": "Ouvidoria: 10 dias úteis + 1 prorrogação de 10, justificada.",
    "explicar": "Explique o prazo da ouvidoria e quando ele pode ser prorrogado.",
@@ -261,6 +325,12 @@
     "C": "O sistema de controle é obrigatório (art. 7º, I), não um conflito.",
     "D": "O acesso gratuito, inclusive por telefone, é obrigatório (art. 7º, III).",
     "E": "Divulgar o canal da ouvidoria é dever, não conflito."
+   },
+   "enganos": {
+    "B": "errou as regras da ouvidoria (Res. 4.860)",
+    "C": "errou as regras da ouvidoria (Res. 4.860)",
+    "D": "errou as regras da ouvidoria (Res. 4.860)",
+    "E": "errou as regras da ouvidoria (Res. 4.860)"
    },
    "topico": "Reclamações e ouvidoria (Res. CMN 4.860)",
    "conceito": "Quem julga a reclamação não pode ser quem vende: por isso a ouvidoria fica separada da área comercial.",
@@ -284,6 +354,12 @@
     "C": "O acesso deve ser por canais ágeis e eficazes, inclusive por telefone.",
     "D": "Por telefone, deve ser gravado (art. 6º, § 1º, II)."
    },
+   "enganos": {
+    "A": "errou as regras da ouvidoria (Res. 4.860)",
+    "B": "errou as regras da ouvidoria (Res. 4.860)",
+    "C": "errou as regras da ouvidoria (Res. 4.860)",
+    "D": "errou as regras da ouvidoria (Res. 4.860)"
+   },
    "topico": "Reclamações e ouvidoria (Res. CMN 4.860)",
    "conceito": "Ouvidoria: gratuita, com protocolo, e gravada quando por telefone.",
    "explicar": "Explique por que protocolo e gravação protegem tanto o cliente quanto o banco.",
@@ -306,6 +382,12 @@
     "D": "A concordância obtida sob condição não afasta a prática abusiva.",
     "E": "A venda casada é vedada para qualquer consumidor; o inciso IV trata de outra prática."
    },
+   "enganos": {
+    "A": "errou o que é prática abusiva (CDC)",
+    "B": "errou o que é prática abusiva (CDC)",
+    "D": "achou que a concordância do cliente legitima",
+    "E": "achou que a proteção vale só para idosos"
+   },
    "topico": "Ética na oferta (CDC)",
    "conceito": "Venda casada: amarrar um produto a outro é prática abusiva. Oferecer o seguro como opção, explicando o benefício, é venda legítima.",
    "explicar": "Explique a diferença entre oferecer um seguro junto com o empréstimo e fazer venda casada.",
@@ -327,6 +409,12 @@
     "B": "O parágrafo único manda devolver de imediato, monetariamente atualizados.",
     "C": "O arrependimento não exige motivo nem defeito.",
     "E": "São 7 dias, e só para contratação fora do estabelecimento comercial."
+   },
+   "enganos": {
+    "A": "errou o direito de arrependimento (7 dias)",
+    "B": "errou o direito de arrependimento (7 dias)",
+    "C": "errou o direito de arrependimento (7 dias)",
+    "E": "errou o direito de arrependimento (7 dias)"
    },
    "topico": "Ética na oferta (CDC)",
    "conceito": "Arrependimento: 7 dias, contratação fora do estabelecimento (telefone, internet, domicílio), sem precisar de motivo.",

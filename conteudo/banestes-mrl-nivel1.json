@@ -23,6 +23,12 @@
     "D": "Analista é o Beto; cada um tem cargo diferente.",
     "E": "Se Caio fosse caixa, Ana seria gerente, o que é proibido."
    },
+   "enganos": {
+    "A": "não conferiu todas as pistas na tabela",
+    "C": "não conferiu todas as pistas na tabela",
+    "D": "não conferiu todas as pistas na tabela",
+    "E": "não conferiu todas as pistas na tabela"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -45,6 +51,10 @@
     "C": "Não sai do padrão: a próxima diferença é 11.",
     "D": "Certa: As diferenças são 3, 5, 7, 9 (ímpares seguidos); a próxima é 11 → 26 + 11 = 37.",
     "E": "Somou 12: a próxima diferença é 11."
+   },
+   "enganos": {
+    "B": "repetiu a última diferença",
+    "E": "pulou ou repetiu um passo"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -69,6 +79,10 @@
     "D": "Repetiu o salto de +3.",
     "E": "Saltou só 4 (J → N); o salto cresce: agora é 5."
    },
+   "enganos": {
+    "D": "repetiu a última diferença",
+    "E": "pulou ou repetiu um passo"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -91,6 +105,12 @@
     "C": "Certa: 45 = 6 semanas + 3 dias; quarta + 3 = sábado.",
     "D": "Contou 2 dias de sobra; 45 − 42 = 3.",
     "E": "Contou 1 dia de sobra; são 3."
+   },
+   "enganos": {
+    "A": "errou a sobra da divisão por 7",
+    "B": "errou a sobra da divisão por 7",
+    "D": "errou a sobra da divisão por 7",
+    "E": "errou a sobra da divisão por 7"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -115,6 +135,11 @@
     "D": "Os giros somam 270°, não 360°.",
     "E": "Fez só o giro de 180° a partir do norte."
    },
+   "enganos": {
+    "C": "não aplicou todos os giros",
+    "D": "não aplicou todos os giros",
+    "E": "não aplicou todos os giros"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -137,6 +162,12 @@
     "C": "5 é primo.",
     "D": "Certa: 2, 3, 5 e 11 só se dividem por 1 e por eles mesmos (primos); 9 é divisível por 3 (9 = 3 × 3).",
     "E": "11 é primo."
+   },
+   "enganos": {
+    "A": "não achou o critério comum do grupo",
+    "B": "não achou o critério comum do grupo",
+    "C": "não achou o critério comum do grupo",
+    "E": "não achou o critério comum do grupo"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -161,6 +192,12 @@
     "D": "Isso pode ser verdade junto com a frase original.",
     "E": "Também exige demais; a negação só precisa de um."
    },
+   "enganos": {
+    "A": "errou a negação de \"todo\"",
+    "B": "trocou a ordem dos termos, sem negar",
+    "D": "errou a negação de \"todo\"",
+    "E": "errou a negação de \"todo\""
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -183,6 +220,11 @@
     "C": "Não negou as partes.",
     "D": "Equivale a \"chove ou faz frio\", que não é a negação.",
     "E": "Negou só uma parte e manteve o \"e\"."
+   },
+   "enganos": {
+    "B": "negou as partes sem trocar o conectivo",
+    "C": "trocou o conectivo sem negar as partes",
+    "E": "negou só uma das partes"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -207,6 +249,12 @@
     "D": "Afirma as duas coisas; a condicional não afirma nenhuma.",
     "E": "Certa: é a contrapositiva (troca de lugar e nega as duas)."
    },
+   "enganos": {
+    "A": "achou que a inversa equivale",
+    "B": "deu a negação no lugar da equivalente",
+    "C": "achou que a recíproca equivale",
+    "D": "trocou a condicional por \"e\""
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -229,6 +277,12 @@
     "C": "Nesse caso a condicional é VERDADEIRA.",
     "D": "É a inversa, não a negação.",
     "E": "Isso é EQUIVALENTE à frase, não a negação."
+   },
+   "enganos": {
+    "B": "negou a condicional com outro se…então",
+    "C": "usou p falsa, que não nega a condicional",
+    "D": "negou a condicional com outro se…então",
+    "E": "deu a equivalente no lugar da negação"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -253,6 +307,12 @@
     "D": "Certa: gerentes estão dentro de bancários, que estão dentro de concursados.",
     "E": "As premissas não dizem nada sobre isso."
    },
+   "enganos": {
+    "A": "inverteu a premissa universal",
+    "B": "concluiu o que contradiz as premissas",
+    "C": "inverteu a premissa universal",
+    "E": "aceitou conclusão que não decorre"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -275,6 +335,10 @@
     "C": "Certa: × e ÷ primeiro: 3 × 4 = 12 e 6 ÷ 2 = 3; depois 2 + 12 − 3 = 11.",
     "D": "Não sai da ordem das operações.",
     "E": "Fez (2 + 3) × 4 − 3: somou antes de multiplicar."
+   },
+   "enganos": {
+    "A": "ignorou a ordem das operações",
+    "E": "ignorou a ordem das operações"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -299,6 +363,11 @@
     "D": "Trocou o sinal do resultado: −8 + 4 = −4.",
     "E": "Fez (−2)³ = +8: base negativa com expoente ímpar dá negativo."
    },
+   "enganos": {
+    "A": "errou o sinal da potência",
+    "D": "trocou o sinal do resultado",
+    "E": "errou o sinal da potência"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -321,6 +390,10 @@
     "C": "É só a mínima, sem sinal.",
     "D": "É só a máxima.",
     "E": "Certa: Variação = máxima − mínima = 5 − (−3) = 5 + 3 = 8 °C."
+   },
+   "enganos": {
+    "A": "trocou o sinal do resultado",
+    "B": "esqueceu o sinal do número negativo"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -345,6 +418,11 @@
     "D": "Certa: Divisores de 12: 1, 2, 3, 4, 6, 12 → 6. (Pela fatoração: 12 = 2²·3 → (2+1)(1+1) = 6.)",
     "E": "Contou até 12."
    },
+   "enganos": {
+    "A": "deixou divisores de fora da contagem",
+    "B": "deixou divisores de fora da contagem",
+    "C": "deixou divisores de fora da contagem"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -367,6 +445,12 @@
     "C": "Certa: Múltiplos de 12: 12, 24, 36…; de 18: 18, 36… → MMC = 36 minutos (8h36).",
     "D": "É múltiplo de 18, mas não de 12.",
     "E": "Multiplicou 12 × 18; o MMC é menor."
+   },
+   "enganos": {
+    "A": "confundiu MDC com MMC",
+    "B": "somou os números em vez de achar MDC/MMC",
+    "D": "pegou múltiplo de só um dos números",
+    "E": "achou múltiplo comum, mas não o menor"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -391,6 +475,12 @@
     "D": "Somou as fitas.",
     "E": "Esse é o MMC; pedaço maior que a fita não dá."
    },
+   "enganos": {
+    "A": "achou divisor comum, mas não o maior",
+    "C": "pegou divisor de só um dos números",
+    "D": "somou os números em vez de achar MDC/MMC",
+    "E": "confundiu MDC com MMC"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -413,6 +503,9 @@
     "C": "Somou numeradores e denominadores: não pode.",
     "D": "Não sai da conta.",
     "E": "Certa: Denominador comum 6: 1/2 = 3/6 e 1/3 = 2/6 → 3/6 + 2/6 = 5/6."
+   },
+   "enganos": {
+    "C": "somou numeradores e denominadores"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -437,6 +530,10 @@
     "D": "Certa: 3/5 de 40 = 40 ÷ 5 × 3 = 8 × 3 = 24.",
     "E": "Não sai da conta."
    },
+   "enganos": {
+    "A": "parou no valor de 1 unidade",
+    "C": "respondeu outra grandeza, não a pedida"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -459,6 +556,11 @@
     "C": "Essa é moças/total.",
     "D": "Essa é rapazes/moças; a pergunta é rapazes/TOTAL.",
     "E": "Essa é moças/rapazes."
+   },
+   "enganos": {
+    "C": "montou a razão com a base errada",
+    "D": "montou a razão com a base errada",
+    "E": "montou a razão com a base errada"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -483,6 +585,10 @@
     "D": "Não sai da conta.",
     "E": "Não sai da conta."
    },
+   "enganos": {
+    "A": "respondeu outra grandeza, não a pedida",
+    "B": "dividiu ao meio, sem a proporção"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -505,6 +611,11 @@
     "C": "Não sai da conta.",
     "D": "Certa: Direta: 12 ÷ 3 = R$ 4,00 o kg → 5 × 4 = R$ 20,00.",
     "E": "Multiplicou 12 × 5."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "somou a diferença em vez da proporção",
+    "E": "multiplicou sem dividir pelo valor inicial"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -529,6 +640,11 @@
     "D": "Somou 2.",
     "E": "Fez como direta (12 × 6 ÷ 4): mais pedreiros, MENOS dias."
    },
+   "enganos": {
+    "C": "somou a diferença em vez da proporção",
+    "D": "somou a diferença em vez da proporção",
+    "E": "trocou direta e inversa"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -551,6 +667,11 @@
     "C": "Considerou só o dobro de máquinas (ou só o dobro de horas).",
     "D": "Não sai da conta.",
     "E": "Certa: Peças × máquinas: direta (× 4/2). Peças × horas: direta (× 6/3). 60 × 2 × 2 = 240."
+   },
+   "enganos": {
+    "A": "trocou direta e inversa",
+    "B": "repetiu o valor da situação inicial",
+    "C": "esqueceu uma das grandezas da composta"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -575,6 +696,9 @@
     "D": "Fez 80 − 15.",
     "E": "Esse é 80 menos 15%."
    },
+   "enganos": {
+    "E": "respondeu outra grandeza, não a pedida"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -597,6 +721,11 @@
     "C": "Certa: Fatores: 200 × 1,10 × 0,90 = 200 × 0,99 = R$ 198,00.",
     "D": "Achou que +10% e −10% se anulam: o desconto é sobre um valor maior.",
     "E": "Aplicou só o aumento."
+   },
+   "enganos": {
+    "A": "aplicou só um dos percentuais",
+    "D": "achou que aumento e desconto iguais se anulam",
+    "E": "aplicou só um dos percentuais"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -621,6 +750,9 @@
     "D": "Não sai da conta.",
     "E": "Essa é a soma; falta dividir por 4."
    },
+   "enganos": {
+    "E": "somou sem dividir pela quantidade"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -643,6 +775,11 @@
     "C": "Certa: (6 × 1 + 8 × 3) ÷ (1 + 3) = 30 ÷ 4 = 7,5.",
     "D": "Ficou só com a nota de maior peso.",
     "E": "Essa é a soma ponderada; falta dividir por 4."
+   },
+   "enganos": {
+    "A": "dividiu pela soma errada na média ponderada",
+    "B": "ignorou os pesos da média",
+    "E": "somou sem dividir pela quantidade"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -667,6 +804,9 @@
     "D": "É o maior valor.",
     "E": "Essa é a soma."
    },
+   "enganos": {
+    "A": "não ordenou os dados antes da mediana"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -689,6 +829,10 @@
     "C": "Essa é a média (23 ÷ 6).",
     "D": "Essa é a mediana (média de 3 e 5).",
     "E": "É o maior valor."
+   },
+   "enganos": {
+    "C": "confundiu média, mediana e moda",
+    "D": "confundiu média, mediana e moda"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -713,6 +857,10 @@
     "D": "Certa: Amplitude = maior − menor = 20 − 5 = 15.",
     "E": "Esse é o maior valor."
    },
+   "enganos": {
+    "A": "não usou maior menos menor valor",
+    "B": "não usou maior menos menor valor"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -735,6 +883,11 @@
     "C": "Certa: Média = 4. Desvios em módulo: 3, 1, 1, 3 → soma 8 → 8 ÷ 4 = 2.",
     "D": "Essa é a média.",
     "E": "Essa é a soma dos módulos; falta dividir por 4."
+   },
+   "enganos": {
+    "A": "somou desvios com sinal (dão zero)",
+    "D": "respondeu outra grandeza, não a pedida",
+    "E": "somou sem dividir pela quantidade"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -759,6 +912,11 @@
     "D": "Não sai da conta.",
     "E": "Elevou ao quadrado em vez de tirar a raiz."
    },
+   "enganos": {
+    "B": "parou na variância",
+    "C": "respondeu outra grandeza, não a pedida",
+    "E": "elevou ao quadrado em vez de extrair raiz"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -781,6 +939,9 @@
     "C": "Não sai da conta.",
     "D": "Certa: O círculo todo (100%) tem 360°; 25% de 360° = 90°.",
     "E": "Isso é 50%."
+   },
+   "enganos": {
+    "A": "não converteu a % em graus (360°)"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -828,6 +989,9 @@
     "D": "Não sai da conta.",
     "E": "Fez 3⁴."
    },
+   "enganos": {
+    "B": "somou etapas que se multiplicam"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -850,6 +1014,11 @@
     "C": "Só os de massa.",
     "D": "Certa: Ou um de massa (5) ou um picolé (3): 5 + 3 = 8.",
     "E": "Multiplicou: escolher UM, de massa OU picolé, é somar."
+   },
+   "enganos": {
+    "B": "contou só um dos grupos",
+    "C": "contou só um dos grupos",
+    "E": "multiplicou quando era um OU outro"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
@@ -874,6 +1043,9 @@
     "D": "Fez 4 × 4.",
     "E": "Certa: Permutação de 4 letras distintas: 4! = 4 × 3 × 2 × 1 = 24."
    },
+   "enganos": {
+    "D": "contou repetição que não pode haver"
+   },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"
   },
@@ -896,6 +1068,10 @@
     "C": "Contou a ordem (5 × 4): em comissão, {Ana, Beto} = {Beto, Ana}.",
     "D": "Fez 5 × 5.",
     "E": "Fez 5!."
+   },
+   "enganos": {
+    "C": "usou arranjo onde a ordem não importa",
+    "D": "contou repetição que não pode haver"
    },
    "materia": "Matemática e Raciocínio Lógico",
    "habilidade": "aplicar regra"

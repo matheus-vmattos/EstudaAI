@@ -21,6 +21,12 @@
     "D": "É a INVERSA (nega sem trocar de lugar): NÃO equivale. Com p falsa e q verdadeira, a original é verdadeira e esta é falsa.",
     "E": "Isso é a NEGAÇÃO da condicional (p e não q), o oposto do pedido."
    },
+   "enganos": {
+    "A": "achou que a recíproca equivale",
+    "C": "trocou a condicional por \"e\"",
+    "D": "achou que a inversa equivale",
+    "E": "deu a negação no lugar da equivalente"
+   },
    "topico": "Equivalências lógicas",
    "conceito": "p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q. A recíproca (q → p) e a inversa (~p → ~q) NÃO são equivalentes. p ↔ q ≡ (p → q) ∧ (q → p).",
    "explicar": "Por que \"se p, então q\" equivale a \"se não q, então não p\", mas NÃO equivale a \"se q, então p\"? Use um exemplo do dia a dia.",
@@ -43,6 +49,12 @@
     "C": "Certa: a condicional só é falsa com a 1ª parte verdadeira e a 2ª falsa.",
     "D": "Falsa nessa situação: com a condicional falsa, a 1ª parte é verdadeira e a 2ª é falsa.",
     "E": "Falsa nessa situação: com a condicional falsa, a 1ª parte é verdadeira e a 2ª é falsa."
+   },
+   "enganos": {
+    "A": "errou quando a condicional é falsa",
+    "B": "errou quando a condicional é falsa",
+    "D": "errou quando a condicional é falsa",
+    "E": "errou quando a condicional é falsa"
    },
    "topico": "Negação de proposições",
    "conceito": "Negações: ~(p ∧ q) ≡ ~p ∨ ~q; ~(p ∨ q) ≡ ~p ∧ ~q; ~(p → q) ≡ p ∧ ~q. \"Se p, então q\" só é falsa quando p é verdadeira e q é falsa.",
@@ -67,6 +79,12 @@
     "D": "Certa (é a que NÃO equivale): É a INVERSA (nega sem trocar de lugar): NÃO equivale. Com p falsa e q verdadeira, a original é verdadeira e esta é falsa.",
     "E": "Equivale: \"q sempre que p\" é outra forma de dizer \"se p, então q\"."
    },
+   "enganos": {
+    "A": "não reconheceu forma equivalente da condicional",
+    "B": "não reconheceu forma equivalente da condicional",
+    "C": "não reconheceu forma equivalente da condicional",
+    "E": "não reconheceu forma equivalente da condicional"
+   },
    "topico": "Equivalências lógicas",
    "conceito": "p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q. A recíproca (q → p) e a inversa (~p → ~q) NÃO são equivalentes. p ↔ q ≡ (p → q) ∧ (q → p).",
    "explicar": "Por que \"se p, então q\" equivale a \"se não q, então não p\", mas NÃO equivale a \"se q, então p\"? Use um exemplo do dia a dia.",
@@ -89,6 +107,11 @@
     "C": "Negou as duas mas manteve o \"e\": De Morgan troca o conectivo.",
     "D": "É a própria afirmação, não a negação.",
     "E": "Certa: ~(p ∧ q) ≡ ~p ∨ ~q (troca o \"e\" por \"ou\" e nega as duas)."
+   },
+   "enganos": {
+    "A": "negou só uma das partes",
+    "B": "trocou o conectivo sem negar as partes",
+    "C": "negou as partes sem trocar o conectivo"
    },
    "topico": "Negação de proposições",
    "conceito": "Negações: ~(p ∧ q) ≡ ~p ∨ ~q; ~(p ∨ q) ≡ ~p ∧ ~q; ~(p → q) ≡ p ∧ ~q. \"Se p, então q\" só é falsa quando p é verdadeira e q é falsa.",
@@ -113,6 +136,12 @@
     "D": "Isso é a NEGAÇÃO da condicional (p e não q), o oposto do pedido.",
     "E": "\"p e q\" exige as duas verdadeiras; a condicional também é verdadeira quando p é falsa."
    },
+   "enganos": {
+    "A": "achou que a inversa equivale",
+    "C": "achou que a recíproca equivale",
+    "D": "deu a negação no lugar da equivalente",
+    "E": "trocou a condicional por \"e\""
+   },
    "topico": "Equivalências lógicas",
    "conceito": "p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q. A recíproca (q → p) e a inversa (~p → ~q) NÃO são equivalentes. p ↔ q ≡ (p → q) ∧ (q → p).",
    "explicar": "Por que \"se p, então q\" equivale a \"se não q, então não p\", mas NÃO equivale a \"se q, então p\"? Use um exemplo do dia a dia.",
@@ -135,6 +164,12 @@
     "C": "Certa: ~(p ∨ q) ≡ ~p ∧ ~q (troca o \"ou\" por \"e\" e nega as duas).",
     "D": "Negou só uma das partes.",
     "E": "Negou só uma das partes; com p verdadeira a original continua verdadeira."
+   },
+   "enganos": {
+    "A": "trocou o conectivo sem negar as partes",
+    "B": "negou as partes sem trocar o conectivo",
+    "D": "negou só uma das partes",
+    "E": "negou só uma das partes"
    },
    "topico": "Negação de proposições",
    "conceito": "Negações: ~(p ∧ q) ≡ ~p ∨ ~q; ~(p ∨ q) ≡ ~p ∧ ~q; ~(p → q) ≡ p ∧ ~q. \"Se p, então q\" só é falsa quando p é verdadeira e q é falsa.",
@@ -159,6 +194,12 @@
     "D": "É a INVERSA, não a negação: a negação de um \"se… então\" não é outro \"se… então\".",
     "E": "Certa: ~(p → q) ≡ p ∧ ~q — a única situação em que a condicional é falsa."
    },
+   "enganos": {
+    "A": "negou a condicional com outro se…então",
+    "B": "usou p falsa, que não nega a condicional",
+    "C": "deu a equivalente no lugar da negação",
+    "D": "negou a condicional com outro se…então"
+   },
    "topico": "Negação de proposições",
    "conceito": "Negações: ~(p ∧ q) ≡ ~p ∨ ~q; ~(p ∨ q) ≡ ~p ∧ ~q; ~(p → q) ≡ p ∧ ~q. \"Se p, então q\" só é falsa quando p é verdadeira e q é falsa.",
    "explicar": "Como se nega \"p e q\", \"p ou q\" e \"se p, então q\"? Explique por que a negação de \"se p, então q\" não é outro \"se… então\".",
@@ -181,6 +222,12 @@
     "C": "É a INVERSA, não a negação: a negação de um \"se… então\" não é outro \"se… então\".",
     "D": "Certa: ~(p → q) ≡ p ∧ ~q — a única situação em que a condicional é falsa.",
     "E": "Não é a negação: a negação de um \"se… então\" é um \"e\" (p e não q)."
+   },
+   "enganos": {
+    "A": "deu a equivalente no lugar da negação",
+    "B": "usou p falsa, que não nega a condicional",
+    "C": "negou a condicional com outro se…então",
+    "E": "negou a condicional com outro se…então"
    },
    "topico": "Negação de proposições",
    "conceito": "Negações: ~(p ∧ q) ≡ ~p ∨ ~q; ~(p ∨ q) ≡ ~p ∧ ~q; ~(p → q) ≡ p ∧ ~q. \"Se p, então q\" só é falsa quando p é verdadeira e q é falsa.",
@@ -205,6 +252,11 @@
     "D": "Negou só uma das partes.",
     "E": "É a própria afirmação, não a negação."
    },
+   "enganos": {
+    "B": "trocou o conectivo sem negar as partes",
+    "C": "negou as partes sem trocar o conectivo",
+    "D": "negou só uma das partes"
+   },
    "topico": "Negação de proposições",
    "conceito": "Negações: ~(p ∧ q) ≡ ~p ∨ ~q; ~(p ∨ q) ≡ ~p ∧ ~q; ~(p → q) ≡ p ∧ ~q. \"Se p, então q\" só é falsa quando p é verdadeira e q é falsa.",
    "explicar": "Como se nega \"p e q\", \"p ou q\" e \"se p, então q\"? Explique por que a negação de \"se p, então q\" não é outro \"se… então\".",
@@ -227,6 +279,12 @@
     "C": "Não é a negação: a negação de \"algum\" é \"nenhum\".",
     "D": "Troca a ordem dos termos; isso muda o sentido, não nega.",
     "E": "Troca a ordem dos termos; isso muda o sentido, não nega."
+   },
+   "enganos": {
+    "B": "errou a negação de \"algum\"",
+    "C": "errou a negação de \"algum\"",
+    "D": "trocou a ordem dos termos, sem negar",
+    "E": "trocou a ordem dos termos, sem negar"
    },
    "topico": "Quantificadores",
    "conceito": "~(todo A é B) = algum A não é B. ~(algum A é B) = nenhum A é B. ~(nenhum A é B) = algum A é B. ~(algum A não é B) = todo A é B.",
@@ -251,6 +309,12 @@
     "D": "Equivale: \"q sempre que p\" é outra forma de dizer \"se p, então q\".",
     "E": "Equivale à original."
    },
+   "enganos": {
+    "A": "não reconheceu forma equivalente da condicional",
+    "B": "não reconheceu forma equivalente da condicional",
+    "D": "não reconheceu forma equivalente da condicional",
+    "E": "não reconheceu forma equivalente da condicional"
+   },
    "topico": "Equivalências lógicas",
    "conceito": "p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q. A recíproca (q → p) e a inversa (~p → ~q) NÃO são equivalentes. p ↔ q ≡ (p → q) ∧ (q → p).",
    "explicar": "Por que \"se p, então q\" equivale a \"se não q, então não p\", mas NÃO equivale a \"se q, então p\"? Use um exemplo do dia a dia.",
@@ -273,6 +337,12 @@
     "C": "Não equivale: com as duas falsas o bicondicional é verdadeiro e esta é falsa.",
     "D": "Basta uma verdadeira; o bicondicional exige que as duas tenham o mesmo valor.",
     "E": "Exige as duas verdadeiras; o bicondicional também é verdadeiro com as duas falsas."
+   },
+   "enganos": {
+    "A": "esqueceu a volta do bicondicional",
+    "C": "errou a tabela do bicondicional",
+    "D": "errou a tabela do bicondicional",
+    "E": "errou a tabela do bicondicional"
    },
    "topico": "Equivalências lógicas",
    "conceito": "p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q. A recíproca (q → p) e a inversa (~p → ~q) NÃO são equivalentes. p ↔ q ≡ (p → q) ∧ (q → p).",
@@ -297,6 +367,12 @@
     "D": "Certa: \"p ou q\" só é falsa quando as duas são falsas.",
     "E": "Falsa nessa situação: com \"p ou q\" falsa, as duas partes são falsas."
    },
+   "enganos": {
+    "A": "errou quando o \"ou\" é falso",
+    "B": "errou quando o \"ou\" é falso",
+    "C": "errou quando o \"ou\" é falso",
+    "E": "errou quando o \"ou\" é falso"
+   },
    "topico": "Negação de proposições",
    "conceito": "Negações: ~(p ∧ q) ≡ ~p ∨ ~q; ~(p ∨ q) ≡ ~p ∧ ~q; ~(p → q) ≡ p ∧ ~q. \"Se p, então q\" só é falsa quando p é verdadeira e q é falsa.",
    "explicar": "Como se nega \"p e q\", \"p ou q\" e \"se p, então q\"? Explique por que a negação de \"se p, então q\" não é outro \"se… então\".",
@@ -319,6 +395,12 @@
     "C": "Não é a negação: a negação de \"todo\" é \"algum… não\" (basta um que não seja).",
     "D": "Certa: a negação de \"todo\" é \"algum… não\" (basta um que não seja).",
     "E": "Não é a negação: a negação de \"todo\" é \"algum… não\" (basta um que não seja)."
+   },
+   "enganos": {
+    "A": "trocou a ordem dos termos, sem negar",
+    "B": "trocou a ordem dos termos, sem negar",
+    "C": "errou a negação de \"todo\"",
+    "E": "errou a negação de \"todo\""
    },
    "topico": "Quantificadores",
    "conceito": "~(todo A é B) = algum A não é B. ~(algum A é B) = nenhum A é B. ~(nenhum A é B) = algum A é B. ~(algum A não é B) = todo A é B.",
@@ -343,6 +425,12 @@
     "D": "Não é a negação: a negação de um \"se… então\" é um \"e\" (p e não q).",
     "E": "Isso é EQUIVALENTE à original (não p ou q), não a negação."
    },
+   "enganos": {
+    "A": "usou p falsa, que não nega a condicional",
+    "C": "negou a condicional com outro se…então",
+    "D": "negou a condicional com outro se…então",
+    "E": "deu a equivalente no lugar da negação"
+   },
    "topico": "Negação de proposições",
    "conceito": "Negações: ~(p ∧ q) ≡ ~p ∨ ~q; ~(p ∨ q) ≡ ~p ∧ ~q; ~(p → q) ≡ p ∧ ~q. \"Se p, então q\" só é falsa quando p é verdadeira e q é falsa.",
    "explicar": "Como se nega \"p e q\", \"p ou q\" e \"se p, então q\"? Explique por que a negação de \"se p, então q\" não é outro \"se… então\".",
@@ -365,6 +453,12 @@
     "C": "Certa: é a contrapositiva (troca de lugar e nega as duas).",
     "D": "Isso é a NEGAÇÃO da condicional (p e não q), o oposto do pedido.",
     "E": "É a INVERSA (nega sem trocar de lugar): NÃO equivale. Com p falsa e q verdadeira, a original é verdadeira e esta é falsa."
+   },
+   "enganos": {
+    "A": "trocou a condicional por \"e\"",
+    "B": "achou que a recíproca equivale",
+    "D": "deu a negação no lugar da equivalente",
+    "E": "achou que a inversa equivale"
    },
    "topico": "Equivalências lógicas",
    "conceito": "p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q. A recíproca (q → p) e a inversa (~p → ~q) NÃO são equivalentes. p ↔ q ≡ (p → q) ∧ (q → p).",
@@ -389,6 +483,12 @@
     "D": "É a INVERSA (nega sem trocar de lugar): NÃO equivale. Com p falsa e q verdadeira, a original é verdadeira e esta é falsa.",
     "E": "Certa: é a contrapositiva (troca de lugar e nega as duas)."
    },
+   "enganos": {
+    "A": "deu a negação no lugar da equivalente",
+    "B": "trocou a condicional por \"e\"",
+    "C": "achou que a recíproca equivale",
+    "D": "achou que a inversa equivale"
+   },
    "topico": "Equivalências lógicas",
    "conceito": "p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q. A recíproca (q → p) e a inversa (~p → ~q) NÃO são equivalentes. p ↔ q ≡ (p → q) ∧ (q → p).",
    "explicar": "Por que \"se p, então q\" equivale a \"se não q, então não p\", mas NÃO equivale a \"se q, então p\"? Use um exemplo do dia a dia.",
@@ -411,6 +511,12 @@
     "C": "Troca a ordem dos termos; isso muda o sentido, não nega.",
     "D": "Troca a ordem dos termos; isso muda o sentido, não nega.",
     "E": "Certa: a negação de \"algum… não\" é \"todo\"."
+   },
+   "enganos": {
+    "A": "errou a negação de \"algum\"",
+    "B": "errou a negação de \"algum\"",
+    "C": "trocou a ordem dos termos, sem negar",
+    "D": "trocou a ordem dos termos, sem negar"
    },
    "topico": "Quantificadores",
    "conceito": "~(todo A é B) = algum A não é B. ~(algum A é B) = nenhum A é B. ~(nenhum A é B) = algum A é B. ~(algum A não é B) = todo A é B.",
@@ -435,6 +541,12 @@
     "D": "Troca a ordem dos termos; isso muda o sentido, não nega.",
     "E": "Troca a ordem dos termos; isso muda o sentido, não nega."
    },
+   "enganos": {
+    "B": "errou a negação de \"nenhum\"",
+    "C": "errou a negação de \"nenhum\"",
+    "D": "trocou a ordem dos termos, sem negar",
+    "E": "trocou a ordem dos termos, sem negar"
+   },
    "topico": "Quantificadores",
    "conceito": "~(todo A é B) = algum A não é B. ~(algum A é B) = nenhum A é B. ~(nenhum A é B) = algum A é B. ~(algum A não é B) = todo A é B.",
    "explicar": "Qual é a negação de \"todo A é B\" e de \"nenhum A é B\"? Por que \"todo A não é B\" não serve?",
@@ -457,6 +569,12 @@
     "C": "É a INVERSA (nega sem trocar de lugar): NÃO equivale. Com p falsa e q verdadeira, a original é verdadeira e esta é falsa.",
     "D": "\"p e q\" exige as duas verdadeiras; a condicional também é verdadeira quando p é falsa.",
     "E": "Isso é a NEGAÇÃO da condicional (p e não q), o oposto do pedido."
+   },
+   "enganos": {
+    "B": "achou que a recíproca equivale",
+    "C": "achou que a inversa equivale",
+    "D": "trocou a condicional por \"e\"",
+    "E": "deu a negação no lugar da equivalente"
    },
    "topico": "Equivalências lógicas",
    "conceito": "p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q. A recíproca (q → p) e a inversa (~p → ~q) NÃO são equivalentes. p ↔ q ≡ (p → q) ∧ (q → p).",
